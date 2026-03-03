@@ -1,0 +1,192 @@
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PIP_DISABLE_PIP_VERSION_CHECK: "1"
+  PYTHONUNBUFFERED: "1"
+  PYTHONDONTWRITEBYTECODE: "1"
+  QT_QPA_PLATFORM: "offscreen"
+
+jobs:
+  linux:
+    name: linux (py${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install system deps (UI smoke)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends xvfb
+          # Qt sometimes needs extra XCB bits; keep minimal and add only if needed.
+        shell: bash
+
+      - name: Install Python deps
+        run: |
+          python -m pip install -U pip setuptools wheel
+          if [ -f requirements.txt ]; then
+            python -m pip install -r requirements.txt
+          elif [ -f pyproject.toml ]; then
+            python -m pip install -e .
+          fi
+          python -m pip install -U pytest
+        shell: bash
+
+      - name: Python compile gate
+        run: |
+          python -m compileall -q .
+        shell: bash
+
+      - name: Unit tests (if present)
+        run: |
+          if [ -d tests ] || [ -f pytest.ini ] || [ -f pyproject.toml ]; then
+            pytest -q
+          else
+            echo "No tests detected; skipping."
+          fi
+        shell: bash
+
+      - name: UI smoke (headless)
+        run: |
+          cat > .github/ui_smoke.py << 'PY'
+          import os, sys
+          os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
+          try:
+            from PySide6.QtWidgets import QApplication
+            from PySide6.QtCore import QTimer
+          except Exception as e:
+            print("PySide6 import failed:", repr(e))
+            raise
+
+          # Import main window
+          try:
+            from kashka.ui.main_window import MainWindow
+          except Exception as e:
+            print("MainWindow import failed:", repr(e))
+            raise
+
+          app = QApplication.instance() or QApplication([])
+          w = MainWindow()
+          w.show()
+          QTimer.singleShot(1200, app.quit)
+          rc = app.exec()
+          sys.exit(rc)
+          PY
+          xvfb-run -a python .github/ui_smoke.py
+        shell: bash
+
+  windows:
+    name: windows (py${{ matrix.python-version }}) + PS5.1
+    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12"]
+    defaults:
+      run:
+        shell: powershell
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install Python deps
+        run: |
+          python -m pip install -U pip setuptools wheel
+          if (Test-Path requirements.txt) {
+            python -m pip install -r requirements.txt
+          } elseif (Test-Path pyproject.toml) {
+            python -m pip install -e .
+          }
+          python -m pip install -U pytest
+        shell: powershell
+
+      - name: PowerShell param-first gate (PS5.1 behavior)
+        run: |
+          $bad = @()
+          $files = Get-ChildItem -Path . -Recurse -File -Filter *.ps1 |
+            Where-Object {
+              $_.FullName -notmatch '\\\.git\\' -and
+              $_.FullName -notmatch '\\\.venv\\' -and
+              $_.FullName -notmatch '\\build\\' -and
+              $_.FullName -notmatch '\\dist\\'
+            }
+
+          foreach ($f in $files) {
+            $lines = Get-Content -LiteralPath $f.FullName
+            $first = $null
+            foreach ($ln in $lines) {
+              $t = $ln.Trim()
+              if ($t -eq "") { continue }
+              if ($t.StartsWith("#")) { continue }
+              $first = $t
+              break
+            }
+            $hasParam = $lines -match '^\s*param\s*\('
+            if ($hasParam -and ($first -ne $null) -and (-not $first.StartsWith("param("))) {
+              $bad += $f.FullName
+            }
+          }
+
+          if ($bad.Count -gt 0) {
+            Write-Host "Param-first violation in:"
+            $bad | ForEach-Object { Write-Host "  - $_" }
+            exit 2
+          } else {
+            Write-Host "OK: param-first gate passed"
+          }
+        shell: powershell
+
+      - name: Python compile gate
+        run: |
+          python -m compileall -q .
+        shell: powershell
+
+      - name: Unit tests (if present)
+        run: |
+          if ((Test-Path tests) -or (Test-Path pytest.ini) -or (Test-Path pyproject.toml)) {
+            pytest -q
+          } else {
+            Write-Host "No tests detected; skipping."
+          }
+        shell: powershell
+
+      - name: UI smoke (offscreen)
+        run: |
+          @"
+          import os, sys
+          os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
+          from PySide6.QtWidgets import QApplication
+          from PySide6.QtCore import QTimer
+          from kashka.ui.main_window import MainWindow
+          app = QApplication.instance() or QApplication([])
+          w = MainWindow()
+          w.show()
+          QTimer.singleShot(1200, app.quit)
+          sys.exit(app.exec())
+          "@ | Set-Content -Encoding UTF8 .github\ui_smoke.py
+
+          python .github\ui_smoke.py
+        shell: powershell
