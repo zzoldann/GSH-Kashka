@@ -1,0 +1,16 @@
+{
+  "app": "SuperHronuS Kashka",
+  "sprint": "Sprint2.13.10",
+  "schema": 2,
+  "timestamp": "2026-02-15T23:00:00+01:00",
+  "name": "EGLI_915MHz_5km",
+  "inputs": {
+    "freq_mhz": 915.0,
+    "distance_km": 5.0,
+    "tx_h_m": 10.0,
+    "rx_h_m": 1.5,
+    "propagation_model": "EGLI"
+  },
+  "losses": {},
+  "plot": {}
+}

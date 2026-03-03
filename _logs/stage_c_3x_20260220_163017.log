@@ -1,0 +1,164 @@
+[2026-02-20 16:30:17] === Stage C exit-gate: 3x runs (start) ===
+[2026-02-20 16:30:17] Working dir: C:\PROJECTS\Kashka\Kashka_2_18_Sprint_13
+[2026-02-20 16:30:17] Stage C script: C:\PROJECTS\Kashka\Kashka_2_18_Sprint_13\qa_stage_c.ps1
+[2026-02-20 16:30:17] Log file: C:\PROJECTS\Kashka\_logs\stage_c_3x_20260220_163017.log
+[2026-02-20 16:30:17] Step 1/3
+[2026-02-20 16:30:17] === Stage C run 1/3 ===
+[INFO] Repo root: C:\PROJECTS\Kashka\Kashka_2_18_Sprint_13
+[INFO] Shared root: C:\PROJECTS\Kashka
+[INFO] Stage C log: C:\PROJECTS\Kashka\_logs\stage_c_20260220_163017.log
+[INFO] Python selected: C:\PROJECTS\Kashka\.venv\Scripts\python.exe
+[OK] Preflight: MainWindow._update_los present.
+[OK] Preflight: exports are DTO-only (no rows = self._rows fallback).
+=== Stage C: Clean-tree scrub (pycache) ===
+[OK] clean_tree_scrub: OK
+=== Stage C: Repo preflight ===
+[OK] preflight_repo: OK
+[OK] Repo preflight: OK
+=== Stage C: ASCII-only scripts ===
+[OK] ascii_only: OK
+[OK] ASCII-only scripts: OK
+=== Stage C: PowerShell parse check ===
+[OK] PowerShell parse: OK (.\pack_src_zip_sha.ps1)
+[OK] PowerShell parse: OK (.\build_release_packages.ps1)
+[OK] PowerShell parse: OK (.\make_log_SuperHronuS_Kashka_v2_13_Sprint_XX_src.ps1)
+=== Stage C: Syntax check ===
+[OK] syntax_check: OK
+[OK] Syntax check: OK
+=== Stage C: Regression ===
+[OK] regression: OK
+[OK] Regression passed.
+
+=== Stage C: export-dir + DOCX check ===
+[OK] export_dir: OK
+[OK] docx_check: OK
+[OK] DOCX export + docx_check: OK
+
+=== Stage C: export-zip + bundle_check ===
+[OK] export_zip: OK
+[OK] bundle_check: OK
+[OK] Bundle ZIP export + bundle_check: OK
+
+=== Stage C: batch-dir (strict) ===
+[OK] batch_dir: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] batch-dir strict: OK (12 profiles)
+[OK] Stage C gate passed.
+[2026-02-20 16:30:34] Step 2/3
+[2026-02-20 16:30:34] === Stage C run 2/3 ===
+[INFO] Repo root: C:\PROJECTS\Kashka\Kashka_2_18_Sprint_13
+[INFO] Shared root: C:\PROJECTS\Kashka
+[INFO] Stage C log: C:\PROJECTS\Kashka\_logs\stage_c_20260220_163034.log
+[INFO] Python selected: C:\PROJECTS\Kashka\.venv\Scripts\python.exe
+[OK] Preflight: MainWindow._update_los present.
+[OK] Preflight: exports are DTO-only (no rows = self._rows fallback).
+=== Stage C: Clean-tree scrub (pycache) ===
+[OK] clean_tree_scrub: OK
+=== Stage C: Repo preflight ===
+[OK] preflight_repo: OK
+[OK] Repo preflight: OK
+=== Stage C: ASCII-only scripts ===
+[OK] ascii_only: OK
+[OK] ASCII-only scripts: OK
+=== Stage C: PowerShell parse check ===
+[OK] PowerShell parse: OK (.\pack_src_zip_sha.ps1)
+[OK] PowerShell parse: OK (.\build_release_packages.ps1)
+[OK] PowerShell parse: OK (.\make_log_SuperHronuS_Kashka_v2_13_Sprint_XX_src.ps1)
+=== Stage C: Syntax check ===
+[OK] syntax_check: OK
+[OK] Syntax check: OK
+=== Stage C: Regression ===
+[OK] regression: OK
+[OK] Regression passed.
+
+=== Stage C: export-dir + DOCX check ===
+[OK] export_dir: OK
+[OK] docx_check: OK
+[OK] DOCX export + docx_check: OK
+
+=== Stage C: export-zip + bundle_check ===
+[OK] export_zip: OK
+[OK] bundle_check: OK
+[OK] Bundle ZIP export + bundle_check: OK
+
+=== Stage C: batch-dir (strict) ===
+[OK] batch_dir: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] batch-dir strict: OK (12 profiles)
+[OK] Stage C gate passed.
+[2026-02-20 16:30:47] Step 3/3
+[2026-02-20 16:30:47] === Stage C run 3/3 ===
+[INFO] Repo root: C:\PROJECTS\Kashka\Kashka_2_18_Sprint_13
+[INFO] Shared root: C:\PROJECTS\Kashka
+[INFO] Stage C log: C:\PROJECTS\Kashka\_logs\stage_c_20260220_163047.log
+[INFO] Python selected: C:\PROJECTS\Kashka\.venv\Scripts\python.exe
+[OK] Preflight: MainWindow._update_los present.
+[OK] Preflight: exports are DTO-only (no rows = self._rows fallback).
+=== Stage C: Clean-tree scrub (pycache) ===
+[OK] clean_tree_scrub: OK
+=== Stage C: Repo preflight ===
+[OK] preflight_repo: OK
+[OK] Repo preflight: OK
+=== Stage C: ASCII-only scripts ===
+[OK] ascii_only: OK
+[OK] ASCII-only scripts: OK
+=== Stage C: PowerShell parse check ===
+[OK] PowerShell parse: OK (.\pack_src_zip_sha.ps1)
+[OK] PowerShell parse: OK (.\build_release_packages.ps1)
+[OK] PowerShell parse: OK (.\make_log_SuperHronuS_Kashka_v2_13_Sprint_XX_src.ps1)
+=== Stage C: Syntax check ===
+[OK] syntax_check: OK
+[OK] Syntax check: OK
+=== Stage C: Regression ===
+[OK] regression: OK
+[OK] Regression passed.
+
+=== Stage C: export-dir + DOCX check ===
+[OK] export_dir: OK
+[OK] docx_check: OK
+[OK] DOCX export + docx_check: OK
+
+=== Stage C: export-zip + bundle_check ===
+[OK] export_zip: OK
+[OK] bundle_check: OK
+[OK] Bundle ZIP export + bundle_check: OK
+
+=== Stage C: batch-dir (strict) ===
+[OK] batch_dir: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] batch-dir strict: OK (12 profiles)
+[OK] Stage C gate passed.
+[2026-02-20 16:31:00] === Stage C exit-gate: 3x runs PASS (3/3) ===

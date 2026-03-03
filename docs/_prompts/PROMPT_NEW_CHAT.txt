@@ -1,0 +1,31 @@
+# Long-range wireless / Kashka — новый чат
+
+Контекст:
+- Версия: 2.7 (зафиксирована командой «фиксим версию»).
+- Sprint/Build: Sprint2.7.X (инкрементируется только X).
+- Платформа: Windows 11 (PowerShell), поддержка Linux (bash).
+
+Стоп-правило:
+- Stage C exit-gate «3/3 PASS + clean-tree» стабилен. НЕ трогать без реального баг-репорта.
+- Баг-репорт считается валидным только если есть: конкретный профиль + точная ошибка + путь к логу.
+
+Стабильный гейт (файлы в папке спринта):
+- qa_stage_c.ps1 — одиночный Stage C
+- qa_stage_c_3x.ps1 — 3x exit-gate + clean-tree (игнорирует .venv/venv)
+- qa_stage_c.cmd / qa_stage_c_3x.cmd — обёртки для обхода ExecutionPolicy (per-process, без изменения политики системы)
+- (опционально) qa_stage_c_3x.sh — Linux аналог
+
+Как запускать exit-gate (Windows):
+- cd C:\PROJECTS\Kashka\Sprint2_7_7
+- .\qa_stage_c_3x.cmd
+Ожидаем финал: [OK] Stage C exit-gate PASSED: 3/3 PASS + clean-tree
+
+Дальнейшие изменения:
+- Никаких «улучшений» ради улучшений.
+- Любая правка: 1 причина → 1 фикс → QA-gate → артефакты.
+
+Текущий статус (зафиксировать в начале чата):
+- Exit-gate пройден: 3/3 PASS + clean-tree.
+- Гейт формализован и вынесен в GatePack v1.
+
+Дальше работаем только по согласованным задачам Stage C (headless профили / DOCX export / docx_check / Fresnel edge-cases) либо по багам.

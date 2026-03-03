@@ -1,0 +1,23 @@
+{
+  "name": "HATA_URBAN_900MHz_5km",
+  "desc": "Okumura–Hata (urban) sanity profile: 900 MHz, 5 km, hb=30 m, hm=1.5 m (SMALL_MEDIUM city)",
+  "version": "2.13",
+  "build": "Sprint2.13.11",
+  "inputs": {
+    "freq_mhz": 900.0,
+    "distance_km": 5.0,
+    "tx_h_m": 30.0,
+    "rx_h_m": 1.5,
+    "propagation_model": "HATA_URBAN",
+    "hata_city": "SMALL_MEDIUM",
+    "fade_scenario": "M15",
+    "pr_req_dbm": -86.0
+  },
+  "losses": {
+    "mode": "simple",
+    "total_db": 1.0
+  },
+  "plot": {
+    "fresnel_mode": "adaptive"
+  }
+}

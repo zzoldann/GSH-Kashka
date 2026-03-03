@@ -1,0 +1,8 @@
+[PATCH] begin
+[OK] no project sitecustomize.py
+[OK] mission_presets normalized: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\core\mission_presets.py
+[OK] copied payload: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\fixpack_eventloop_guard_v1.py
+[OK] backup app.py -> C:\PROJECTS\Kashka\_logs\fix15_backups\app.py.bak_20260302_163845
+[OK] app.py rewritten (fixpack lines stripped + try-repair)
+[FAIL] py_compile app.py: PyCompileError("Sorry: IndentationError: expected an indented block after 'try' statement on line 255 (app.py, line 256)", 'IndentationError', IndentationError("expected an indented block after 'try' statement on line 255", ('C:\\PROJECTS\\Kashka\\Kashka_2_20_Sprint_49\\kashka\\app.py', 256, 5, '    except Exception:\n', 256, 11)), 'C:\\PROJECTS\\Kashka\\Kashka_2_20_Sprint_49\\kashka\\app.py')
+[PATCH] end

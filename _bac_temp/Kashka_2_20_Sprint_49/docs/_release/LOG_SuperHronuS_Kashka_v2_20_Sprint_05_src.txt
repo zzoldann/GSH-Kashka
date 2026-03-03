@@ -1,0 +1,24 @@
+LOG — SuperHronuS Kashka v2.20 / Sprint2.20.05
+
+Дата/время: 2026-02-23 12:30:00 Europe/Berlin
+
+Фокус:
+- Фидеры/потери: проверить/зафиксировать корректность simple↔detailed и сделать потери трассируемыми в экспорте.
+
+Изменённые файлы (ключевое):
+- kashka/ui/input_state.py (UIState: losses_* + to_link_inputs)
+- kashka/ui/main_window.py (profile Save/Load: losses.vswr)
+- kashka/core/losses.py (кабельные пресеты)
+- docs/UI_LEFT_PANEL.md
+- docs/SPRINT_PLAN.md
+- docs/ITERATION_PLAN.md
+- README.md / BUILD.md / versions.md / CHANGELOG.md
+- docs/_release/Sprint2.20.05_release_notes.md
+
+Самопроверка (локально):
+- python tools/syntax_check.py
+- .\GatePack_STABLE\qa_stage_c_2x.ps1
+- .\qa_stage_c_3x.ps1
+
+Примечание:
+- UI теперь заполняет LinkInputs.losses_mode и компоненты потерь; build_basic_rows() экспортирует breakdown для detailed режима.

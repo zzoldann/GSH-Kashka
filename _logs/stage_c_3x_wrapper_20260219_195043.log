@@ -1,0 +1,44 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20260219195043
+Имя пользователя: SOLTINOSTHP\Smila
+Запуск от имени пользователя: SOLTINOSTHP\Smila
+Имя конфигурации: 
+Компьютер: SOLTINOSTHP (Microsoft Windows NT 10.0.26200.0)
+Ведущее приложение: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\run_stage_c_3x_and_log.ps1 -Root C:\PROJECTS\Kashka
+ИД процесса: 22376
+PSVersion: 5.1.26100.7462
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7462
+BuildVersion: 10.0.26100.7462
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+[OK] docx_check: OK
+[OK] DOCX export + docx_check: OK
+
+=== Stage C: export-zip + bundle_check ===
+[OK] export_zip: OK
+[FAIL] bundle_check: exit=4
+[INFO] bundle_check: stdout log: C:\PROJECTS\Kashka\_logs\bundle_check.out.log
+[INFO] bundle_check: stderr log: C:\PROJECTS\Kashka\_logs\bundle_check.err.log
+[FAIL] meta.txt missing Sprint2.x build marker
+[FAIL] bundle_check failed (exit=4).
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20260219195051
+**********************
+[2026-02-19 19:50:51] === FAIL DIAG: stderr tail: bundle_check.err.log ===
+[2026-02-19 19:50:51] [INFO] Tail(120): C:\PROJECTS\Kashka\_logs\bundle_check.err.log
+[2026-02-19 19:50:51] === FAIL DIAG: stderr tail: export_zip.err.log ===
+[2026-02-19 19:50:51] [INFO] Tail(120): C:\PROJECTS\Kashka\_logs\export_zip.err.log
+[2026-02-19 19:50:51] === FAIL DIAG: stderr tail: docx_check.err.log ===
+[2026-02-19 19:50:51] [INFO] Tail(120): C:\PROJECTS\Kashka\_logs\docx_check.err.log
+[2026-02-19 19:50:51] [FAIL] Stage C failed. See log: C:\PROJECTS\Kashka\_logs\stage_c_3x_20260219_1950
+45.log
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20260219195051
+**********************

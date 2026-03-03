@@ -1,0 +1,1 @@
+Sprint2.20.49_fix1\n\n- PRIZMA mission presets injected (PRIZMA_1G1_default_300_GFSK, PRIZMA_1G1_10ch_300_GFSK)\n- Left panel width reduced by 25% (runtime splitter tune)\n

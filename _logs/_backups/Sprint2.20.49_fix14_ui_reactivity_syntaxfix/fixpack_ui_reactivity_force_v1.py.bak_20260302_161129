@@ -1,0 +1,154 @@
+# -*- coding: utf-8 -*-
+"""
+FIXPACK UI Reactivity Force v1
+
+Goal:
+- Ensure UI is actually wired (signals connected) and that CompareDock receives current product once.
+- Add lightweight debug logging to C:\PROJECTS\Kashka\_logs\fixpack_ui_reactivity_latest.log
+
+Design constraints:
+- Safe/defensive (no hard dependencies on internal attribute names).
+- Idempotent (install() can be called multiple times).
+"""
+from __future__ import annotations
+
+import os
+import traceback
+from pathlib import Path
+
+def _log(msg: str) -> None:
+    try:
+        root = os.environ.get("KASHKA_FIXPACK_LOGS_DIR") or r"C:\PROJECTS\Kashka\_logs"
+        Path(root).mkdir(parents=True, exist_ok=True)
+        p = Path(root) / "fixpack_ui_reactivity_latest.log"
+        prev = p.read_text(encoding="utf-8", errors="ignore") if p.exists() else ""
+        p.write_text(prev + msg + "\n", encoding="utf-8")
+    except Exception:
+        pass
+
+def _safe_call(fn, *args):
+    try:
+        return fn(*args)
+    except TypeError:
+        # try no-arg fallback
+        try:
+            return fn()
+        except Exception:
+            raise
+
+def install(main_window) -> None:
+    """
+    Install wiring helpers onto a MainWindow instance.
+    Does nothing if already installed.
+    """
+    try:
+        from PySide6 import QtCore, QtWidgets  # type: ignore
+    except Exception:
+        _log("[UIR] PySide6 not available")
+        return
+
+    if getattr(main_window, "_fixpack_ui_reactivity_v1_installed", False):
+        return
+    setattr(main_window, "_fixpack_ui_reactivity_v1_installed", True)
+
+    _log("[UIR] install: begin")
+
+    # Helper: find candidate product combo
+    def find_product_combo():
+        for name in ("_cmb_product", "cmb_product", "product_combo", "cmbProduct"):
+            cb = getattr(main_window, name, None)
+            if cb is not None:
+                return cb
+        try:
+            for cb in main_window.findChildren(QtWidgets.QComboBox):
+                on = (cb.objectName() or "").lower()
+                if "product" in on or "device" in on or "radio" in on:
+                    return cb
+        except Exception:
+            pass
+        return None
+
+    # Helper: find compare controller
+    def find_compare_ctl():
+        # common attribute names first
+        for name in ("_compare_ctl", "compare_ctl", "_compare_controller", "compare_controller", "_compareDockCtl", "_compare_dock_ctl"):
+            ctl = getattr(main_window, name, None)
+            if ctl is not None:
+                return ctl
+        # heuristic: scan attributes for methods that look like compare controller
+        for name in dir(main_window):
+            if "compare" not in name.lower():
+                continue
+            try:
+                obj = getattr(main_window, name)
+            except Exception:
+                continue
+            if obj is None:
+                continue
+            if hasattr(obj, "export_docx") or hasattr(obj, "export") or hasattr(obj, "rebuild") or hasattr(obj, "set_product"):
+                return obj
+        return None
+
+    cb_product = find_product_combo()
+    compare_ctl = find_compare_ctl()
+
+    def push_product_into_compare(*_):
+        try:
+            if cb_product is None or compare_ctl is None:
+                return
+            # prefer id/data
+            pid = None
+            try:
+                pid = cb_product.currentData()
+            except Exception:
+                pid = None
+            if pid is None:
+                try:
+                    pid = cb_product.currentText()
+                except Exception:
+                    pid = None
+
+            if pid is None:
+                return
+
+            # try known method names
+            for m in ("set_product", "set_current_product", "on_product_changed", "on_product_change", "product_changed", "setProduct"):
+                if hasattr(compare_ctl, m):
+                    _safe_call(getattr(compare_ctl, m), pid)
+                    _log(f"[UIR] compare_ctl.{m}({pid!r})")
+                    return
+
+            # fallback: if controller has 'model' with set_product
+            mdl = getattr(compare_ctl, "model", None)
+            if mdl is not None and hasattr(mdl, "set_product"):
+                _safe_call(getattr(mdl, "set_product"), pid)
+                _log(f"[UIR] compare_ctl.model.set_product({pid!r})")
+        except Exception as e:
+            _log("[UIR] push_product error: " + repr(e))
+            _log(traceback.format_exc())
+
+    # Wire: product change -> push
+    try:
+        if cb_product is not None:
+            cb_product.currentIndexChanged.connect(push_product_into_compare)  # type: ignore
+            _log("[UIR] wired: product combo currentIndexChanged")
+    except Exception as e:
+        _log("[UIR] wire product combo failed: " + repr(e))
+
+    # Generic: ensure UI has an event reaction marker in statusbar
+    try:
+        sb = main_window.statusBar() if hasattr(main_window, "statusBar") else None
+        if sb:
+            sb.showMessage("UI: fixpack wiring active", 4000)
+    except Exception:
+        pass
+
+    # Kick once after UI is shown (0ms + 250ms)
+    try:
+        QtCore.QTimer.singleShot(0, push_product_into_compare)   # type: ignore
+        QtCore.QTimer.singleShot(250, push_product_into_compare) # type: ignore
+        _log("[UIR] scheduled initial push (0ms,250ms)")
+    except Exception as e:
+        _log("[UIR] schedule failed: " + repr(e))
+
+    _log("[UIR] install: end")

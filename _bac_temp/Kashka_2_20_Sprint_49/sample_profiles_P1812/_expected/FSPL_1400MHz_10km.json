@@ -1,0 +1,17 @@
+{
+  "name": "FSPL_1400MHz_10km",
+  "sprint": "Sprint2.8.23",
+  "timestamp": "2026-01-25T16:04:39+01:00",
+  "metrics": {
+    "Frequency": 1400.0,
+    "Distance (x)": 10.0,
+    "Slant distance": 10.00098,
+    "Losses (Σ)": 0.0,
+    "Pr (calc)": -66.863412,
+    "FSPL": 115.363412,
+    "FSPL max": 128.5,
+    "Margin": 13.136588,
+    "Fresnel R1 mid": 23.146637,
+    "Fade margin": 15.0
+  }
+}

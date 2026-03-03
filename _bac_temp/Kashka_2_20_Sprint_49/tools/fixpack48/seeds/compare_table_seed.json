@@ -1,0 +1,10 @@
+{
+  "compare_rows": [
+    {
+      "product": "GSH PRIZMA 1.G1",
+      "freq": "433 MHz",
+      "mod": "GFSK (PRIZMA)",
+      "notes": "Fresnel cap<=0.100 for f<500MHz; per-channel ΔP=-10*log10(N)"
+    }
+  ]
+}

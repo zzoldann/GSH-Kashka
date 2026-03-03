@@ -1,0 +1,19 @@
+{
+  "product_id": "taisync",
+  "title": "Taisync LC10W(G)-A class",
+  "bands": [
+    {
+      "freq_min_mhz": 1330.0,
+      "freq_max_mhz": 1450.0
+    }
+  ],
+  "max_pt_dbm": 40.0,
+  "rx_sens_dbm": -95.0,
+  "scenarios": [
+    "g2g",
+    "a2g",
+    "a2a"
+  ],
+  "notes": "Источник: Taisync LC10W(G)-A User Manual V3.0 (публичный документ). RX sensitivity и условия (BW/MCS/SNRreq) должны быть приведены к единому контракту проекта при наличии паспортов/измерений.",
+  "channel_bw_mhz": 10.0
+}

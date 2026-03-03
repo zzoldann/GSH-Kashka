@@ -1,0 +1,41 @@
+[START] 2026-02-28T00:42:31.416936Z
+[INFO] kashka_root=C:\PROJECTS\Kashka
+[INFO] sprint_dir=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48
+[BACKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\device_profiles\gsh_prizma_1_g1.json -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix4\C\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\device_profiles\gsh_prizma_1_g1.json
+[WRITE] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\device_profiles\gsh_prizma_1_g1.json
+[BACKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\seeds\mission_presets_prizma_1g1.json -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix4\C\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\seeds\mission_presets_prizma_1g1.json
+[WRITE] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\seeds\mission_presets_prizma_1g1.json
+[WRITE] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\seeds\frequencies_add_300mhz.json
+[BACKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\seeds\modulations_add_gfsk_prizma.json -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix4\C\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\seeds\modulations_add_gfsk_prizma.json
+[WRITE] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\seeds\modulations_add_gfsk_prizma.json
+[WRITE] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\seeds\compare_table_seed_prizma.json
+[BACKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\MATH_POLICY_FRESNEL_BELOW_500MHZ.md -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix4\C\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\MATH_POLICY_FRESNEL_BELOW_500MHZ.md
+[WRITE] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\MATH_POLICY_FRESNEL_BELOW_500MHZ.md
+[BACKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\data\product_passports.json -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix4\C\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\data\product_passports.json
+[SKIP] passports: already contains token: gsh_prizma_1_g1
+[BACKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\data\product_mcs_profiles.json -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix4\C\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\data\product_mcs_profiles.json
+[SKIP] mcs: already contains token: GFSK (PRIZMA)
+[PATCH] generic list inject: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\data\product_mcs_profiles.json
+[PATCH] generic list inject: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\data\product_passports.json
+[PATCH] generic list inject: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\device_profiles\gsh_prizma_1_g1.json
+[BACKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\seeds\frequencies_add_433mhz.json -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix4\C\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\seeds\frequencies_add_433mhz.json
+[PATCH] generic list inject: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\seeds\frequencies_add_433mhz.json
+[BACKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.26_product_mcs_profiles.json -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix4\C\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.26_product_mcs_profiles.json
+[PATCH] generic list inject: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.26_product_mcs_profiles.json
+[BACKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.26_product_passports.json -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix4\C\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.26_product_passports.json
+[PATCH] generic list inject: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.26_product_passports.json
+[BACKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.27_product_mcs_profiles.json -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix4\C\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.27_product_mcs_profiles.json
+[PATCH] generic list inject: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.27_product_mcs_profiles.json
+[BACKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.27_product_passports.json -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix4\C\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.27_product_passports.json
+[PATCH] generic list inject: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.27_product_passports.json
+[BACKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.28_product_mcs_profiles.json -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix4\C\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.28_product_mcs_profiles.json
+[PATCH] generic list inject: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.28_product_mcs_profiles.json
+[BACKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.28_product_passports.json -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix4\C\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.28_product_passports.json
+[PATCH] generic list inject: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.28_product_passports.json
+[BACKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.48_product_mcs_profiles.json -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix4\C\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.48_product_mcs_profiles.json
+[PATCH] generic list inject: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.48_product_mcs_profiles.json
+[BACKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.48_product_passports.json -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix4\C\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.48_product_passports.json
+[PATCH] generic list inject: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.48_product_passports.json
+[INFO] optional generic patched files: 12
+[DONE] markers present in mandatory JSON
+[EXIT] 0

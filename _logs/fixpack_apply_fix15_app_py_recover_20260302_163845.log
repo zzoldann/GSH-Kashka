@@ -1,0 +1,5 @@
+﻿[2026-03-02T16:38:45] [APPLY] FixPack Sprint2.20.49_fix15_app_py_recover
+[APPLY] root      : C:\PROJECTS\Kashka
+[APPLY] sprintDir : C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49
+[APPLY] python    : C:\PROJECTS\Kashka\.venv\Scripts\python.exe
+[APPLY] patcher exit code: 31

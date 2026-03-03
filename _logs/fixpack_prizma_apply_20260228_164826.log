@@ -1,0 +1,13 @@
+[START] 2026-02-28T13:48:28.020117+00:00Z
+[INFO] root=C:\PROJECTS\Kashka
+[INFO] src_sprint=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48
+[INFO] dst_sprint=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49
+[PASS] Sprint_49 exists; patching in-place
+[PASS] leftpane module exists
+[OK] wrote module: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\fixpack_prizma_presets_ui_force_v1.py
+[BKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\app.py -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.49_fix2\code\app.py.20260228_164828.bak
+[OK] app.py patched: hooks installed
+[PASS] mission_presets.py already has PRIZMA_PRESETS marker
+[OK] wrote release note: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\docs\_release\Sprint2.20.49_fix2_PRIZMA_PRESETS_LEFTPANE.md
+[OK] .pth updated: C:\PROJECTS\Kashka\.venv\Lib\site-packages\kashka_active_sprint.pth -> C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49
+[DONE] patch applied

@@ -1,0 +1,9 @@
+﻿[PROBE] scanned_files 237
+[PROBE] hit_files GFSK (PRIZMA) 31
+[PROBE] hit_files PRIZMA 40
+[PROBE] hit_files gsh_prizma 13
+[PROBE] hit_files GSH PRIZMA 23
+[PROBE] product_mcs_profiles.json exists: True
+[PROBE] contains 'GFSK (PRIZMA)': True
+[PROBE] product_passports.json exists: True
+[PROBE] contains 'gsh_prizma': True

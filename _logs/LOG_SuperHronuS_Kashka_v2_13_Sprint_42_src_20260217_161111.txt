@@ -1,0 +1,145 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20260217161111
+Имя пользователя: SOLTINOSTHP\Smila
+Запуск от имени пользователя: SOLTINOSTHP\Smila
+Имя конфигурации: 
+Компьютер: SOLTINOSTHP (Microsoft Windows NT 10.0.26200.0)
+Ведущее приложение: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\make_log_SuperHronuS_Kashka_v2_13_Sprint_XX_src.ps1 -Sprint 42 -RunUI
+ИД процесса: 11256
+PSVersion: 5.1.26100.7462
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7462
+BuildVersion: 10.0.26100.7462
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+[INFO] root   : C:\PROJECTS\Kashka
+[INFO] sprint : 42
+[INFO] log    : C:\PROJECTS\Kashka\_logs\LOG_SuperHronuS_Kashka_v2_13_Sprint_42_src_20260217_161111.txt
+[INFO] zip    : C:\PROJECTS\Kashka\SuperHronuS_Kashka_v2_13_Sprint_42_src.zip
+[INFO] sha    : C:\PROJECTS\Kashka\SHA256_SuperHronuS_Kashka_v2_13_Sprint_42_src.txt
+[OK]   SHA256
+[INFO] unzip  : Expand-Archive ...
+[OK]   sprintDir: C:\PROJECTS\Kashka\Kashka_2_13_Sprint_42
+[INFO] gatepack: bootstrap_gatepack_stable.ps1
+[OK] GatePack_STABLE restored from zip.
+[INFO] stageC : qa_stage_c_3x.ps1
+[2026-02-17 16:11:14] === Stage C exit-gate: 3x runs (start) ===
+[2026-02-17 16:11:14] Working dir: C:\PROJECTS\Kashka\Kashka_2_13_Sprint_42\GatePack_STABLE
+[2026-02-17 16:11:14] Stage C script: C:\PROJECTS\Kashka\Kashka_2_13_Sprint_42\GatePack_STABLE\qa_stage_c.ps1
+[2026-02-17 16:11:14] Log file: C:\PROJECTS\Kashka\_logs\stage_c_3x_20260217_161114.log
+[2026-02-17 16:11:14] Step 1/3
+[2026-02-17 16:11:14] === Stage C run 1/3 ===
+[INFO] Repo root: C:\PROJECTS\Kashka\Kashka_2_13_Sprint_42
+[INFO] Shared root: C:\PROJECTS\Kashka
+[INFO] Stage C log: C:\PROJECTS\Kashka\_logs\stage_c_20260217_161115.log
+[INFO] Python selected: C:\PROJECTS\Kashka\.venv\Scripts\python.exe
+[OK] Preflight: MainWindow._update_los present.
+[OK] Preflight: exports are DTO-only (no rows = self._rows fallback).
+=== Stage C: Clean-tree scrub (pycache) ===
+[OK] clean_tree_scrub: OK
+=== Stage C: Repo preflight ===
+[OK] preflight_repo: OK
+[OK] Repo preflight: OK
+=== Stage C: ASCII-only scripts ===
+[OK] ascii_only: OK
+[OK] ASCII-only scripts: OK
+=== Stage C: PowerShell parse check ===
+[OK] PowerShell parse: OK (.\pack_src_zip_sha.ps1)
+[OK] PowerShell parse: OK (.\build_release_packages.ps1)
+[OK] PowerShell parse: OK (.\make_log_SuperHronuS_Kashka_v2_13_Sprint_XX_src.ps1)
+=== Stage C: Syntax check ===
+[OK] syntax_check: OK
+[OK] Syntax check: OK
+=== Stage C: Regression ===
+[OK] regression: OK
+[OK] Regression passed.
+
+=== Stage C: export-dir + DOCX check ===
+[OK] export_dir: OK
+[OK] docx_check: OK
+[OK] DOCX export + docx_check: OK
+
+=== Stage C: export-zip + bundle_check ===
+[OK] export_zip: OK
+[FAIL] bundle_check: exit=4
+[INFO] bundle_check: stdout log: C:\PROJECTS\Kashka\_logs\bundle_check.out.log
+[INFO] bundle_check: stderr log: C:\PROJECTS\Kashka\_logs\bundle_check.err.log
+[FAIL] propagation_model regression failed: ModuleNotFoundError("No module named 'kashka'")
+
+[FAIL] bundle_check failed (exit=4).
+[2026-02-17 16:11:19] [FAIL] Stage C run 1/3 failed with exit code 1
+[2026-02-17 16:11:19] === FAIL DIAG: Stage C transcript tail ===
+[2026-02-17 16:11:19] [INFO] Tail(240): C:\PROJECTS\Kashka\_logs\stage_c_20260217_161115.log
+**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20260217161115
+Имя пользователя: SOLTINOSTHP\Smila
+Запуск от имени пользователя: SOLTINOSTHP\Smila
+Имя конфигурации:
+Компьютер: SOLTINOSTHP (Microsoft Windows NT 10.0.26200.0)
+Ведущее приложение: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\PROJECTS\Kashka\Kashka_2_13_Sprint_42\GatePack_STABLE\qa_stage_c.ps1
+ИД процесса: 20616
+PSVersion: 5.1.26100.7462
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7462
+BuildVersion: 10.0.26100.7462
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+[INFO] Stage C log: C:\PROJECTS\Kashka\_logs\stage_c_20260217_161115.log
+[INFO] Python selected: C:\PROJECTS\Kashka\.venv\Scripts\python.exe
+[OK] Preflight: MainWindow._update_los present.
+[OK] Preflight: exports are DTO-only (no rows = self._rows fallback).
+=== Stage C: Clean-tree scrub (pycache) ===
+[OK] clean_tree_scrub: OK
+=== Stage C: Repo preflight ===
+[OK] preflight_repo: OK
+[OK] Repo preflight: OK
+=== Stage C: ASCII-only scripts ===
+[OK] ascii_only: OK
+[OK] ASCII-only scripts: OK
+=== Stage C: PowerShell parse check ===
+[OK] PowerShell parse: OK (.\pack_src_zip_sha.ps1)
+[OK] PowerShell parse: OK (.\build_release_packages.ps1)
+[OK] PowerShell parse: OK (.\make_log_SuperHronuS_Kashka_v2_13_Sprint_XX_src.ps1)
+=== Stage C: Syntax check ===
+[OK] syntax_check: OK
+[OK] Syntax check: OK
+=== Stage C: Regression ===
+[OK] regression: OK
+[OK] Regression passed.
+
+=== Stage C: export-dir + DOCX check ===
+[OK] export_dir: OK
+[OK] docx_check: OK
+[OK] DOCX export + docx_check: OK
+
+=== Stage C: export-zip + bundle_check ===
+[OK] export_zip: OK
+[FAIL] bundle_check: exit=4
+[INFO] bundle_check: stdout log: C:\PROJECTS\Kashka\_logs\bundle_check.out.log
+[INFO] bundle_check: stderr log: C:\PROJECTS\Kashka\_logs\bundle_check.err.log
+[FAIL] propagation_model regression failed: ModuleNotFoundError("No module named 'kashka'")
+[FAIL] bundle_check failed (exit=4).
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20260217161119
+**********************
+[2026-02-17 16:11:19] === FAIL DIAG: stderr tail: bundle_check.err.log ===
+[2026-02-17 16:11:19] [INFO] Tail(120): C:\PROJECTS\Kashka\_logs\bundle_check.err.log
+[2026-02-17 16:11:19] === FAIL DIAG: stderr tail: export_zip.err.log ===
+[2026-02-17 16:11:19] [INFO] Tail(120): C:\PROJECTS\Kashka\_logs\export_zip.err.log
+[2026-02-17 16:11:19] === FAIL DIAG: stderr tail: docx_check.err.log ===
+[2026-02-17 16:11:19] [INFO] Tail(120): C:\PROJECTS\Kashka\_logs\docx_check.err.log
+[2026-02-17 16:11:19] [FAIL] Stage C failed. See log: C:\PROJECTS\Kashka\_logs\stage_c_3x_20260217_161114.log
+PS>TerminatingError(): "Stage C gate FAILED (exit=2). See logs in C:\PROJECTS\Kashka\_logs."
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20260217161119
+**********************

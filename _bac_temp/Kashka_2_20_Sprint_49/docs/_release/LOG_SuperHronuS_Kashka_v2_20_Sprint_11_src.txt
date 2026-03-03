@@ -1,0 +1,18 @@
+LOG — SuperHronuS Kashka v2.20 / Sprint2.20.11
+
+Дата/время: 2026-02-23 20:10:00 Europe/Berlin
+
+Фокус:
+- График: стабилизация hover tooltip/crosshair на краях и при сильном zoom (исключить дубли и клиппинг).
+
+Изменённые файлы (ключевое):
+- kashka/graph/pg_controller.py (edge-aware anchor + SignalProxy cleanup)
+- kashka/constants.py (Build → Sprint2.20.11)
+- README.md / BUILD.md / versions.md / CHANGELOG.md
+- docs/ITERATION_PLAN.md
+- docs/_release/Sprint2.20.11_release_notes.md
+
+Самопроверка (локально):
+- python tools/syntax_check.py
+- .\GatePack_STABLE\qa_stage_c_2x.ps1
+- .\qa_stage_c_3x.ps1

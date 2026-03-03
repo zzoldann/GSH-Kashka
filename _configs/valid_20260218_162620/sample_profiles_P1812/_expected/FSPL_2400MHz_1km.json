@@ -1,0 +1,17 @@
+{
+  "name": "FSPL_2400MHz_1km",
+  "sprint": "Sprint2.8.23",
+  "timestamp": "2026-01-25T16:04:39+01:00",
+  "metrics": {
+    "Frequency": 2400.0,
+    "Distance (x)": 1.0,
+    "Slant distance": 1.009752,
+    "Losses (Σ)": 0.0,
+    "Pr (calc)": -51.628523,
+    "FSPL": 100.128523,
+    "FSPL max": 128.5,
+    "Margin": 28.371477,
+    "Fresnel R1 mid": 5.617363,
+    "Fade margin": 15.0
+  }
+}

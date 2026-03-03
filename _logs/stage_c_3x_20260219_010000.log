@@ -1,0 +1,47 @@
+[2026-02-19 01:00:00] === Stage C exit-gate: 3x runs (start) ===
+[2026-02-19 01:00:00] Working dir: C:\PROJECTS\Kashka\Kashka_2_18_Sprint_07
+[2026-02-19 01:00:00] Stage C script: C:\PROJECTS\Kashka\Kashka_2_18_Sprint_07\qa_stage_c.ps1
+[2026-02-19 01:00:00] Log file: C:\PROJECTS\Kashka\_logs\stage_c_3x_20260219_010000.log
+[2026-02-19 01:00:00] Step 1/3
+[2026-02-19 01:00:00] === Stage C run 1/3 ===
+[INFO] Repo root: C:\PROJECTS\Kashka\Kashka_2_18_Sprint_07
+[INFO] Shared root: C:\PROJECTS\Kashka
+[INFO] Stage C log: C:\PROJECTS\Kashka\_logs\stage_c_20260219_010001.log
+[INFO] Python selected: C:\PROJECTS\Kashka\.venv\Scripts\python.exe
+[OK] Preflight: MainWindow._update_los present.
+[OK] Preflight: exports are DTO-only (no rows = self._rows fallback).
+=== Stage C: Clean-tree scrub (pycache) ===
+[OK] clean_tree_scrub: OK
+=== Stage C: Repo preflight ===
+[FAIL] preflight_repo: exit=1
+[INFO] preflight_repo: stdout log: C:\PROJECTS\Kashka\_logs\preflight_repo.out.log
+[INFO] preflight_repo: stderr log: C:\PROJECTS\Kashka\_logs\preflight_repo.err.log
+--- STDERR ---
+  File "C:\PROJECTS\Kashka\Kashka_2_18_Sprint_07\tools\preflight_repo.py", line 240
+    return 2
+    ^^^^^^^^
+SyntaxError: 'return' outside function
+
+[FAIL] Repo preflight failed (exit=1).
+[2026-02-19 01:00:02] [FAIL] Stage C run 1/3 failed with exit code 1
+[2026-02-19 01:00:02] === FAIL DIAG: Stage C transcript tail ===
+[2026-02-19 01:00:02] [INFO] Tail(240): C:\PROJECTS\Kashka\_logs\stage_c_20260219_010001.log
+\n===== === FAIL DIAG: Stage C transcript tail === =====\n
+[INFO] Tail(240): C:\PROJECTS\Kashka\_logs\stage_c_20260219_010001.log
+**********************\nНачало записи сценария Windows PowerShell\nВремя начала: 20260219010001\nИмя пользователя: SOLTINOSTHP\Smila\nЗапуск от имени пользователя: SOLTINOSTHP\Smila\nИмя конфигурации: \nКомпьютер: SOLTINOSTHP (Microsoft Windows NT 10.0.26200.0)\nВедущее приложение: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\PROJECTS\Kashka\Kashka_2_18_Sprint_07\qa_stage_c.ps1\nИД процесса: 7688\nPSVersion: 5.1.26100.7462\nPSEdition: Desktop\nPSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7462\nBuildVersion: 10.0.26100.7462\nCLRVersion: 4.0.30319.42000\nWSManStackVersion: 3.0\nPSRemotingProtocolVersion: 2.3\nSerializationVersion: 1.1.0.1\n**********************\n[INFO] Stage C log: C:\PROJECTS\Kashka\_logs\stage_c_20260219_010001.log\n[INFO] Python selected: C:\PROJECTS\Kashka\.venv\Scripts\python.exe\n[OK] Preflight: MainWindow._update_los present.\n[OK] Preflight: exports are DTO-only (no rows = self._rows fallback).\n=== Stage C: Clean-tree scrub (pycache) ===\n[OK] clean_tree_scrub: OK\n=== Stage C: Repo preflight ===\n[FAIL] preflight_repo: exit=1\n[INFO] preflight_repo: stdout log: C:\PROJECTS\Kashka\_logs\preflight_repo.out.log\n[INFO] preflight_repo: stderr log: C:\PROJECTS\Kashka\_logs\preflight_repo.err.log\n--- STDERR ---\n  File "C:\PROJECTS\Kashka\Kashka_2_18_Sprint_07\tools\preflight_repo.py", line 240\n    return 2\n    ^^^^^^^^\nSyntaxError: 'return' outside function\n[FAIL] Repo preflight failed (exit=1).\n**********************\nКонец записи протокола Windows PowerShell\nВремя окончания: 20260219010001\n**********************
+[2026-02-19 01:00:02] === FAIL DIAG: stderr tail: preflight_repo.err.log ===
+[2026-02-19 01:00:02] [INFO] Tail(120): C:\PROJECTS\Kashka\_logs\preflight_repo.err.log
+\n===== === FAIL DIAG: stderr tail: preflight_repo.err.log === =====\n
+[INFO] Tail(120): C:\PROJECTS\Kashka\_logs\preflight_repo.err.log
+  File "C:\PROJECTS\Kashka\Kashka_2_18_Sprint_07\tools\preflight_repo.py", line 240\n    return 2\n    ^^^^^^^^\nSyntaxError: 'return' outside function
+[2026-02-19 01:00:02] === FAIL DIAG: stderr tail: docx_check.err.log ===
+[2026-02-19 01:00:02] [INFO] Tail(120): C:\PROJECTS\Kashka\_logs\docx_check.err.log
+\n===== === FAIL DIAG: stderr tail: docx_check.err.log === =====\n
+[INFO] Tail(120): C:\PROJECTS\Kashka\_logs\docx_check.err.log
+
+[2026-02-19 01:00:02] === FAIL DIAG: stderr tail: batch_dir.err.log ===
+[2026-02-19 01:00:02] [INFO] Tail(120): C:\PROJECTS\Kashka\_logs\batch_dir.err.log
+\n===== === FAIL DIAG: stderr tail: batch_dir.err.log === =====\n
+[INFO] Tail(120): C:\PROJECTS\Kashka\_logs\batch_dir.err.log
+
+[2026-02-19 01:00:02] [FAIL] Stage C failed. See log: C:\PROJECTS\Kashka\_logs\stage_c_3x_20260219_010000.log

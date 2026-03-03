@@ -1,0 +1,8 @@
+[START] 2026-02-28T21:25:47.377399+00:00Z
+[PASS] Sprint_49 exists; patching in-place
+[OK] .pth -> C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49
+[PASS] exec-hook already absent
+[OK] wrote module: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\fixpack_ui_view_menu_v1.py
+[OK] patched app.py with View menu hook
+[OK] wrote release note: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\docs\_release\Sprint2.20.49_fix6_ViewMenu_Panels.md
+[DONE] patch applied

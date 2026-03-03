@@ -1,0 +1,25 @@
+# PROMPT: GSH Kashka v2.20 Sprint/Build — Sprint_28 — START NEW CHAT (Long-Range Wireless Calc)
+
+Открой новый чат (контекст: Long-Range Wireless). Прикрепи последний рабочий исходник (Sprint_27) + этот PROMPT.
+
+Стартуй сразу со Sprint_28.
+
+Фокус Sprint_28 (P1): отчёт DOCX с матрицей MAX RANGE
+- tools/export_max_range_matrix_docx.py:
+  - headless генерация DOCX (ГОСТ-поля/Times/1.5)
+  - таблица радиопараметров (Rx sensitivity / BW / MCS / SNR / NF / Pr_req)
+  - матрицы Xmax (км) для g2g / a2g / a2a (высоты 20/50/80/100/150/300)
+  - расчётные цифры берутся из tools/max_range_table.py (одна математика)
+- docs/MAX_RANGE_MATRIX_REPORT.md: описание инструмента и параметров CLI.
+
+Документы (держать в ./docs/ и актуализировать по мере правок):
+- docs/SPRINT_PLAN.md
+- docs/ITERATION_PLAN.md
+- docs/ERROR_REGISTRY.md
+- docs/PASSPORT_RADIO_PARAMS.md
+- docs/MAX_RANGE_PRESETS.md
+
+Критерии приёмки:
+- Stage C (3x) PASS.
+- tools/export_max_range_matrix_docx.py создаёт DOCX без Qt и без падений.
+- DOCX содержит: meta-таблицу, таблицу радиопорогов, 3 матрицы Xmax.

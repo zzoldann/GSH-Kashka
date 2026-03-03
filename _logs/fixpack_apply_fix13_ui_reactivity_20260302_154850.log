@@ -1,0 +1,10 @@
+[PATCH] begin
+[OK] no project sitecustomize.py
+[OK] mission_presets normalized: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\core\mission_presets.py
+[OK] copied payload: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\fixpack_eventloop_guard_v1.py
+[OK] copied payload: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\fixpack_ui_reactivity_force_v1.py
+[OK] inserted fixpack imports after MainWindow import
+[OK] inserted hook after w=MainWindow(...)
+[OK] patched app.py
+[OK] app.py contains exec() call
+[PATCH] end

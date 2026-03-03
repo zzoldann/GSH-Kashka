@@ -1,0 +1,17 @@
+{
+  "name": "Z_Losses_Detailed_AdaptiveFresnel_M15",
+  "sprint": "Sprint2.8.23",
+  "timestamp": "2026-01-25T16:04:39+01:00",
+  "metrics": {
+    "Frequency": 915.0,
+    "Distance (x)": 5.0,
+    "Slant distance": 5.00196,
+    "Losses (Σ)": 2.804,
+    "Pr (calc)": -59.955649,
+    "FSPL": 105.651226,
+    "FSPL max": 125.695576,
+    "Margin": 20.044351,
+    "Fresnel R1 mid": 20.248375,
+    "Fade margin": 15.0
+  }
+}

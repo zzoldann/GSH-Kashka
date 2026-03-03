@@ -1,0 +1,41 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20260216165555
+Имя пользователя: SOLTINOSTHP\Smila
+Запуск от имени пользователя: SOLTINOSTHP\Smila
+Имя конфигурации: 
+Компьютер: SOLTINOSTHP (Microsoft Windows NT 10.0.26200.0)
+Ведущее приложение: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\PROJECTS\Kashka\Kashka_2_13_Sprint_28\GatePack_STABLE\qa_stage_c.ps1
+ИД процесса: 17772
+PSVersion: 5.1.26100.7462
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7462
+BuildVersion: 10.0.26100.7462
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+[INFO] Stage C log: C:\PROJECTS\Kashka\_logs\stage_c_20260216_165555.log
+[INFO] Python selected: C:\PROJECTS\Kashka\.venv\Scripts\python.exe
+[OK] Preflight: MainWindow._update_los present.
+[OK] Preflight: exports are DTO-only (no rows = self._rows fallback).
+=== Stage C: Clean-tree scrub (pycache) ===
+[OK] clean_tree_scrub: OK
+=== Stage C: Repo preflight ===
+[FAIL] Repo precheck: missing required files:
+  - icon.png
+  - kashka\app.py
+  - kashka\constants.py
+  - kashka\core\calc_link.py
+  - radio_link_calc.py
+  - requirements.txt
+  - requirements_core.txt
+  - requirements_gui.txt
+  - sample_profiles_P1812/
+  - SuperHronuS_Kashka.desktop
+[HINT] ScriptRoot: C:\PROJECTS\Kashka\Kashka_2_13_Sprint_28\GatePack_STABLE
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20260216165556
+**********************

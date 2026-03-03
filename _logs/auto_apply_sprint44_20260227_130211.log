@@ -1,0 +1,10 @@
+﻿[START] Root=C:\PROJECTS\Kashka TargetSprint=44 BaseSprint=28
+[INFO] Copy baseline -> target (robocopy /E)
+[INFO] Apply overlay -> target (robocopy /E)
+[OK] Runner present: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_44\tools\gatepack\qa_stage_c_runner.ps1
+[INFO] Inject device profiles
+[INFO] Run GatePack_STABLE Stage C
+[INFO] Run Root Stage C
+[INFO] Run UI: python -m kashka.app
+[DONE] OK. Target=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_44
+[LOG] C:\PROJECTS\Kashka\_logs\auto_apply_sprint44_20260227_130211.log

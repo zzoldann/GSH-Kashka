@@ -1,0 +1,9 @@
+[PATCH] begin
+[OK] no project sitecustomize.py
+[OK] mission_presets normalized: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\core\mission_presets.py
+[OK] copied payload: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\fixpack_eventloop_guard_v1.py
+[OK] copied payload: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\fixpack_ui_reactivity_force_v1.py
+[OK] inserted fixpack imports with indent=16
+[OK] inserted hook after w=MainWindow(...)
+[OK] app.py patched (rewrite)
+[FAIL] py_compile app.py: PyCompileError('  File "C:\\PROJECTS\\Kashka\\Kashka_2_20_Sprint_49\\kashka\\app.py", line 260\n    try:\nSyntaxError: expected \'except\' or \'finally\' block\n', 'SyntaxError', SyntaxError("expected 'except' or 'finally' block", ('C:\\PROJECTS\\Kashka\\Kashka_2_20_Sprint_49\\kashka\\app.py', 260, 4, '    try:\n', 260, -1)), 'C:\\PROJECTS\\Kashka\\Kashka_2_20_Sprint_49\\kashka\\app.py')

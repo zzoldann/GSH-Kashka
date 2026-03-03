@@ -1,0 +1,12 @@
+=== SuperHronuS Kashka v2.18 / Sprint_14 — SRC release log (reupload1) ===
+Date: 2026-02-20 (Europe/Berlin)
+Artifact: SuperHronuS_Kashka_v2_18_Sprint_14_src_reupload1.zip
+SHA256: dd93c50d2c97d7fd632dd35efa0921219d5d62be63138620eeb535cb44316923
+
+Changes (Sprint_14):
+- PASSPORT_CONTRACT: passport compliance checks (freq bands / max Pt_eff / rx sensitivity / scenario limits) with deterministic reasons.
+- Exports: report.docx/meta.txt/meta table include Passport status + reasons (UI export / headless export / batch export aligned).
+- UI export: profile snapshot includes product_id, scenario, tx_amp_db, rx_lna_db (no duplicate dict keys).
+
+Notes:
+- This log is a release note stub. Run Stage C (3×) in your environment to generate full QA logs under C:\PROJECTS\Kashka\_logs.

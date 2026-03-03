@@ -1,0 +1,19 @@
+LOG — SuperHronuS Kashka v2.20 / Sprint2.20.15
+
+Дата/время: 2026-02-24 12:30:00 CET (UTC+01:00)
+
+Изменено:
+- kashka/constants.py (Build → Sprint2.20.15)
+- tools/mat_influence_check.py (новый Stage C guard)
+- qa_stage_c.ps1 / qa_stage_c.sh (добавлен шаг MAT influence check)
+- docs/MAT_INFLUENCE_MATRIX.md (матрица влияния параметров)
+- docs/SPRINT_PLAN.md (Sprint_15 added)
+- docs/ITERATION_PLAN.md (Sprint2.20.15)
+- PROMPT_NEW_CHAT.txt (Sprint_15)
+- README.md / BUILD.md / versions.md / CHANGELOG.md
+- docs/_release/Sprint2.20.15_release_notes.md
+- docs/_release/LOG_SuperHronuS_Kashka_v2_20_Sprint_15_src.txt
+
+Критерий приёмки:
+- Stage C: PASS (stable 2x + 3x).
+- tools/mat_influence_check.py: OK.

@@ -1,0 +1,27 @@
+{
+  "app": "SuperHronuS Kashka",
+  "sprint": "Sprint2.8.65",
+  "schema": 2,
+  "timestamp": "2026-02-03T16:20:00+01:00",
+  "name": "LRW_TAISYNC_LC10W_1437MHz_36km_h10_h80_M15",
+  "inputs": {
+    "freq_mhz": 1437.0,
+    "distance_km": 36.0,
+    "tx_h_m": 10.0,
+    "rx_h_m": 80.0,
+    "pt_dbm": 40.0,
+    "tx_amp_db": 0.0,
+    "gt_dbi": 16.0,
+    "gr_dbi": 2.5,
+    "pr_req_dbm": -96.0,
+    "fade_scenario": "M15",
+    "propagation_model": "FREE_SPACE"
+  },
+  "losses": {
+    "mode": "simple",
+    "total_db": 3.0
+  },
+  "plot": {
+    "fresnel_mode": "adaptive"
+  }
+}

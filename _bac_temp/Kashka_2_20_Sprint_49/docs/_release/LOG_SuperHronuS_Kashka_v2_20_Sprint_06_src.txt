@@ -1,0 +1,23 @@
+LOG — SuperHronuS Kashka v2.20 / Sprint2.20.06
+
+Дата/время: 2026-02-23 15:00:00 Europe/Berlin
+
+Фокус:
+- Таблица/Dock: экспорт DOCX должен отражать текущий вид Rows↔Columns и включать WYSIWYG-таблицу (как на экране, включая Status).
+- QA: docx_check PASS, compare_docx_check без регресса.
+
+Изменённые файлы (ключевое):
+- kashka/io/exporters.py (DOCX: ui_table_matrix WYSIWYG + сохранение canonical table)
+- kashka/ui/main_window.py (Export DOCX использует snapshot таблицы; meta View/Dock)
+- kashka/constants.py (Build → Sprint2.20.06)
+- README.md / BUILD.md / versions.md / CHANGELOG.md
+- docs/SPRINT_PLAN.md / docs/ITERATION_PLAN.md
+- docs/_release/Sprint2.20.06_release_notes.md
+
+Самопроверка (локально):
+- python tools/syntax_check.py
+- .\GatePack_STABLE\qa_stage_c_2x.ps1
+- .\qa_stage_c_3x.ps1
+
+Примечание:
+- При transpose (Columns) WYSIWYG таблица соответствует Dock-виду; каноническая таблица остаётся для детерминированного парсинга QA-гейтом.

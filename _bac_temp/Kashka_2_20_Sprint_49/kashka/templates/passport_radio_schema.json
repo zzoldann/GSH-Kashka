@@ -1,0 +1,88 @@
+{
+  "version": "2.18",
+  "type": "radio_passport",
+  "tx": {
+    "freq_mhz_min": {
+      "type": "number",
+      "unit": "MHz"
+    },
+    "freq_mhz_max": {
+      "type": "number",
+      "unit": "MHz"
+    },
+    "freq_mhz": {
+      "type": "number",
+      "unit": "MHz"
+    },
+    "modulation": {
+      "type": "string",
+      "unit": ""
+    },
+    "pout_w": {
+      "type": "number",
+      "unit": "W"
+    },
+    "pout_dbm": {
+      "type": "number",
+      "unit": "dBm"
+    },
+    "r_out_ohm": {
+      "type": "number",
+      "unit": "ohm"
+    },
+    "harmonics_db": {
+      "type": "number",
+      "unit": "dBc"
+    },
+    "sens_in_mv": {
+      "type": "number",
+      "unit": "mV"
+    },
+    "thd_pct": {
+      "type": "number",
+      "unit": "%"
+    }
+  },
+  "rx": {
+    "freq_mhz_min": {
+      "type": "number",
+      "unit": "MHz"
+    },
+    "freq_mhz_max": {
+      "type": "number",
+      "unit": "MHz"
+    },
+    "freq_mhz": {
+      "type": "number",
+      "unit": "MHz"
+    },
+    "modulation": {
+      "type": "string",
+      "unit": ""
+    },
+    "sens_uv": {
+      "type": "number",
+      "unit": "uV"
+    },
+    "sens_dbm": {
+      "type": "number",
+      "unit": "dBm"
+    },
+    "r_in_ohm": {
+      "type": "number",
+      "unit": "ohm"
+    },
+    "selectivity_db": {
+      "type": "number",
+      "unit": "dB"
+    },
+    "pout_w": {
+      "type": "number",
+      "unit": "W"
+    },
+    "thd_pct": {
+      "type": "number",
+      "unit": "%"
+    }
+  }
+}

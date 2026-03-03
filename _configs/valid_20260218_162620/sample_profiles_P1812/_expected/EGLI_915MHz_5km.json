@@ -1,0 +1,16 @@
+{
+  "name": "EGLI_915MHz_5km",
+  "timestamp": "2026-02-15T09:51:57+01:00",
+  "metrics": {
+    "Frequency": 915.0,
+    "Distance (x)": 5.0,
+    "Slant distance": 5.000007,
+    "Losses (Σ)": 0.0,
+    "Pr (calc)": -103.125397,
+    "FSPL": 151.625397,
+    "FSPL max": 128.5,
+    "Margin": -23.125397,
+    "Fresnel R1 mid": 20.244423,
+    "Fade margin": 15.0
+  }
+}

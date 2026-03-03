@@ -1,0 +1,5 @@
+[START] 2026-02-28T00:52:38Z
+[INFO] sprint_dir=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48
+[BKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\data\product_passports.json -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix5\product_passports.json.20260228_035238.bak
+[BKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\data\product_mcs_profiles.json -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix5\product_mcs_profiles.json.20260228_035238.bak
+[ERR] passports: could not locate record list container

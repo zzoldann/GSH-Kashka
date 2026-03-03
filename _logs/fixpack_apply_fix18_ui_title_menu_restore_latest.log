@@ -1,0 +1,10 @@
+[FIX18] root=C:\PROJECTS\Kashka
+[FIX18] sprint_dir=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49
+[FIX18] copied module -> C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\fixpack_ui_title_menu_restore_v1.py
+[FIX18] main_window.py patched (hook appended)
+[FIX18] py_compile OK
+[FIX18] root=C:\PROJECTS\Kashka
+[FIX18] sprint_dir=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49
+[FIX18] copied module -> C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\fixpack_ui_title_menu_restore_v1.py
+[FIX18] main_window.py already contains hook; skipped
+[FIX18] py_compile OK

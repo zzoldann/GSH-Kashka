@@ -1,0 +1,17 @@
+{
+  "name": "Z_Losses_Detailed_Demo",
+  "sprint": "Sprint2.8.23",
+  "timestamp": "2026-01-25T16:04:39+01:00",
+  "metrics": {
+    "Frequency": 1400.0,
+    "Distance (x)": 10.0,
+    "Slant distance": 10.00098,
+    "Losses (Σ)": 3.303,
+    "Pr (calc)": -70.166487,
+    "FSPL": 115.363412,
+    "FSPL max": 125.196925,
+    "Margin": 9.833513,
+    "Fresnel R1 mid": 23.146637,
+    "Fade margin": 15.0
+  }
+}

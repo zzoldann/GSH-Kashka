@@ -1,0 +1,15 @@
+cls
+cd C:\PROJECTS\Kashka
+
+# SHA256 check + чистая распаковка
+Get-FileHash .\SuperHronuS_Kashka_v2_18_Sprint_40_src.zip -Algorithm SHA256
+Get-Content  .\SHA256_SuperHronuS_Kashka_v2_18_Sprint_40_src.txt | Select-Object -First 1
+if (Test-Path .\Kashka_2_18_Sprint_40) { Remove-Item .\Kashka_2_18_Sprint_40 -Recurse -Force }
+Expand-Archive -Path .\SuperHronuS_Kashka_v2_18_Sprint_40_src.zip -DestinationPath .\ -Force
+cd .\Kashka_2_18_Sprint_40
+
+# Stage C stable exit-gate (2× PASS):
+.\GatePack_STABLE\qa_stage_c_2x.ps1
+
+# Как увидеть UI
+.\RUN_CURRENT.cmd

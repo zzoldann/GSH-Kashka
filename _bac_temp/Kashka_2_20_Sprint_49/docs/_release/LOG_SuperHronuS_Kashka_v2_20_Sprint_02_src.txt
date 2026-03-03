@@ -1,0 +1,21 @@
+LOG — SuperHronuS Kashka v2.20 / Sprint2.20.02
+
+Дата/время: 2026-02-23 02:00:00 Europe/Berlin
+
+Фокус:
+- UI/"Параметры": доведены единицы/диапазоны/подсказки для TxAmp/Ptx_PA и Pt.
+
+Изменённые файлы (ключевое):
+- kashka/ui/main_window.py
+- kashka/ui/input_state.py
+- kashka/core/i18n.py
+- docs/UI_LEFT_PANEL.md
+- docs/ITERATION_PLAN.md
+- docs/SPRINT_PLAN.md
+- README.md / BUILD.md / versions.md / CHANGELOG.md
+
+Самопроверка (локально):
+- python tools/syntax_check.py
+- .\GatePack_STABLE\qa_stage_c_2x.ps1
+- .\qa_stage_c_3x.ps1
+

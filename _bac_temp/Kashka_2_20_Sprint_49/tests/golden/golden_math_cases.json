@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "version": "2.20",
+    "build": "Sprint2.20.16",
+    "note": "Golden math cases: validate core RF/link-budget formulas and unit consistency."
+  },
+  "cases": [
+    {
+      "id": "fspl_2400mhz_10km",
+      "type": "fspl",
+      "freq_mhz": 2400.0,
+      "dist_km": 10.0,
+      "expect_db": 120.04422483423211,
+      "tol_db": 0.001
+    },
+    {
+      "id": "inv_fspl_2400mhz_10km",
+      "type": "inv_fspl",
+      "freq_mhz": 2400.0,
+      "fspl_db": 120.04422483423211,
+      "expect_km": 10.0,
+      "tol_km": 1e-6
+    },
+    {
+      "id": "calc_link_fspl_slant",
+      "type": "calc_link",
+      "inputs": {
+        "freq_mhz": 2400.0,
+        "x_km": 10.0,
+        "h_tx_m": 10.0,
+        "h_rx_m": 1010.0,
+        "pt_dbm": 30.0,
+        "tx_amp_db": 0.0,
+        "rx_lna_db": 0.0,
+        "gt_dbi": 0.0,
+        "gr_dbi": 0.0,
+        "losses_db": 0.0,
+        "pr_req_dbm": -100.0,
+        "fade_db": 0.0,
+        "propagation_model": "FREE_SPACE",
+        "earth_k_factor": 1.0,
+        "fresnel_mode": "adaptive",
+        "fresnel_k": 0.60,
+        "scenario": "all",
+        "product_id": "all"
+      },
+      "expect": {
+        "slant_km": 10.04987562112089,
+        "fspl_db": 120.08743857205855,
+        "pr_dbm": -90.08743857205855,
+        "fspl_max_db": 130.0,
+        "margin_db": 9.912561427941455
+      },
+      "tol": {
+        "slant_km": 1e-9,
+        "fspl_db": 1e-6,
+        "pr_dbm": 1e-6,
+        "fspl_max_db": 1e-9,
+        "margin_db": 1e-6
+      },
+      "asserts": [
+        {
+          "op": "eq",
+          "left": "margin_db",
+          "right_expr": "fspl_max_db - fspl_db",
+          "tol": 1e-6
+        }
+      ]
+    },
+    {
+      "id": "model_influences_path_loss",
+      "type": "calc_link_assert",
+      "base_inputs": {
+        "freq_mhz": 900.0,
+        "x_km": 10.0,
+        "h_tx_m": 50.0,
+        "h_rx_m": 2.0,
+        "pt_dbm": 30.0,
+        "tx_amp_db": 0.0,
+        "rx_lna_db": 0.0,
+        "gt_dbi": 16.0,
+        "gr_dbi": 2.5,
+        "losses_db": 2.0,
+        "pr_req_dbm": -95.0,
+        "fade_db": 15.0,
+        "earth_k_factor": 1.0,
+        "fresnel_mode": "adaptive",
+        "fresnel_k": 0.60,
+        "scenario": "all",
+        "product_id": "all"
+      },
+      "variants": [
+        {"name": "fspl", "propagation_model": "FREE_SPACE"},
+        {"name": "hata", "propagation_model": "HATA_URBAN"}
+      ],
+      "asserts": [
+        {"op": "gt", "left": "hata.fspl_db", "right": "fspl.fspl_db", "min_delta": 1.0},
+        {"op": "lt", "left": "hata.pr_dbm", "right": "fspl.pr_dbm", "min_delta": 1.0}
+      ]
+    }
+  ]
+}

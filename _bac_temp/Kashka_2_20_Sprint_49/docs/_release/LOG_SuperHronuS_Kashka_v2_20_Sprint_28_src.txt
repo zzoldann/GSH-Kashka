@@ -1,0 +1,10 @@
+[2026-02-25 14:30:00 Europe/Berlin] SuperHronuS Kashka v2.20 / Sprint2.20.48
+
+- Added: tools/export_max_range_matrix_docx.py (DOCX report generator, headless)
+- Added: docs/MAX_RANGE_MATRIX_REPORT.md
+- Updated: kashka/constants.py (BUILD)
+- Updated: versions.md / CHANGELOG.md / README.md / BUILD.md
+- Generated: docs/_release/Sprint2.20.48_max_range_table.json/.csv
+
+Gate expectation:
+- Stage C (stable 2x + 3x): PASS

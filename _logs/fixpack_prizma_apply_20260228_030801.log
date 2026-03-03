@@ -1,0 +1,8 @@
+[START] 2026-02-28T00:08:01.870394Z
+[OK] insert: appended record into passports:list@bands
+[OK] fallback inject into root['__fixpack__prizma'] (passports)
+[STAT] passports patched=True
+[SKIP] mcs profiles already contain PRIZMA markers
+[STAT] mcs_profiles patched=True
+[OK] release label patch: touched=0
+[DONE] success

@@ -1,0 +1,45 @@
+[2026-02-24 23:03:48] === Stage C exit-gate: 3x runs (start) ===
+[2026-02-24 23:03:48] Repo root: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_20
+[2026-02-24 23:03:48] Shared root: C:\PROJECTS\Kashka
+[2026-02-24 23:03:48] Stage C script: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_20\qa_stage_c.ps1
+[2026-02-24 23:03:48] Log file: C:\PROJECTS\Kashka\_logs\stage_c_3x_20260224_230347.log
+[2026-02-24 23:03:48] Step 1/3
+[2026-02-24 23:03:48] === Stage C run 1/3 ===
+[INFO] Repo root: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_20
+[INFO] Shared root: C:\PROJECTS\Kashka
+[INFO] Stage C log: C:\PROJECTS\Kashka\_logs\stage_c_20260224_230348.log
+[INFO] Python selected: C:\PROJECTS\Kashka\.venv\Scripts\python.exe
+[OK] Preflight: MainWindow._update_los present.
+[OK] Preflight: exports are DTO-only (no rows = self._rows fallback).
+=== Stage C: Clean-tree scrub (pycache) ===
+[OK] clean_tree_scrub: OK
+=== Stage C: Repo preflight ===
+[FAIL] preflight_repo: exit=4
+[INFO] preflight_repo: stdout log: C:\PROJECTS\Kashka\_logs\preflight_repo.out.log
+[INFO] preflight_repo: stderr log: C:\PROJECTS\Kashka\_logs\preflight_repo.err.log
+[FAIL] Junk found in sprint tree (clean-tree should be clean):
+  - .pytest_cache
+
+[FAIL] Repo preflight failed (exit=4).
+[2026-02-24 23:03:49] [FAIL] Stage C run 1/3 failed with exit code 1
+[2026-02-24 23:03:49] === FAIL DIAG: Stage C transcript tail ===
+[2026-02-24 23:03:49] [INFO] Tail(240): C:\PROJECTS\Kashka\_logs\stage_c_20260224_230348.log
+\n===== === FAIL DIAG: Stage C transcript tail === =====\n
+[INFO] Tail(240): C:\PROJECTS\Kashka\_logs\stage_c_20260224_230348.log
+**********************\nНачало записи сценария Windows PowerShell\nВремя начала: 20260224230348\nИмя пользователя: SOLTINOSTHP\Smila\nЗапуск от имени пользователя: SOLTINOSTHP\Smila\nИмя конфигурации: \nКомпьютер: SOLTINOSTHP (Microsoft Windows NT 10.0.26200.0)\nВедущее приложение: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\PROJECTS\Kashka\Kashka_2_20_Sprint_20\qa_stage_c.ps1\nИД процесса: 20368\nPSVersion: 5.1.26100.7462\nPSEdition: Desktop\nPSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7462\nBuildVersion: 10.0.26100.7462\nCLRVersion: 4.0.30319.42000\nWSManStackVersion: 3.0\nPSRemotingProtocolVersion: 2.3\nSerializationVersion: 1.1.0.1\n**********************\n[INFO] Stage C log: C:\PROJECTS\Kashka\_logs\stage_c_20260224_230348.log\n[INFO] Python selected: C:\PROJECTS\Kashka\.venv\Scripts\python.exe\n[OK] Preflight: MainWindow._update_los present.\n[OK] Preflight: exports are DTO-only (no rows = self._rows fallback).\n=== Stage C: Clean-tree scrub (pycache) ===\n[OK] clean_tree_scrub: OK\n=== Stage C: Repo preflight ===\n[FAIL] preflight_repo: exit=4\n[INFO] preflight_repo: stdout log: C:\PROJECTS\Kashka\_logs\preflight_repo.out.log\n[INFO] preflight_repo: stderr log: C:\PROJECTS\Kashka\_logs\preflight_repo.err.log\n[FAIL] Junk found in sprint tree (clean-tree should be clean):\n  - .pytest_cache\n[FAIL] Repo preflight failed (exit=4).\n**********************\nКонец записи протокола Windows PowerShell\nВремя окончания: 20260224230349\n**********************
+[2026-02-24 23:03:49] === FAIL DIAG: stderr tail: preflight_repo.err.log ===
+[2026-02-24 23:03:49] [INFO] Tail(120): C:\PROJECTS\Kashka\_logs\preflight_repo.err.log
+\n===== === FAIL DIAG: stderr tail: preflight_repo.err.log === =====\n
+[INFO] Tail(120): C:\PROJECTS\Kashka\_logs\preflight_repo.err.log
+
+[2026-02-24 23:03:49] === FAIL DIAG: stderr tail: docx_check.err.log ===
+[2026-02-24 23:03:49] [INFO] Tail(120): C:\PROJECTS\Kashka\_logs\docx_check.err.log
+\n===== === FAIL DIAG: stderr tail: docx_check.err.log === =====\n
+[INFO] Tail(120): C:\PROJECTS\Kashka\_logs\docx_check.err.log
+
+[2026-02-24 23:03:49] === FAIL DIAG: stderr tail: batch_dir.err.log ===
+[2026-02-24 23:03:49] [INFO] Tail(120): C:\PROJECTS\Kashka\_logs\batch_dir.err.log
+\n===== === FAIL DIAG: stderr tail: batch_dir.err.log === =====\n
+[INFO] Tail(120): C:\PROJECTS\Kashka\_logs\batch_dir.err.log
+
+[2026-02-24 23:03:49] [FAIL] Stage C failed. See log: C:\PROJECTS\Kashka\_logs\stage_c_3x_20260224_230347.log

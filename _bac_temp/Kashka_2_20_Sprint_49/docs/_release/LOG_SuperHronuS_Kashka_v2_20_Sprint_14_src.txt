@@ -1,0 +1,16 @@
+LOG — SuperHronuS Kashka v2.20 / Sprint2.20.14
+
+Дата/время: 2026-02-24 10:00:00 CET (UTC+01:00)
+
+Изменено:
+- kashka/constants.py (Build → Sprint2.20.14)
+- kashka/ui/help_center.py (Search работает на Glossary + Tooltips)
+- docs/SPRINT_PLAN.md (Sprint_14 added)
+- docs/ITERATION_PLAN.md (Sprint2.20.14)
+- docs/_release/Sprint2.20.14_release_notes.md
+- docs/_release/LOG_SuperHronuS_Kashka_v2_20_Sprint_14_src.txt
+- README.md / BUILD.md / versions.md / CHANGELOG.md
+
+Критерий приёмки:
+- Stage C: PASS (stable 2x + 3x).
+- UI: HelpCenter → Tooltips: поиск работает; HelpCenter → Glossary: не деградировал.

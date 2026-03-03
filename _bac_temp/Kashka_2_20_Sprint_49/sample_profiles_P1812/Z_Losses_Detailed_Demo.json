@@ -1,0 +1,30 @@
+{
+  "app": "SuperHronuS Kashka",
+  "sprint": "Sprint2.8.23",
+  "schema": 2,
+  "timestamp": "2026-01-25T16:04:39+01:00",
+  "name": "Z_Losses_Detailed_Demo",
+  "inputs": {
+    "freq_mhz": 1400.0,
+    "distance_km": 10.0,
+    "tx_h_m": 10.0,
+    "rx_h_m": 150.0,
+    "pt_dbm": 30.0,
+    "gt_dbi": 16.0,
+    "gr_dbi": 2.5,
+    "pr_req_dbm": -95.0,
+    "fade_db": 15.0,
+    "propagation_model": "FREE_SPACE"
+  },
+  "losses": {
+    "mode": "detailed",
+    "total_db": 0.0,
+    "cable_len_m": 10.0,
+    "conn_n": 2,
+    "extra_db": 0.5,
+    "cable": "RG-213"
+  },
+  "plot": {
+    "fresnel_k": 0.6
+  }
+}

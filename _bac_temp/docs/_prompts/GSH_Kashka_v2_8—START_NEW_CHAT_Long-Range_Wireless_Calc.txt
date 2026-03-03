@@ -1,0 +1,96 @@
+# GSH Kashka v2.8 — START NEW CHAT (Long-range wireless Calc)
+# Version: 2.8 (фиксирована) | Sprint/Build: Sprint2.8.21 (следующий шаг после Sprint2.8.20)
+# Рабочая папка: C:\PROJECTS\Kashka
+# Shared venv (ЕДИНЫЙ ДЛЯ ВСЕХ СПРИНТОВ): C:\PROJECTS\Kashka\.venv
+# Папки спринтов (строго): C:\PROJECTS\Kashka\Kashka_2_8_Sprint_1 ... _2 ... _N
+
+## 0) РЕГЛАМЕНТ / ПРАВИЛА (обязательны)
+1) Версия (2.8) НЕ меняется без команды пользователя «фикси версию» / «релиз версии».
+2) Каждый мой «вперёд/делай дальше/делай» = +1 к Sprint (Sprint2.8.X → X+1).
+3) Каждый шаг = одна фокусная задача + самопроверка + релизный ZIP. Никаких «марафонов» и глобальных патчей.
+4) «Правило презерватива»: не принимаем “движение без прогресса”. Каждый Sprint должен давать измеримый результат:
+   - либо новая/улучшенная функция (UI/CLI/экспорт),
+   - либо снятие блокера/нестабильности пайплайна,
+   - но не просто “доки/sha ради галочки”.
+5) Стабильный exit-gate (Stage C) нельзя ломать. Если правка касается gate — только точечно и сразу проверка 3x.
+6) Clean-tree обязателен: в дереве спринта не должно быть мусора (__pycache__, *.pyc, временные выгрузки).
+   - использовать PYTHONDONTWRITEBYTECODE=1,
+   - export-dir/batch db/temp — строго в TEMP (Windows/Linux).
+7) Скрипты PowerShell/rollback/packaging — ASCII-only (никакой кириллицы в .ps1/.cmd/.bat).
+8) В каждом ответе ассистент обязан отдавать:
+   - релизный ZIP (src-only + examples) + отдельный SHA256 txt на архив,
+   - и блоки инструкций:
+     • How to see UI (short) — Windows PowerShell + Linux bash
+     • Insert into project (stable exit-gate) — Windows PowerShell + Linux bash
+     • Run stable exit-gate inside current sprint — Windows PowerShell + Linux bash
+9) Windows распаковка: Expand-Archive (unzip не использовать в инструкциях для Windows).
+10) Документация/версии (новое всегда сверху):
+   - README.md: сверху краткое описание/функционал; далее Version/Build/Изменения (актуальные).
+   - BUILD.md: Version/Build; SETUP/PREPARE (пакеты/версии); INSTALL строго: Expand-Archive/unzip → cd → запуск/сборка; «Быстрый запуск».
+   - versions.md: дата/время, Version, Build, SHA, Изменения, Спринты — новые записи ВСЕГДА выше старых.
+   - CHANGELOG.md: Version/Build/Изменения — новые записи сверху.
+   - SHA256SUMS.txt в проекте + внешний SHA256_*.txt на архив (имя без .zip.txt).
+11) Релизный архив содержит только исходники + примеры (+ docs, + gate/qa scripts, + .desktop, + icon.png).
+12) Сборка установщиков (.deb/.rpm/.exe) — только финальным скриптом, который спрашивает Да/Нет; сейчас не приоритет.
+
+## 1) ИСХОДНЫЕ ДАННЫЕ (я прикладываю в этот чат)
+Я загружаю:
+- последний релизный архив спринта (на текущий момент у меня есть SuperHronuS_Kashka_Sprint2.8.19_src.zip и/или Sprint2.8.20_src.zip),
+- SHA256 txt,
+- при необходимости логи Stage C.
+
+Твоя задача — распаковать, проанализировать, сделать следующий Sprint2.8.21 и выдать новый ZIP+SHA.
+
+## 2) КОНТЕКСТ / ПОЧЕМУ МЫ ЗДЕСЬ
+Исторически были залипания на одном месте: Stage C в PowerShell падал из-за SyntaxWarning (stderr → NativeCommandError при ErrorActionPreference=Stop).
+Эту проблему нужно считать закрытой и не возвращаться в бесконечные правки пайплайна без причины.
+
+## 3) ЧТО СДЕЛАНО (подтверждённые результаты по линии 2.8)
+Считать выполненным:
+- Sprint2.8.13: headless профили + batch-dir + regression (_expected) — базовый конвейер.
+- Sprint2.8.14–2.8.15: снятие блокеров SyntaxWarning в tools/* (raw docstrings, фильтрация) по мере обнаружения.
+- Sprint2.8.18: стандартизация DOCX-отчёта + усиление tools/docx_check.py (наличие секций/Build/Results).
+- Sprint2.8.19: документы/инструкции по копипасте без “PS C:\...>”, гейт/sha/clean-tree.
+- Sprint2.8.20: окончательная развязка “PowerShell stderr не должен валить гейт”:
+  запуск python в qa_stage_c.ps1 по exit-code, а не по шуму stderr (если этот спринт реально приложен в текущем чате).
+
+ВАЖНО: если в приложенном архиве чего-то из списка нет — фиксируешь как “на самом деле не сделано” и приводишь к факту.
+
+## 4) ЧТО ОСТАЛОСЬ (план по шагам, строго и по очереди)
+Следующие крупные блоки (выполнять по одному на Sprint):
+A) Sprint2.8.21 — UI tooltips + “(?)” + словарь/глоссарий
+   - В левой панели рядом с ключевыми параметрами добавить (?)
+   - Единый словарь аббревиатур: ptx, NF, SNRreq, FadeMargin(M), k-factor, Fresnel, VSWR, FSPL, EIRP и т.д.
+   - Тултипы в таблицах (минимум: FSPL, Pr, Margin, Losses)
+   - RU/EN синхронизация с переключателем языка
+   - Критерий приёмки: видно в UI, не ломает Stage C, есть запись в docs.
+
+B) Sprint2.8.22 — Фидеры/потери: simplified↔detailed + синхрон Σ потерь UI/таблица/экспорт
+C) Sprint2.8.23 — График: hover без дублей, якоря окон, X=distance/Y=height (минимальный безопасный объём)
+D) Sprint2.8.24 — Френель + сценарии M=10/15/20 dB dropdown + влияние на расчёт/экспорт
+E) Sprint2.8.25 — Таблица: dock справа/снизу + Строки↔Столбцы + экспорт отражает текущий вид
+
+## 5) ОБЯЗАТЕЛЬНЫЙ QA/ПРИЁМКА КАЖДОГО Sprint
+- Запуск: qa_stage_c_3x (3/3 PASS) + clean-tree (нулевой мусор)
+- Внешний SHA256 txt на архив + обновлённый SHA256SUMS.txt
+- ZIP src-only+examples+docs+qa/gate scripts, без venv, без pyc
+
+## 6) КАКИЕ ЧАТЫ/СПРИНТЫ СМОТРЕТЬ ДЛЯ КОНТЕКСТА (если “вспомнить”)
+Смотри/референс:
+1) “Sprint2_7_13 Blocker” — где были реальные залипания и требования “дай архив, не зацикливайся”.
+2) “UX Fix Sprint2.7.0” — история про Stage C/clean-tree/junk и стабилизацию гейта.
+3) “Kashka Sprint 2.5.0 План” — исходный глобальный план по UI/графику/потерям/докам.
+4) Текущий чат (v2.8) — фиксация shared venv + папки Kashka_2_8_Sprint_N + борьба с PowerShell stderr.
+
+## 7) ЗАПРОС К ТЕБЕ (что делать прямо сейчас)
+1) Распакуй приложенный архив спринта.
+2) Сверь фактическое наличие файлов/скриптов/доков (без фантазий).
+3) Реализуй Sprint2.8.21 = UI tooltips + (?) + словарь + минимум tooltips в таблицах (RU/EN).
+4) Прогони qa_stage_c_3x.
+5) Отдай релизный ZIP + SHA256 txt + обновлённый план/статус (кратко) прямо в чате.
+6) В каждом ответе обязательно добавляй блоки:
+   • How to see UI (short) — Win+Linux
+   • Insert into project (stable exit-gate) — Win+Linux
+   • Run stable exit-gate inside current sprint — Win+Linux
+
+# Get-ChildItem $env:TEMP\Kashka_StageC_logs\stage_c_3x_*.log | Sort-Object LastWriteTime -Descending | Select-Object -First 1 | % { Get-Content $_.FullName -Tail 400 }

@@ -1,0 +1,36 @@
+﻿[TARGET] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48
+[DOCS]   C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs
+[SEEDS]  C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\seeds
+[PROF]   C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\device_profiles
+
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\seeds\compare_table_seed.json
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\seeds\frequencies_add_433mhz.json
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\seeds\mission_presets_prizma_1g1.json
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\seeds\modulations_add_gfsk_prizma.json
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.19_product_mcs_profiles.json
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.25_product_mcs_profiles.json
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.26_product_mcs_profiles.json
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.27_product_mcs_profiles.json
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.28_product_mcs_profiles.json
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\GatePack_STABLE\tools\compare_docx_check.py
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\GatePack_STABLE\tools\export_compare_headless.py
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\core\mission_presets.py
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\core\preset_inputs.py
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\core\product_radio_profiles.py
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\core\profiles.py
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\data\product_mcs_profiles.json
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\io\profile_io.py
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\ui\compare_dock.py
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\tools\compare_docx_check.py
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\tools\export_compare_headless.py
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\tools\normalize_profiles.py
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\tools\fixpack48\seeds\compare_table_seed.json
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\tools\fixpack48\seeds\frequencies_add_433mhz.json
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\tools\fixpack48\seeds\mission_presets_prizma_1g1.json
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\tools\fixpack48\seeds\modulations_add_gfsk_prizma.json
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\tools\fixpack48\_overlay\docs\seeds\compare_table_seed.json
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\tools\fixpack48\_overlay\docs\seeds\frequencies_add_433mhz.json
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\tools\fixpack48\_overlay\docs\seeds\mission_presets_prizma_1g1.json
+[HIT] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\tools\fixpack48\_overlay\docs\seeds\modulations_add_gfsk_prizma.json
+
+[DONE] hits=29

@@ -1,0 +1,16 @@
+LOG — SuperHronuS Kashka v2.20 / Sprint2.20.12
+
+Дата/время: 2026-02-23 22:15:00 CET (UTC+01:00)
+
+Изменено:
+- kashka/constants.py (Build → Sprint2.20.12)
+- kashka/ui/main_window.py (Help tooltips index expanded)
+- docs/GLOSSARY.md (new)
+- docs/SPRINT_PLAN.md (Sprint_12 added)
+- docs/ITERATION_PLAN.md (Sprint2.20.12 added)
+- docs/_release/Sprint2.20.12_release_notes.md
+- docs/_release/LOG_SuperHronuS_Kashka_v2_20_Sprint_12_src.txt
+- README.md / BUILD.md / versions.md / CHANGELOG.md
+
+Критерий приёмки:
+- Stage C: PASS (stable 2x + 3x).

@@ -1,0 +1,38 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20260216193354
+Имя пользователя: SOLTINOSTHP\Smila
+Запуск от имени пользователя: SOLTINOSTHP\Smila
+Имя конфигурации: 
+Компьютер: SOLTINOSTHP (Microsoft Windows NT 10.0.26200.0)
+Ведущее приложение: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+ИД процесса: 3608
+PSVersion: 5.1.26100.7462
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7462
+BuildVersion: 10.0.26100.7462
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+== ZIP SRC ==
+[INFO] Out:    C:\PROJECTS\Kashka
+[INFO] ZIP:    SuperHronuS_Kashka_v2_13_Sprint_30_src.zip
+[INFO] SHA:    SHA256_SuperHronuS_Kashka_v2_13_Sprint_30_src.txt
+[OK] Created: C:\PROJECTS\Kashka\SuperHronuS_Kashka_v2_13_Sprint_30_src.zip
+[OK] SHA256:  ab33b056c4ad599f67fb9eed49ac6dc90810d11a8a47d0dbbe764a2c7e845332
+[OK] ZIP : C:\PROJECTS\Kashka\SuperHronuS_Kashka_v2_13_Sprint_30_src.zip
+[OK] SHA : C:\PROJECTS\Kashka\SHA256_SuperHronuS_Kashka_v2_13_Sprint_30_src.txt
+[OK] HASH: ab33b056c4ad599f67fb9eed49ac6dc90810d11a8a47d0dbbe764a2c7e845332
+== BUILD RELEASE PACKAGES ==
+C:\PROJECTS\Kashka\Kashka_2_13_Sprint_30\packaging\build_release_packages.ps1 : Не удается обработать преобразование ар
+гументов для параметра "OneFile". Не удается преобразовать значение "System.String" в тип "System.Management.Automation
+.SwitchParameter". Логические параметры поддерживают только логические значения и числа, такие как $True, $False, 1 или
+ 0.
+    + CategoryInfo          : InvalidData: (:) [build_release_packages.ps1], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : ParameterArgumentTransformationError,build_release_packages.ps1
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20260216200551
+**********************

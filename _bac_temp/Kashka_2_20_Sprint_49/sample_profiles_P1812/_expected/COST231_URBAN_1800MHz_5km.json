@@ -1,0 +1,16 @@
+{
+  "name": "COST231_URBAN_1800MHz_5km",
+  "timestamp": "2026-02-17T14:30:00+01:00",
+  "metrics": {
+    "Frequency": 1800.0,
+    "Distance (x)": 5.0,
+    "Slant distance": 5.000081,
+    "Losses (Σ)": 0.0,
+    "Fade margin": 15.0,
+    "Pr (calc)": -115.318065,
+    "FSPL": 163.818065,
+    "FSPL max": 128.5,
+    "Margin": -35.318065,
+    "Fresnel R1 mid": 14.433874
+  }
+}

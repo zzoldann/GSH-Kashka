@@ -1,0 +1,22 @@
+LOG — SuperHronuS Kashka v2.20 / Sprint2.20.17
+
+Дата/время: 2026-02-24 16:30:00 CET (UTC+01:00)
+
+Изменено:
+- kashka/constants.py (Build → Sprint2.20.17)
+- kashka/data/product_passports.json (добавлен xk_f35x, draft passport)
+- kashka/core/mission_presets.py (xk_f35x: продукт + пресеты + default)
+- kashka/templates/passport_taisync_example.json (новый)
+- kashka/templates/passport_xk_f35x_example.json (новый)
+- kashka/ui/main_window.py (паспортная сводка в UI: source of truth = product_passports.json)
+- docs/PASSPORT_RADIO_PARAMS.md (ссылки на шаблоны)
+- docs/SPRINT_PLAN.md / docs/ITERATION_PLAN.md (Sprint2.20.17)
+- PROMPT_NEW_CHAT.txt (Sprint_17)
+- README.md / BUILD.md / versions.md / CHANGELOG.md
+- docs/_release/Sprint2.20.17_release_notes.md
+- docs/_release/LOG_SuperHronuS_Kashka_v2_20_Sprint_17_src.txt
+
+Критерий приёмки:
+- UI: в списке изделий присутствует xk_f35x; кнопка "Применить изделие" работает без автозапуска.
+- Compare: для xk_f35x (incomplete=true) паспортный статус = WARN.
+- Stage C: PASS (stable 2x + 3x).

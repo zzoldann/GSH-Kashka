@@ -1,0 +1,9 @@
+﻿[START] Root=C:\PROJECTS\Kashka TargetSprint=48 BaseSprint=28
+[INFO] Copy baseline -> target (robocopy)
+[INFO] Apply overlay -> target
+[INFO] DIAG UI sources
+[INFO] GatePack_STABLE
+[INFO] Root gate
+[INFO] Run UI wrapper
+[DONE] OK. Target=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48
+[LOG] C:\PROJECTS\Kashka\_logs\auto_apply_sprint48_20260227_162419.log

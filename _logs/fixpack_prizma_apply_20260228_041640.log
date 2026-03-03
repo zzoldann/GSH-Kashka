@@ -1,0 +1,11 @@
+[START] 2026-02-28T01:16:42Z
+[INFO] sprint_dir=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48
+[BKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\data\product_passports.json -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix7\data\product_passports.json.20260228_041642.bak
+[BKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\data\product_mcs_profiles.json -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix7\data\product_mcs_profiles.json.20260228_041642.bak
+[PASS] passports: already present in 
+[PASS] mcs: already present in /xk_f35x/mcs
+[BKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\core\mission_presets.py -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix7\code\mission_presets.py.20260228_041642.bak
+[WARN] patch failed for C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\core\mission_presets.py: '"id"'
+[BKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\core\product_radio_profiles.py -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix7\code\product_radio_profiles.py.20260228_041642.bak
+[WARN] patch failed for C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\core\product_radio_profiles.py: '"id"'
+[ERR] code registry patch: no files patched (all already patched or none matched)

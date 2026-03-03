@@ -1,0 +1,23 @@
+LOG — SuperHronuS Kashka v2.20 / Sprint2.20.08
+
+Дата/время: 2026-02-23 17:30:00 Europe/Berlin
+
+Фокус:
+- WYSIWYG export: заливки статусов (OK/WARNING/FAIL) в report_table.docx.
+- UI→Export детерминизм: оператор видит тот же статус/фон, который уходит в DOCX.
+
+Изменённые файлы (ключевое):
+- kashka/ui/results_dock.py (Status cells: background brush OK/WARN/FAIL, палитра как в Compare)
+- kashka/ui/main_window.py (snapshot cell_bg для Results table + передача в export_bundle_zip)
+- kashka/io/exporters.py (bundle/report_table.docx → export_table_matrix_to_docx_wysiwyg(..., cell_bg=...))
+- kashka/constants.py (Build → Sprint2.20.08)
+- README.md / BUILD.md / versions.md / CHANGELOG.md
+- docs/_release/Sprint2.20.08_release_notes.md
+
+Самопроверка (локально):
+- python tools/syntax_check.py
+- .\GatePack_STABLE\qa_stage_c_2x.ps1
+- .\qa_stage_c_3x.ps1
+
+Примечание:
+- Snapshot `cell_bg` подсвечивает только ячейки статуса, чтобы не ломать табличную структуру и не провоцировать дрейф в docx_check.

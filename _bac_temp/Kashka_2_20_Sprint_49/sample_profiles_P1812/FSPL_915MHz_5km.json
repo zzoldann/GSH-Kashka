@@ -1,0 +1,14 @@
+{
+  "app": "SuperHronuS Kashka",
+  "sprint": "Sprint2.8.23",
+  "schema": 2,
+  "timestamp": "2026-01-25T16:04:39+01:00",
+  "name": "FSPL_915MHz_5km",
+  "inputs": {
+    "freq_mhz": 915.0,
+    "distance_km": 5.0,
+    "propagation_model": "FREE_SPACE"
+  },
+  "losses": {},
+  "plot": {}
+}

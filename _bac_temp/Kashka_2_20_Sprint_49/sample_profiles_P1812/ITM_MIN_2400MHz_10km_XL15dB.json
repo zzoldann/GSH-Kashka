@@ -1,0 +1,27 @@
+{
+  "name": "ITM_MIN_2400MHz_10km_XL15dB",
+  "inputs": {
+    "freq_mhz": 2400,
+    "x_km": 10,
+    "h_tx_m": 10,
+    "h_rx_m": 150,
+
+    "pt_dbm": 30,
+    "gt_dbi": 16,
+    "gr_dbi": 2.5,
+
+    "pr_req_dbm": -95,
+    "fade_db": 15,
+
+    "propagation_model": "ITM_MIN",
+    "itm_excess_loss_db": 15
+  },
+  "losses": {
+    "mode": "simple",
+    "total_db": 0
+  },
+  "plot": {
+    "fresnel_mode": "manual",
+    "fresnel_k": 0.6
+  }
+}

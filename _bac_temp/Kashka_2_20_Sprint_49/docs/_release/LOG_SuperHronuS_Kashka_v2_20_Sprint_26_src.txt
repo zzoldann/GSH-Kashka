@@ -1,0 +1,14 @@
+LOG — SuperHronuS Kashka v2.20 / Sprint2.20.26
+
+Дата/время: 2026-02-25 12:00:00 Europe/Berlin
+
+Изменено:
+- kashka/constants.py (Build → Sprint2.20.26)
+- kashka/data/product_passports.json (XK-F35x: RxSens condition, BW options, sources, estimate flags; incomplete=false)
+- kashka/data/product_mcs_profiles.json (добавлен xk_f35x: ref BW + notes + source)
+- kashka/core/passport_contract.py (rx_sens_is_estimate: FAIL→WARN для Pr_req лучше паспорта)
+- tools/max_range_table.py (BW scaling по паспорту: passport_rx_sens_scaled)
+- docs/PASSPORT_RADIO_PARAMS.md (секция XK-F35x обновлена)
+- docs/_release/Sprint2.20.26_* (таблицы и снапшоты)
+- versions.md / CHANGELOG.md / README.md / BUILD.md (новое сверху)
+

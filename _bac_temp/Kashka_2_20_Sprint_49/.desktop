@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=GSH Kashka Long-Range Wireless Calc
+Exec=python3 -m kashka.app
+Icon=icon
+Terminal=false
+Categories=Development;Science;

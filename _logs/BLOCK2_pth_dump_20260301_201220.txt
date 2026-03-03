@@ -1,0 +1,9 @@
+﻿=== PTH DUMP @ C:\PROJECTS\Kashka\.venv\Lib\site-packages ===
+
+=== C:\PROJECTS\Kashka\.venv\Lib\site-packages\00_kashka_fixpack_bootstrap.pth ===
+import kashka_fixpack_bootstrap
+
+
+=== C:\PROJECTS\Kashka\.venv\Lib\site-packages\kashka_active_sprint.pth ===
+C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49
+

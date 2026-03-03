@@ -1,0 +1,28 @@
+{
+  "id": "gsh_prizma_1_g1",
+  "vendor": "GSH",
+  "product": "GSH PRIZMA 1.G1",
+  "rf": {
+    "freq_mhz_default": 433,
+    "freq_mhz_min": 300,
+    "freq_mhz_max": 500
+  },
+  "modulations": [
+    "GFSK (PRIZMA)"
+  ],
+  "channels": {
+    "n_min": 1,
+    "n_max": 10,
+    "per_channel_power_delta_db_formula": "-10*log10(N)"
+  },
+  "fresnel_policy": {
+    "applies_below_mhz": 500,
+    "impact_cap": 0.1
+  },
+  "ui_targets": [
+    "Mission presets: Product+Preset",
+    "Track: Frequency 433 MHz",
+    "Threshold&Margin: Modulation GFSK (PRIZMA)",
+    "Compare table: add PRIZMA row"
+  ]
+}

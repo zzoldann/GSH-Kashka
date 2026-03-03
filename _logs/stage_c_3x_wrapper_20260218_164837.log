@@ -1,0 +1,29 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20260218164837
+Имя пользователя: SOLTINOSTHP\Smila
+Запуск от имени пользователя: SOLTINOSTHP\Smila
+Имя конфигурации: 
+Компьютер: SOLTINOSTHP (Microsoft Windows NT 10.0.26200.0)
+Ведущее приложение: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+ИД процесса: 16024
+PSVersion: 5.1.26100.7462
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7462
+BuildVersion: 10.0.26100.7462
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] batch-dir strict: OK (12 profiles)
+[OK] Stage C gate passed.
+[2026-02-18 16:49:09] === Stage C exit-gate: 3x runs PASS (3/3) ===
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20260218164909
+**********************

@@ -1,0 +1,11 @@
+[START] 2026-02-28T21:01:04.689056+00:00Z
+[INFO] src_sprint=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48
+[INFO] sprint_dir=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49
+[PASS] Sprint_49 exists; patching in-place
+[OK] .pth -> C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49
+[PASS] exec-hook already absent
+[OK] wrote module: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\fixpack_ui_force_mission_presets_v2.py
+[OK] wrote module: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\fixpack_ui_leftpanel_layout_v6.py
+[OK] patched app.py with fix5 hooks
+[OK] wrote release note: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\docs\_release\Sprint2.20.49_fix5_UI_Presets_LeftPanel.md
+[DONE] patch applied

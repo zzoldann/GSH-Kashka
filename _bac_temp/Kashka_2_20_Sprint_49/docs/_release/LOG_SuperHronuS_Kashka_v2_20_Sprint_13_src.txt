@@ -1,0 +1,18 @@
+LOG — SuperHronuS Kashka v2.20 / Sprint2.20.13
+
+Дата/время: 2026-02-23 23:00:00 CET (UTC+01:00)
+
+Изменено:
+- kashka/constants.py (Build → Sprint2.20.13)
+- kashka/core/i18n.py (help_search*, help_units_legend* RU/EN)
+- kashka/ui/help_center.py (Glossary search + units legend)
+- docs/GLOSSARY.md (units legend RU/EN)
+- docs/SPRINT_PLAN.md (Sprint_13 added)
+- docs/ITERATION_PLAN.md (Sprint2.20.13)
+- docs/_release/Sprint2.20.13_release_notes.md
+- docs/_release/LOG_SuperHronuS_Kashka_v2_20_Sprint_13_src.txt
+- README.md / BUILD.md / versions.md / CHANGELOG.md
+
+Критерий приёмки:
+- Stage C: PASS (stable 2x + 3x).
+- UI: HelpCenter → Glossary: поиск работает; легенда единиц отображается RU/EN.

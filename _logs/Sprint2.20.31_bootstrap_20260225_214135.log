@@ -1,0 +1,56 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20260225214136
+Имя пользователя: SOLTINOSTHP\Smila
+Запуск от имени пользователя: SOLTINOSTHP\Smila
+Имя конфигурации: 
+Компьютер: SOLTINOSTHP (Microsoft Windows NT 10.0.26200.0)
+Ведущее приложение: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+ИД процесса: 6760
+PSVersion: 5.1.26100.7462
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7462
+BuildVersion: 10.0.26100.7462
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Транскрибирование запущено, выходной файл C:\PROJECTS\Kashka\_logs\Sprint2.20.31_bootstrap_20260225_214135.log
+PS C:\PROJECTS\Kashka> certutil -hashfile .\Kashka_Sprint31_Bootstrap_Windows_v2.zip SHA256
+Хэш SHA256 .\Kashka_Sprint31_Bootstrap_Windows_v2.zip:
+1c2e930205a9d20dc94c5e3684c836f3450c9202b9a09d1669357e95006e4ce1
+CertUtil: -hashfile — команда успешно выполнена.
+PS C:\PROJECTS\Kashka> type .\SHA256_Kashka_Sprint31_Bootstrap_Windows_v2.txt
+1c2e930205a9d20dc94c5e3684c836f3450c9202b9a09d1669357e95006e4ce1  Kashka_Sprint31_Bootstrap_Windows_v2.zip
+PS C:\PROJECTS\Kashka> Expand-Archive -Path .\Kashka_Sprint31_Bootstrap_Windows_v2.zip -DestinationPath .\_bootstrap_31_v2 -Force
+PS C:\PROJECTS\Kashka> Copy-Item -Force .\_bootstrap_31_v2\RUN_BOOTSTRAP_SPRINT31.ps1 .\
+PS C:\PROJECTS\Kashka> powershell -ExecutionPolicy Bypass -File .\RUN_BOOTSTRAP_SPRINT31.ps1 -BaseSprint 28 -TargetSprint 31 -ForceRebuild -RunStageC
+=== Stage C: compare-docx + compare_docx_check ===
+[OK] compare_export: OK
+[OK] compare_docx_check: OK
+[OK] Compare DOCX export + compare_docx_check: OK
+
+=== Stage C: batch-dir (strict) ===
+[OK] batch_dir: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] batch-dir strict: OK (12 profiles)
+[OK] Stage C gate passed.
+[2026-02-25 21:42:57] === Stage C exit-gate: PASS (3/3) ===
+[OK]   DONE. Target sprint ready: Kashka_2_20_Sprint_31
+PS C:\PROJECTS\Kashka> Stop-Transcript
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20260225214521
+**********************

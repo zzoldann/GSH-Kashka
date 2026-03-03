@@ -1,0 +1,82 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20260227015557
+Имя пользователя: SOLTINOSTHP\Smila
+Запуск от имени пользователя: SOLTINOSTHP\Smila
+Имя конфигурации: 
+Компьютер: SOLTINOSTHP (Microsoft Windows NT 10.0.26200.0)
+Ведущее приложение: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\PROJECTS\Kashka\Kashka_2_20_Sprint_41\tools\gatepack\qa_stage_c_runner.ps1 -Runs 3 -BaseDir C:\PROJECTS\Kashka\Kashka_2_20_Sprint_41\GatePack_STABLE
+ИД процесса: 1460
+PSVersion: 5.1.26100.7462
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7462
+BuildVersion: 10.0.26100.7462
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+[INFO] Stage C log: C:\PROJECTS\Kashka\_logs\stage_c_20260227_015557.log
+[INFO] Python selected: C:\PROJECTS\Kashka\.venv\Scripts\python.exe
+[OK] Preflight: MainWindow._update_los present.
+[OK] Preflight: exports are DTO-only (no rows = self._rows fallback).
+=== Stage C: Clean-tree scrub (caches/junk) ===
+[OK] clean_tree_scrub: OK
+=== Stage C: Repo preflight ===
+[OK] preflight_repo: OK
+[OK] Repo preflight: OK
+=== Stage C: ASCII-only scripts ===
+[OK] ascii_only: OK
+[OK] ASCII-only scripts: OK
+=== Stage C: PowerShell parse check ===
+[OK] PowerShell parse: OK (.\pack_src_zip_sha.ps1)
+[OK] PowerShell parse: OK (.\build_release_packages.ps1)
+[OK] PowerShell parse: OK (.\make_log_SuperHronuS_Kashka_v2_13_Sprint_XX_src.ps1)
+=== Stage C: Syntax check ===
+[OK] syntax_check: OK
+[OK] Syntax check: OK
+=== Stage C: Regression ===
+[OK] regression: OK
+[OK] Regression passed.
+=== Stage C: MAT influence check ===
+[OK] mat_influence: OK
+[OK] MAT influence check: OK
+=== Stage C: Golden math check ===
+[OK] golden_math: OK
+[OK] Golden math check: OK
+
+=== Stage C: export-dir + DOCX check ===
+[OK] export_dir: OK
+[OK] docx_check: OK
+[OK] DOCX export + docx_check: OK
+
+=== Stage C: export-zip + bundle_check ===
+[OK] export_zip: OK
+[OK] bundle_check: OK
+[OK] Bundle ZIP export + bundle_check: OK
+
+=== Stage C: compare-docx + compare_docx_check ===
+[OK] compare_export: OK
+[OK] compare_docx_check: OK
+[OK] Compare DOCX export + compare_docx_check: OK
+
+=== Stage C: batch-dir (strict) ===
+[OK] batch_dir: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] docx_check: OK
+[OK] batch-dir strict: OK (12 profiles)
+[OK] Stage C gate passed.
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20260227015618
+**********************

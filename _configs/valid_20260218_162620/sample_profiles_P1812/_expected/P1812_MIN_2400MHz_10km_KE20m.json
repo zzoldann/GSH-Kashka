@@ -1,0 +1,17 @@
+{
+  "name": "P1812_MIN_2400MHz_10km_KE20m",
+  "sprint": "Sprint2.13.13",
+  "timestamp": "2026-02-15T23:30:00+01:00",
+  "metrics": {
+    "Frequency": 2400.0,
+    "Distance (x)": 10.0,
+    "Slant distance": 10.0,
+    "Losses (Σ)": 0.0,
+    "Pr (calc)": -88.821806,
+    "FSPL": 137.321806,
+    "FSPL max": 128.5,
+    "Margin": -8.821806,
+    "Fresnel R1 mid": 17.67767,
+    "Fade margin": 15.0
+  }
+}

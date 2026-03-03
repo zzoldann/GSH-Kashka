@@ -1,0 +1,18 @@
+LOG — SuperHronuS Kashka v2.20 / Sprint2.20.27
+
+Дата/время: 2026-02-25 13:00:00 Europe/Berlin
+
+Изменено (ключевое):
+- kashka/constants.py (Build → Sprint2.20.27)
+- kashka/data/product_mcs_profiles.json
+  - xk_f35x: добавлена MCS reference-таблица (SNRref из 802.11 MCS chart) + NF_fit под -103 dBm @5MHz
+  - для MCS рассчитан pr_req_dbm_est
+- kashka/data/product_passports.json
+  - xk_f35x: mcs_default_id + mcs_profiles_file
+  - добавлены производные поля: rx_sens_ref_thermal_dbm / rx_sens_ref_nf_plus_snr_db / rx_sens_ref_nf_db_fit
+- tools/max_range_table.py
+  - добавлен CLI флаг --xk-mcs
+  - manual-режим: pr_req_dbm берётся из pr_req_dbm_est('xk_f35x', mcs)
+- docs/PASSPORT_RADIO_PARAMS.md (добавлена таблица XK MCS/SNRref/Pr_req_est)
+- docs/_release/Sprint2.20.27_* (таблицы и снапшоты)
+- versions.md / CHANGELOG.md / README.md / BUILD.md (новое сверху)

@@ -1,0 +1,20 @@
+[FIX18] MainWindow class patched
+[FIX18] MainWindow.__init__ post-hook
+[FIX18] title hook installed
+[FIX18] menu install error=RuntimeError('Internal C++ object (PySide6.QtWidgets.QMenu) already deleted.')
+[FIX18] MainWindow class patched
+[FIX18] MainWindow.__init__ post-hook
+[FIX18] title hook installed
+[FIX18] menu install error=RuntimeError('Internal C++ object (PySide6.QtWidgets.QMenu) already deleted.')
+[FIX18] MainWindow class patched
+[FIX18] MainWindow.__init__ post-hook
+[FIX18] title hook installed
+[FIX18] menu install error=RuntimeError('Internal C++ object (PySide6.QtWidgets.QMenu) already deleted.')
+[FIX18] MainWindow class patched
+[FIX18] MainWindow.__init__ post-hook
+[FIX18] title hook installed
+[FIX18] menu install error=RuntimeError('Internal C++ object (PySide6.QtWidgets.QMenu) already deleted.')
+[FIX18] MainWindow class patched
+[FIX18] MainWindow.__init__ post-hook
+[FIX18] title hook installed
+[FIX18] menu install error=RuntimeError('Internal C++ object (PySide6.QtWidgets.QMenu) already deleted.')

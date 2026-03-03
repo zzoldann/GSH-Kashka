@@ -1,0 +1,16 @@
+{
+  "name": "HATA_URBAN_900MHz_5km",
+  "timestamp": "2026-02-15T10:20:34+01:00",
+  "metrics": {
+    "Frequency": 900.0,
+    "Distance (x)": 5.0,
+    "Slant distance": 5.000081,
+    "Losses (Σ)": 1.0,
+    "Pr (calc)": -103.524404,
+    "FSPL": 151.024404,
+    "FSPL max": 118.5,
+    "Margin": -32.524404,
+    "Fresnel R1 mid": 20.41258,
+    "Fade margin": 15.0
+  }
+}

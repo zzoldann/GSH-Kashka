@@ -1,0 +1,7 @@
+[PASS] .pth already set
+[OK] wrote module: fixpack_ui_probe_v1.py
+[OK] wrote module: fixpack_ui_layout_leftpane_v4.py
+[OK] wrote module: fixpack_ui_calc_dispatch_v3.py
+[BKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\app.py -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.49_fix4\code\app.py.20260228_214715.bak
+[OK] app.py patched fix4
+[DONE] patch applied

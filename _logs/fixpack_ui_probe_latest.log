@@ -1,0 +1,736 @@
+[T300] mainwindow=MainWindow
+[T300] QPushButton count=10
+[T300] BTN text='Экспорт CSV' obj='' enabled=True
+[T300] BTN text='Сравнить' obj='' enabled=True
+[T300] BTN text='Применить' obj='' enabled=True
+[T300] BTN text='Применить изделие' obj='' enabled=True
+[T300] BTN text='Экспорт DOCX' obj='' enabled=True
+[T300] BTN text='Расчёт' obj='' enabled=True
+[T300] BTN text='Копировать A' obj='' enabled=True
+[T300] BTN text='Применить' obj='' enabled=True
+[T300] BTN text='Копировать B' obj='' enabled=True
+[T300] BTN text='Применить + расчёт' obj='' enabled=True
+[T300] QAction count=79
+[T300] ACT text='Transforms' enabled=True
+[T300] ACT text='Downsample' enabled=True
+[T300] ACT text='Average' enabled=True
+[T300] ACT text='Alpha' enabled=True
+[T300] ACT text='Grid' enabled=True
+[T300] ACT text='Points' enabled=True
+[T300] ACT text='3 button' enabled=True
+[T300] ACT text='1 button' enabled=True
+[T300] ACT text='Файл' enabled=True
+[T300] ACT text='Справочник' enabled=True
+[T300] ACT text='Вид' enabled=True
+[T300] ACT text='Таблица' enabled=True
+[T300] ACT text='Помощь' enabled=True
+[T300] ACT text='Таблица справа' enabled=True
+[T300] ACT text='Таблица снизу' enabled=True
+[T300] ACT text='Таблица слева' enabled=True
+[T300] ACT text='Таблица сверху' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Поменять Строки ↔ Столбцы таблицы' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Файл' enabled=True
+[T300] ACT text='Справочник' enabled=True
+[T300] ACT text='Вид' enabled=True
+[T300] ACT text='Таблица' enabled=True
+[T300] ACT text='Помощь' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='View All' enabled=True
+[T300] ACT text='X axis' enabled=True
+[T300] ACT text='Y axis' enabled=True
+[T300] ACT text='Mouse Mode' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='act_view_hmax' enabled=True
+[T300] ACT text='act_view_hstep' enabled=True
+[T300] ACT text='act_view_xmax' enabled=True
+[T300] ACT text='Импорт профиля…' enabled=True
+[T300] ACT text='Экспорт профиля…' enabled=True
+[T300] ACT text='Экспорт CSV…' enabled=True
+[T300] ACT text='Экспорт DOCX…' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Пакетный экспорт (ZIP)…' enabled=True
+[T300] ACT text='Экспорт графика в PNG…' enabled=True
+[T300] ACT text='Копировать график (изображение)' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Выход' enabled=True
+[T300] ACT text='Справка' enabled=True
+[T300] ACT text='О программе' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Русский' enabled=True
+[T300] ACT text='English' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Показать/скрыть таблицу' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Таблица профилей…' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Сброс раскладки UI' enabled=True
+[T300] ACT text='Сброс вида графика' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='График' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Язык' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Показать/скрыть левую панель' enabled=True
+[T300] ACT text='Сжать левую панель (-25%)' enabled=True
+[T300] ACT text='Расширить левую панель (+25%)' enabled=True
+[T300] ACT text='Сбросить ширины панелей' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Отключить горизонтальный скролл (левая панель)' enabled=True
+[T300] ACT text='Ограничить ширину полей ввода (левая панель)' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Диагностика: Дамп панелей (лог)' enabled=True
+[T300] ACT text='Показать/скрыть левую панель' enabled=True
+[T300] ACT text='Левая панель: узко (25%)' enabled=True
+[T300] ACT text='Левая панель: нормально (32%)' enabled=True
+[T300] ACT text='Левая панель: широко (40%)' enabled=True
+[T300] ACT text='Диагностика: Дамп Splitter (лог)' enabled=True
+[T300] ACT text='Конвертер dBm → W…' enabled=True
+[T1200] mainwindow=MainWindow
+[T1200] QPushButton count=10
+[T1200] BTN text='Экспорт CSV' obj='' enabled=True
+[T1200] BTN text='Сравнить' obj='' enabled=True
+[T1200] BTN text='Применить' obj='' enabled=True
+[T1200] BTN text='Применить изделие' obj='' enabled=True
+[T1200] BTN text='Экспорт DOCX' obj='' enabled=True
+[T1200] BTN text='Расчёт' obj='' enabled=True
+[T1200] BTN text='Копировать A' obj='' enabled=True
+[T1200] BTN text='Применить' obj='' enabled=True
+[T1200] BTN text='Копировать B' obj='' enabled=True
+[T1200] BTN text='Применить + расчёт' obj='' enabled=True
+[T1200] QAction count=79
+[T1200] ACT text='Transforms' enabled=True
+[T1200] ACT text='Downsample' enabled=True
+[T1200] ACT text='Average' enabled=True
+[T1200] ACT text='Alpha' enabled=True
+[T1200] ACT text='Grid' enabled=True
+[T1200] ACT text='Points' enabled=True
+[T1200] ACT text='3 button' enabled=True
+[T1200] ACT text='1 button' enabled=True
+[T1200] ACT text='Файл' enabled=True
+[T1200] ACT text='Справочник' enabled=True
+[T1200] ACT text='Вид' enabled=True
+[T1200] ACT text='Таблица' enabled=True
+[T1200] ACT text='Помощь' enabled=True
+[T1200] ACT text='Таблица справа' enabled=True
+[T1200] ACT text='Таблица снизу' enabled=True
+[T1200] ACT text='Таблица слева' enabled=True
+[T1200] ACT text='Таблица сверху' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Поменять Строки ↔ Столбцы таблицы' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Файл' enabled=True
+[T1200] ACT text='Справочник' enabled=True
+[T1200] ACT text='Вид' enabled=True
+[T1200] ACT text='Таблица' enabled=True
+[T1200] ACT text='Помощь' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='View All' enabled=True
+[T1200] ACT text='X axis' enabled=True
+[T1200] ACT text='Y axis' enabled=True
+[T1200] ACT text='Mouse Mode' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='act_view_hmax' enabled=True
+[T1200] ACT text='act_view_hstep' enabled=True
+[T1200] ACT text='act_view_xmax' enabled=True
+[T1200] ACT text='Импорт профиля…' enabled=True
+[T1200] ACT text='Экспорт профиля…' enabled=True
+[T1200] ACT text='Экспорт CSV…' enabled=True
+[T1200] ACT text='Экспорт DOCX…' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Пакетный экспорт (ZIP)…' enabled=True
+[T1200] ACT text='Экспорт графика в PNG…' enabled=True
+[T1200] ACT text='Копировать график (изображение)' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Выход' enabled=True
+[T1200] ACT text='Справка' enabled=True
+[T1200] ACT text='О программе' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Русский' enabled=True
+[T1200] ACT text='English' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Показать/скрыть таблицу' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Таблица профилей…' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Сброс раскладки UI' enabled=True
+[T1200] ACT text='Сброс вида графика' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='График' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Язык' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Показать/скрыть левую панель' enabled=True
+[T1200] ACT text='Сжать левую панель (-25%)' enabled=True
+[T1200] ACT text='Расширить левую панель (+25%)' enabled=True
+[T1200] ACT text='Сбросить ширины панелей' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Отключить горизонтальный скролл (левая панель)' enabled=True
+[T1200] ACT text='Ограничить ширину полей ввода (левая панель)' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Диагностика: Дамп панелей (лог)' enabled=True
+[T1200] ACT text='Показать/скрыть левую панель' enabled=True
+[T1200] ACT text='Левая панель: узко (25%)' enabled=True
+[T1200] ACT text='Левая панель: нормально (32%)' enabled=True
+[T1200] ACT text='Левая панель: широко (40%)' enabled=True
+[T1200] ACT text='Диагностика: Дамп Splitter (лог)' enabled=True
+[T1200] ACT text='Конвертер dBm → W…' enabled=True
+[T3000] mainwindow=MainWindow
+[T3000] QPushButton count=10
+[T3000] BTN text='Экспорт CSV' obj='' enabled=True
+[T3000] BTN text='Сравнить' obj='' enabled=True
+[T3000] BTN text='Применить' obj='' enabled=True
+[T3000] BTN text='Применить изделие' obj='' enabled=True
+[T3000] BTN text='Экспорт DOCX' obj='' enabled=True
+[T3000] BTN text='Расчёт' obj='' enabled=True
+[T3000] BTN text='Копировать A' obj='' enabled=True
+[T3000] BTN text='Применить' obj='' enabled=True
+[T3000] BTN text='Копировать B' obj='' enabled=True
+[T3000] BTN text='Применить + расчёт' obj='' enabled=True
+[T3000] QAction count=79
+[T3000] ACT text='Transforms' enabled=True
+[T3000] ACT text='Downsample' enabled=True
+[T3000] ACT text='Average' enabled=True
+[T3000] ACT text='Alpha' enabled=True
+[T3000] ACT text='Grid' enabled=True
+[T3000] ACT text='Points' enabled=True
+[T3000] ACT text='3 button' enabled=True
+[T3000] ACT text='1 button' enabled=True
+[T3000] ACT text='Файл' enabled=True
+[T3000] ACT text='Справочник' enabled=True
+[T3000] ACT text='Вид' enabled=True
+[T3000] ACT text='Таблица' enabled=True
+[T3000] ACT text='Помощь' enabled=True
+[T3000] ACT text='Таблица справа' enabled=True
+[T3000] ACT text='Таблица снизу' enabled=True
+[T3000] ACT text='Таблица слева' enabled=True
+[T3000] ACT text='Таблица сверху' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Поменять Строки ↔ Столбцы таблицы' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Файл' enabled=True
+[T3000] ACT text='Справочник' enabled=True
+[T3000] ACT text='Вид' enabled=True
+[T3000] ACT text='Таблица' enabled=True
+[T3000] ACT text='Помощь' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='View All' enabled=True
+[T3000] ACT text='X axis' enabled=True
+[T3000] ACT text='Y axis' enabled=True
+[T3000] ACT text='Mouse Mode' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='act_view_hmax' enabled=True
+[T3000] ACT text='act_view_hstep' enabled=True
+[T3000] ACT text='act_view_xmax' enabled=True
+[T3000] ACT text='Импорт профиля…' enabled=True
+[T3000] ACT text='Экспорт профиля…' enabled=True
+[T3000] ACT text='Экспорт CSV…' enabled=True
+[T3000] ACT text='Экспорт DOCX…' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Пакетный экспорт (ZIP)…' enabled=True
+[T3000] ACT text='Экспорт графика в PNG…' enabled=True
+[T3000] ACT text='Копировать график (изображение)' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Выход' enabled=True
+[T3000] ACT text='Справка' enabled=True
+[T3000] ACT text='О программе' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Русский' enabled=True
+[T3000] ACT text='English' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Показать/скрыть таблицу' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Таблица профилей…' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Сброс раскладки UI' enabled=True
+[T3000] ACT text='Сброс вида графика' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='График' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Язык' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Показать/скрыть левую панель' enabled=True
+[T3000] ACT text='Сжать левую панель (-25%)' enabled=True
+[T3000] ACT text='Расширить левую панель (+25%)' enabled=True
+[T3000] ACT text='Сбросить ширины панелей' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Отключить горизонтальный скролл (левая панель)' enabled=True
+[T3000] ACT text='Ограничить ширину полей ввода (левая панель)' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Диагностика: Дамп панелей (лог)' enabled=True
+[T3000] ACT text='Показать/скрыть левую панель' enabled=True
+[T3000] ACT text='Левая панель: узко (25%)' enabled=True
+[T3000] ACT text='Левая панель: нормально (32%)' enabled=True
+[T3000] ACT text='Левая панель: широко (40%)' enabled=True
+[T3000] ACT text='Диагностика: Дамп Splitter (лог)' enabled=True
+[T3000] ACT text='Конвертер dBm → W…' enabled=True
+[T7000] mainwindow=MainWindow
+[T7000] QPushButton count=10
+[T7000] BTN text='Экспорт CSV' obj='' enabled=True
+[T7000] BTN text='Сравнить' obj='' enabled=True
+[T7000] BTN text='Применить' obj='' enabled=True
+[T7000] BTN text='Применить изделие' obj='' enabled=True
+[T7000] BTN text='Экспорт DOCX' obj='' enabled=True
+[T7000] BTN text='Расчёт' obj='' enabled=True
+[T7000] BTN text='Копировать A' obj='' enabled=True
+[T7000] BTN text='Применить' obj='' enabled=True
+[T7000] BTN text='Копировать B' obj='' enabled=True
+[T7000] BTN text='Применить + расчёт' obj='' enabled=True
+[T7000] QAction count=79
+[T7000] ACT text='Transforms' enabled=True
+[T7000] ACT text='Downsample' enabled=True
+[T7000] ACT text='Average' enabled=True
+[T7000] ACT text='Alpha' enabled=True
+[T7000] ACT text='Grid' enabled=True
+[T7000] ACT text='Points' enabled=True
+[T7000] ACT text='3 button' enabled=True
+[T7000] ACT text='1 button' enabled=True
+[T7000] ACT text='Файл' enabled=True
+[T7000] ACT text='Справочник' enabled=True
+[T7000] ACT text='Вид' enabled=True
+[T7000] ACT text='Таблица' enabled=True
+[T7000] ACT text='Помощь' enabled=True
+[T7000] ACT text='Таблица справа' enabled=True
+[T7000] ACT text='Таблица снизу' enabled=True
+[T7000] ACT text='Таблица слева' enabled=True
+[T7000] ACT text='Таблица сверху' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Поменять Строки ↔ Столбцы таблицы' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Файл' enabled=True
+[T7000] ACT text='Справочник' enabled=True
+[T7000] ACT text='Вид' enabled=True
+[T7000] ACT text='Таблица' enabled=True
+[T7000] ACT text='Помощь' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='View All' enabled=True
+[T7000] ACT text='X axis' enabled=True
+[T7000] ACT text='Y axis' enabled=True
+[T7000] ACT text='Mouse Mode' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='act_view_hmax' enabled=True
+[T7000] ACT text='act_view_hstep' enabled=True
+[T7000] ACT text='act_view_xmax' enabled=True
+[T7000] ACT text='Импорт профиля…' enabled=True
+[T7000] ACT text='Экспорт профиля…' enabled=True
+[T7000] ACT text='Экспорт CSV…' enabled=True
+[T7000] ACT text='Экспорт DOCX…' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Пакетный экспорт (ZIP)…' enabled=True
+[T7000] ACT text='Экспорт графика в PNG…' enabled=True
+[T7000] ACT text='Копировать график (изображение)' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Выход' enabled=True
+[T7000] ACT text='Справка' enabled=True
+[T7000] ACT text='О программе' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Русский' enabled=True
+[T7000] ACT text='English' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Показать/скрыть таблицу' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Таблица профилей…' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Сброс раскладки UI' enabled=True
+[T7000] ACT text='Сброс вида графика' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='График' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Язык' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Показать/скрыть левую панель' enabled=True
+[T7000] ACT text='Сжать левую панель (-25%)' enabled=True
+[T7000] ACT text='Расширить левую панель (+25%)' enabled=True
+[T7000] ACT text='Сбросить ширины панелей' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Отключить горизонтальный скролл (левая панель)' enabled=True
+[T7000] ACT text='Ограничить ширину полей ввода (левая панель)' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Диагностика: Дамп панелей (лог)' enabled=True
+[T7000] ACT text='Показать/скрыть левую панель' enabled=True
+[T7000] ACT text='Левая панель: узко (25%)' enabled=True
+[T7000] ACT text='Левая панель: нормально (32%)' enabled=True
+[T7000] ACT text='Левая панель: широко (40%)' enabled=True
+[T7000] ACT text='Диагностика: Дамп Splitter (лог)' enabled=True
+[T7000] ACT text='Конвертер dBm → W…' enabled=True
+[T300] mainwindow=MainWindow
+[T300] QPushButton count=10
+[T300] BTN text='Расчёт' obj='' enabled=True
+[T300] BTN text='Применить' obj='' enabled=True
+[T300] BTN text='Применить изделие' obj='' enabled=True
+[T300] BTN text='Копировать A' obj='' enabled=True
+[T300] BTN text='Экспорт DOCX' obj='' enabled=True
+[T300] BTN text='Копировать B' obj='' enabled=True
+[T300] BTN text='Применить + расчёт' obj='' enabled=True
+[T300] BTN text='Экспорт CSV' obj='' enabled=True
+[T300] BTN text='Применить' obj='' enabled=True
+[T300] BTN text='Сравнить' obj='' enabled=True
+[T300] QAction count=79
+[T300] ACT text='' enabled=True
+[T300] ACT text='Справка' enabled=True
+[T300] ACT text='О программе' enabled=True
+[T300] ACT text='3 button' enabled=True
+[T300] ACT text='1 button' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Файл' enabled=True
+[T300] ACT text='Справочник' enabled=True
+[T300] ACT text='Вид' enabled=True
+[T300] ACT text='Таблица' enabled=True
+[T300] ACT text='Помощь' enabled=True
+[T300] ACT text='act_view_hmax' enabled=True
+[T300] ACT text='act_view_hstep' enabled=True
+[T300] ACT text='act_view_xmax' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Русский' enabled=True
+[T300] ACT text='English' enabled=True
+[T300] ACT text='Таблица справа' enabled=True
+[T300] ACT text='Таблица снизу' enabled=True
+[T300] ACT text='Таблица слева' enabled=True
+[T300] ACT text='Таблица сверху' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Поменять Строки ↔ Столбцы таблицы' enabled=True
+[T300] ACT text='Файл' enabled=True
+[T300] ACT text='Справочник' enabled=True
+[T300] ACT text='Вид' enabled=True
+[T300] ACT text='Таблица' enabled=True
+[T300] ACT text='Помощь' enabled=True
+[T300] ACT text='Импорт профиля…' enabled=True
+[T300] ACT text='Экспорт профиля…' enabled=True
+[T300] ACT text='Экспорт CSV…' enabled=True
+[T300] ACT text='Экспорт DOCX…' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Пакетный экспорт (ZIP)…' enabled=True
+[T300] ACT text='Экспорт графика в PNG…' enabled=True
+[T300] ACT text='Копировать график (изображение)' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Выход' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Сброс раскладки UI' enabled=True
+[T300] ACT text='Сброс вида графика' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='График' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Язык' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Показать/скрыть левую панель' enabled=True
+[T300] ACT text='Сжать левую панель (-25%)' enabled=True
+[T300] ACT text='Расширить левую панель (+25%)' enabled=True
+[T300] ACT text='Сбросить ширины панелей' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Отключить горизонтальный скролл (левая панель)' enabled=True
+[T300] ACT text='Ограничить ширину полей ввода (левая панель)' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Диагностика: Дамп панелей (лог)' enabled=True
+[T300] ACT text='Показать/скрыть левую панель' enabled=True
+[T300] ACT text='Левая панель: узко (25%)' enabled=True
+[T300] ACT text='Левая панель: нормально (32%)' enabled=True
+[T300] ACT text='Левая панель: широко (40%)' enabled=True
+[T300] ACT text='Диагностика: Дамп Splitter (лог)' enabled=True
+[T300] ACT text='View All' enabled=True
+[T300] ACT text='X axis' enabled=True
+[T300] ACT text='Y axis' enabled=True
+[T300] ACT text='Mouse Mode' enabled=True
+[T300] ACT text='Конвертер dBm → W…' enabled=True
+[T300] ACT text='Показать/скрыть таблицу' enabled=True
+[T300] ACT text='' enabled=True
+[T300] ACT text='Таблица профилей…' enabled=True
+[T300] ACT text='Transforms' enabled=True
+[T300] ACT text='Downsample' enabled=True
+[T300] ACT text='Average' enabled=True
+[T300] ACT text='Alpha' enabled=True
+[T300] ACT text='Grid' enabled=True
+[T300] ACT text='Points' enabled=True
+[T300] ACT text='' enabled=True
+[T1200] mainwindow=MainWindow
+[T1200] QPushButton count=10
+[T1200] BTN text='Расчёт' obj='' enabled=True
+[T1200] BTN text='Применить' obj='' enabled=True
+[T1200] BTN text='Применить изделие' obj='' enabled=True
+[T1200] BTN text='Копировать A' obj='' enabled=True
+[T1200] BTN text='Экспорт DOCX' obj='' enabled=True
+[T1200] BTN text='Копировать B' obj='' enabled=True
+[T1200] BTN text='Применить + расчёт' obj='' enabled=True
+[T1200] BTN text='Экспорт CSV' obj='' enabled=True
+[T1200] BTN text='Применить' obj='' enabled=True
+[T1200] BTN text='Сравнить' obj='' enabled=True
+[T1200] QAction count=79
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Справка' enabled=True
+[T1200] ACT text='О программе' enabled=True
+[T1200] ACT text='3 button' enabled=True
+[T1200] ACT text='1 button' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Файл' enabled=True
+[T1200] ACT text='Справочник' enabled=True
+[T1200] ACT text='Вид' enabled=True
+[T1200] ACT text='Таблица' enabled=True
+[T1200] ACT text='Помощь' enabled=True
+[T1200] ACT text='act_view_hmax' enabled=True
+[T1200] ACT text='act_view_hstep' enabled=True
+[T1200] ACT text='act_view_xmax' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Русский' enabled=True
+[T1200] ACT text='English' enabled=True
+[T1200] ACT text='Таблица справа' enabled=True
+[T1200] ACT text='Таблица снизу' enabled=True
+[T1200] ACT text='Таблица слева' enabled=True
+[T1200] ACT text='Таблица сверху' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Поменять Строки ↔ Столбцы таблицы' enabled=True
+[T1200] ACT text='Файл' enabled=True
+[T1200] ACT text='Справочник' enabled=True
+[T1200] ACT text='Вид' enabled=True
+[T1200] ACT text='Таблица' enabled=True
+[T1200] ACT text='Помощь' enabled=True
+[T1200] ACT text='Импорт профиля…' enabled=True
+[T1200] ACT text='Экспорт профиля…' enabled=True
+[T1200] ACT text='Экспорт CSV…' enabled=True
+[T1200] ACT text='Экспорт DOCX…' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Пакетный экспорт (ZIP)…' enabled=True
+[T1200] ACT text='Экспорт графика в PNG…' enabled=True
+[T1200] ACT text='Копировать график (изображение)' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Выход' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Сброс раскладки UI' enabled=True
+[T1200] ACT text='Сброс вида графика' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='График' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Язык' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Показать/скрыть левую панель' enabled=True
+[T1200] ACT text='Сжать левую панель (-25%)' enabled=True
+[T1200] ACT text='Расширить левую панель (+25%)' enabled=True
+[T1200] ACT text='Сбросить ширины панелей' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Отключить горизонтальный скролл (левая панель)' enabled=True
+[T1200] ACT text='Ограничить ширину полей ввода (левая панель)' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Диагностика: Дамп панелей (лог)' enabled=True
+[T1200] ACT text='Показать/скрыть левую панель' enabled=True
+[T1200] ACT text='Левая панель: узко (25%)' enabled=True
+[T1200] ACT text='Левая панель: нормально (32%)' enabled=True
+[T1200] ACT text='Левая панель: широко (40%)' enabled=True
+[T1200] ACT text='Диагностика: Дамп Splitter (лог)' enabled=True
+[T1200] ACT text='View All' enabled=True
+[T1200] ACT text='X axis' enabled=True
+[T1200] ACT text='Y axis' enabled=True
+[T1200] ACT text='Mouse Mode' enabled=True
+[T1200] ACT text='Конвертер dBm → W…' enabled=True
+[T1200] ACT text='Показать/скрыть таблицу' enabled=True
+[T1200] ACT text='' enabled=True
+[T1200] ACT text='Таблица профилей…' enabled=True
+[T1200] ACT text='Transforms' enabled=True
+[T1200] ACT text='Downsample' enabled=True
+[T1200] ACT text='Average' enabled=True
+[T1200] ACT text='Alpha' enabled=True
+[T1200] ACT text='Grid' enabled=True
+[T1200] ACT text='Points' enabled=True
+[T1200] ACT text='' enabled=True
+[T3000] mainwindow=MainWindow
+[T3000] QPushButton count=10
+[T3000] BTN text='Расчёт' obj='' enabled=True
+[T3000] BTN text='Применить' obj='' enabled=True
+[T3000] BTN text='Применить изделие' obj='' enabled=True
+[T3000] BTN text='Копировать A' obj='' enabled=True
+[T3000] BTN text='Экспорт DOCX' obj='' enabled=True
+[T3000] BTN text='Копировать B' obj='' enabled=True
+[T3000] BTN text='Применить + расчёт' obj='' enabled=True
+[T3000] BTN text='Экспорт CSV' obj='' enabled=True
+[T3000] BTN text='Применить' obj='' enabled=True
+[T3000] BTN text='Сравнить' obj='' enabled=True
+[T3000] QAction count=79
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Справка' enabled=True
+[T3000] ACT text='О программе' enabled=True
+[T3000] ACT text='3 button' enabled=True
+[T3000] ACT text='1 button' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Файл' enabled=True
+[T3000] ACT text='Справочник' enabled=True
+[T3000] ACT text='Вид' enabled=True
+[T3000] ACT text='Таблица' enabled=True
+[T3000] ACT text='Помощь' enabled=True
+[T3000] ACT text='act_view_hmax' enabled=True
+[T3000] ACT text='act_view_hstep' enabled=True
+[T3000] ACT text='act_view_xmax' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Русский' enabled=True
+[T3000] ACT text='English' enabled=True
+[T3000] ACT text='Таблица справа' enabled=True
+[T3000] ACT text='Таблица снизу' enabled=True
+[T3000] ACT text='Таблица слева' enabled=True
+[T3000] ACT text='Таблица сверху' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Поменять Строки ↔ Столбцы таблицы' enabled=True
+[T3000] ACT text='Файл' enabled=True
+[T3000] ACT text='Справочник' enabled=True
+[T3000] ACT text='Вид' enabled=True
+[T3000] ACT text='Таблица' enabled=True
+[T3000] ACT text='Помощь' enabled=True
+[T3000] ACT text='Импорт профиля…' enabled=True
+[T3000] ACT text='Экспорт профиля…' enabled=True
+[T3000] ACT text='Экспорт CSV…' enabled=True
+[T3000] ACT text='Экспорт DOCX…' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Пакетный экспорт (ZIP)…' enabled=True
+[T3000] ACT text='Экспорт графика в PNG…' enabled=True
+[T3000] ACT text='Копировать график (изображение)' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Выход' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Сброс раскладки UI' enabled=True
+[T3000] ACT text='Сброс вида графика' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='График' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Язык' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Показать/скрыть левую панель' enabled=True
+[T3000] ACT text='Сжать левую панель (-25%)' enabled=True
+[T3000] ACT text='Расширить левую панель (+25%)' enabled=True
+[T3000] ACT text='Сбросить ширины панелей' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Отключить горизонтальный скролл (левая панель)' enabled=True
+[T3000] ACT text='Ограничить ширину полей ввода (левая панель)' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Диагностика: Дамп панелей (лог)' enabled=True
+[T3000] ACT text='Показать/скрыть левую панель' enabled=True
+[T3000] ACT text='Левая панель: узко (25%)' enabled=True
+[T3000] ACT text='Левая панель: нормально (32%)' enabled=True
+[T3000] ACT text='Левая панель: широко (40%)' enabled=True
+[T3000] ACT text='Диагностика: Дамп Splitter (лог)' enabled=True
+[T3000] ACT text='View All' enabled=True
+[T3000] ACT text='X axis' enabled=True
+[T3000] ACT text='Y axis' enabled=True
+[T3000] ACT text='Mouse Mode' enabled=True
+[T3000] ACT text='Конвертер dBm → W…' enabled=True
+[T3000] ACT text='Показать/скрыть таблицу' enabled=True
+[T3000] ACT text='' enabled=True
+[T3000] ACT text='Таблица профилей…' enabled=True
+[T3000] ACT text='Transforms' enabled=True
+[T3000] ACT text='Downsample' enabled=True
+[T3000] ACT text='Average' enabled=True
+[T3000] ACT text='Alpha' enabled=True
+[T3000] ACT text='Grid' enabled=True
+[T3000] ACT text='Points' enabled=True
+[T3000] ACT text='' enabled=True
+[T7000] mainwindow=MainWindow
+[T7000] QPushButton count=10
+[T7000] BTN text='Расчёт' obj='' enabled=True
+[T7000] BTN text='Применить' obj='' enabled=True
+[T7000] BTN text='Применить изделие' obj='' enabled=True
+[T7000] BTN text='Копировать A' obj='' enabled=True
+[T7000] BTN text='Экспорт DOCX' obj='' enabled=True
+[T7000] BTN text='Копировать B' obj='' enabled=True
+[T7000] BTN text='Применить + расчёт' obj='' enabled=True
+[T7000] BTN text='Экспорт CSV' obj='' enabled=True
+[T7000] BTN text='Применить' obj='' enabled=True
+[T7000] BTN text='Сравнить' obj='' enabled=True
+[T7000] QAction count=79
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Справка' enabled=True
+[T7000] ACT text='О программе' enabled=True
+[T7000] ACT text='3 button' enabled=True
+[T7000] ACT text='1 button' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Файл' enabled=True
+[T7000] ACT text='Справочник' enabled=True
+[T7000] ACT text='Вид' enabled=True
+[T7000] ACT text='Таблица' enabled=True
+[T7000] ACT text='Помощь' enabled=True
+[T7000] ACT text='act_view_hmax' enabled=True
+[T7000] ACT text='act_view_hstep' enabled=True
+[T7000] ACT text='act_view_xmax' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Русский' enabled=True
+[T7000] ACT text='English' enabled=True
+[T7000] ACT text='Таблица справа' enabled=True
+[T7000] ACT text='Таблица снизу' enabled=True
+[T7000] ACT text='Таблица слева' enabled=True
+[T7000] ACT text='Таблица сверху' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Поменять Строки ↔ Столбцы таблицы' enabled=True
+[T7000] ACT text='Файл' enabled=True
+[T7000] ACT text='Справочник' enabled=True
+[T7000] ACT text='Вид' enabled=True
+[T7000] ACT text='Таблица' enabled=True
+[T7000] ACT text='Помощь' enabled=True
+[T7000] ACT text='Импорт профиля…' enabled=True
+[T7000] ACT text='Экспорт профиля…' enabled=True
+[T7000] ACT text='Экспорт CSV…' enabled=True
+[T7000] ACT text='Экспорт DOCX…' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Пакетный экспорт (ZIP)…' enabled=True
+[T7000] ACT text='Экспорт графика в PNG…' enabled=True
+[T7000] ACT text='Копировать график (изображение)' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Выход' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Сброс раскладки UI' enabled=True
+[T7000] ACT text='Сброс вида графика' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='График' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Язык' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Показать/скрыть левую панель' enabled=True
+[T7000] ACT text='Сжать левую панель (-25%)' enabled=True
+[T7000] ACT text='Расширить левую панель (+25%)' enabled=True
+[T7000] ACT text='Сбросить ширины панелей' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Отключить горизонтальный скролл (левая панель)' enabled=True
+[T7000] ACT text='Ограничить ширину полей ввода (левая панель)' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Диагностика: Дамп панелей (лог)' enabled=True
+[T7000] ACT text='Показать/скрыть левую панель' enabled=True
+[T7000] ACT text='Левая панель: узко (25%)' enabled=True
+[T7000] ACT text='Левая панель: нормально (32%)' enabled=True
+[T7000] ACT text='Левая панель: широко (40%)' enabled=True
+[T7000] ACT text='Диагностика: Дамп Splitter (лог)' enabled=True
+[T7000] ACT text='View All' enabled=True
+[T7000] ACT text='X axis' enabled=True
+[T7000] ACT text='Y axis' enabled=True
+[T7000] ACT text='Mouse Mode' enabled=True
+[T7000] ACT text='Конвертер dBm → W…' enabled=True
+[T7000] ACT text='Показать/скрыть таблицу' enabled=True
+[T7000] ACT text='' enabled=True
+[T7000] ACT text='Таблица профилей…' enabled=True
+[T7000] ACT text='Transforms' enabled=True
+[T7000] ACT text='Downsample' enabled=True
+[T7000] ACT text='Average' enabled=True
+[T7000] ACT text='Alpha' enabled=True
+[T7000] ACT text='Grid' enabled=True
+[T7000] ACT text='Points' enabled=True
+[T7000] ACT text='' enabled=True

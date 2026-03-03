@@ -1,0 +1,37 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20260219191321
+Имя пользователя: SOLTINOSTHP\Smila
+Запуск от имени пользователя: SOLTINOSTHP\Smila
+Имя конфигурации: 
+Компьютер: SOLTINOSTHP (Microsoft Windows NT 10.0.26200.0)
+Ведущее приложение: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\run_stage_c_3x_and_log.ps1 -Root C:\PROJECTS\Kashka
+ИД процесса: 25468
+PSVersion: 5.1.26100.7462
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7462
+BuildVersion: 10.0.26100.7462
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+[FAIL] Z_Losses_Detailed_Demo: NameError("name 'rx_lna_db' is not defined")
+Regression summary: ok=0/12
+[FAIL] Regression failed (exit=3).
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20260219191324
+**********************
+[2026-02-19 19:13:24] === FAIL DIAG: stderr tail: regression.err.log ===
+[2026-02-19 19:13:24] [INFO] Tail(120): C:\PROJECTS\Kashka\_logs\regression.err.log
+[2026-02-19 19:13:24] === FAIL DIAG: stderr tail: syntax_check.err.log ===
+[2026-02-19 19:13:24] [INFO] Tail(120): C:\PROJECTS\Kashka\_logs\syntax_check.err.log
+[2026-02-19 19:13:24] === FAIL DIAG: stderr tail: ascii_only.err.log ===
+[2026-02-19 19:13:24] [INFO] Tail(120): C:\PROJECTS\Kashka\_logs\ascii_only.err.log
+[2026-02-19 19:13:24] [FAIL] Stage C failed. See log: C:\PROJECTS\Kashka\_logs\stage_c_3x_20260219_1913
+22.log
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20260219191324
+**********************

@@ -1,0 +1,31 @@
+﻿=== HEAD(120) C:\PROJECTS\Kashka\.venv\Lib\site-packages\kashka_fixpack_bootstrap.py ===
+# FIXPACK Sprint2.20.49_fix11 BOOTSTRAP
+import os, sys
+from pathlib import Path
+def _log(s):
+    try:
+        d=os.environ.get('KASHKA_FIXPACK_LOGS_DIR') or r'C:\\PROJECTS\\Kashka\\_logs'
+        Path(d).mkdir(parents=True, exist_ok=True)
+        p=Path(d)/'fixpack_path_enforce_latest.log'
+        prev=p.read_text(encoding='utf-8', errors='ignore') if p.exists() else ''
+        p.write_text(prev+s+'\\n', encoding='utf-8')
+    except Exception:
+        pass
+def _norm(p):
+    try: return str(Path(p).resolve())
+    except Exception: return str(p)
+def enforce():
+    want=os.environ.get('KASHKA_SPRINT_DIR')
+    if not want: return
+    want_n=_norm(want)
+    sys.path[:]=[p for p in sys.path if not ('Kashka_2_20_Sprint_' in _norm(p) and _norm(p)!=want_n)]
+    sys.path[:]=[p for p in sys.path if _norm(p)!=want_n]
+    sys.path.insert(0, want_n)
+    for k in list(sys.modules.keys()):
+        if k=='kashka' or k.startswith('kashka.'):
+            del sys.modules[k]
+    _log('[BOOT] enforced sprint=' + want_n)
+try:
+    enforce()
+except Exception as e:
+    _log('[BOOT] error=' + repr(e))

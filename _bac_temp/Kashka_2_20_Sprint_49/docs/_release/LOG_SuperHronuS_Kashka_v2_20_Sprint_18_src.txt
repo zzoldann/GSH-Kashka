@@ -1,0 +1,20 @@
+LOG — SuperHronuS Kashka v2.20 / Sprint2.20.18
+
+Дата/время: 2026-02-24 17:40:00 CET (UTC+01:00)
+
+Изменено:
+- kashka/constants.py (Build → Sprint2.20.18)
+- kashka/core/mission_presets.py (добавлен пак пресетов *_max_* по матрице g2g/a2g/a2a)
+- tools/max_range_table.py (новый: генерация таблицы MAX дальности, headless)
+- docs/MAX_RANGE_PRESETS.md (новый: допущения/использование)
+- docs/_release/Sprint2.20.18_max_range_table.json/.csv (новые: таблица расчётов)
+- docs/SPRINT_PLAN.md / docs/ITERATION_PLAN.md (Sprint2.20.18)
+- PROMPT_NEW_CHAT.txt (Sprint_18)
+- README.md / BUILD.md / versions.md / CHANGELOG.md
+- docs/_release/Sprint2.20.18_release_notes.md
+- docs/_release/LOG_SuperHronuS_Kashka_v2_20_Sprint_18_src.txt
+
+Критерий приёмки:
+- UI: для каждого изделия есть группа пресетов "MAX дальность" (g2g/a2g/a2a по высотам 20..300 м).
+- Headless: tools/max_range_table.py формирует JSON/CSV (без Qt).
+- Stage C: PASS (stable 2x + 3x).

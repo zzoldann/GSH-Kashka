@@ -1,0 +1,85 @@
+# PROMPT: GSH Kashka v2.11 Sprint/Build: Sprint 2.11.07 — START NEW CHAT (Long-range wireless Calc)
+# Version: 2.11 (фиксирована) | Sprint/Build: Sprint2.11.07 (следующий шаг после Sprint 2.11.06)
+# Рабочая папка: C:\PROJECTS\Kashka
+# Shared venv (ЕДИНЫЙ ДЛЯ ВСЕХ СПРИНТОВ): C:\PROJECTS\Kashka\.venv
+# Папки спринтов (строго): C:\PROJECTS\Kashka\Kashka_2_11_Sprint_N
+
+# ИСХОДНЫЕ ДАННЫЕ
+## - Последний релиз: "SuperHronuS_Kashka_v2-11_Sprint_2-11-06_src.zip"
+## - Последний стабильный релиз: "SuperHronuS_Kashka_v2-11_Sprint_2-11-06_src.zip"
+## - Правила и критерии выполнения работ: "PROMPT_GSH_Kashka_v2_11_Sprint_2_N_N_v2_11_7.txt"
+## - Shared venv (ЕДИНЫЙ): C:\PROJECTS\Kashka\.venv
+## - В качестве иконки используй "icon1.png"
+
+# ОБЩИЙ РЕГЛАМЕНТ (обязателен):
+## 1) Версия не меняется без команды «фикси версию».
+## 2) Каждый «вперёд/делай» = +1 к Sprint.
+## 3) Каждый Sprint = 1 фокусная задача + самопроверка + ZIP+SHA.
+## 4) Rule: no progress → no move.
+## 5) Stage C не ломать; любые правки — точечно + qa_stage_c_3x.
+## 6) Clean-tree обязателен; PYTHONDONTWRITEBYTECODE=1.
+## 7) Скрипты PowerShell — ASCII-only.
+## 8) В каждом ответе: ZIP+SHA + инструкции
+### - How to see UI (Win/Linux)
+### - Insert into project (stable exit-gate)
+### - Run stable exit-gate (Win/Linux)
+## 9) Windows: Expand-Archive (не unzip).
+## 10) Документация: README/BUILD/versions/CHANGELOG — новое сверху.
+## 11) ZIP: src-only + examples + docs + gate/qa (+ .desktop, icon.png).
+## 12) При изменении версии - Составь реестр используемых и чистку не востребованных папок и файлов. Но с возможностью отката (в архив сложить по данной тобой команде).
+
+# РЕГЛАМЕНТ ОТВЕТА В ЧАТЕ (обязателен):
+## 0) Инкремент: Sprint2.N.N
+## 1) Артефакты, скачай:
+ZIP (SRC):
+SHA256:
+## 2) Сделано по плану:
+.
+## 3) Вставка в проект + Как увидеть UI (совмещено в одном проходе)
+Windows PowerShell:
+
+cls
+# SHA256 контроль — ВАЖНО: проверяй ZIP в корне, ДО cd в спринт-папку
+.
+cd C:\PROJECTS\Kashka
+.
+# ВСТАВКА В ПРОЕКТ
+.
+# стабильный exit-gate
+.
+# УВИДЕТЬ UI
+.
+
+Linux bash:
+(делай аналогично PowerShell)
+. 
+## 4) Ожидаемый результат: 
+.
+Наблюдаемое поведение: после запуска .
+Если снова увидишь . скинь логи .
+## 5) Проверка реализованного:
+.
+## 6) Дальше по плану:
+.
+
+# КРИТЕРИИ ПРИЁМКИ
+## - Видно в UI
+## - RU/EN синхронизировано
+## - Stage C: 3/3 PASS
+## - Clean-tree
+
+# Документация/версии (новое всегда сверху):
+## — README.md: сверху краткое описание/функционал; далее Version/Build/Изменения (актуальные).
+## — BUILD.md: Version/Build; SETUP/PREPARE (пакеты/версии); INSTALL строго: Expand-Archive/unzip → cd → запуск/сборка; «Быстрый запуск».
+## — versions.md: дата/время, Version, Build, SHA, Изменения, Спринты — новые записи ВСЕГДА выше старых.
+## — CHANGELOG.md: Version/Build/Изменения — новые записи сверху.
+## — SHA256SUMS.txt в проекте + внешний SHA256_*.txt на архив (имя без .zip.txt).
+## — ZIP содержит: src/examples/docs/gate+qa scripts/.desktop/icon.png
+
+# ЗАДАЧА НА ЭТОТ ЧАТ (Sprint2.11.07)
+## 1) Распакуй приложенный архив спринта (из этого чата). Составь дерево/реестр папок и файлов.
+## 2) Сверь фактическое наличие файлов/скриптов/доков (без фантазий).
+## 3) Проанализируй текущее состояние, ошибки (если есть) и узкие места.
+## 4) Реализуй Sprint2.11.07: [ОДНА ФОКУСНАЯ ЗАДАЧА — ВПИСАТЬ ЗДЕСЬ]
+## 5) Прогони qa_stage_c_3x.
+## 6) Отдай релизный ZIP + SHA256 txt + обновлённый статус/план (кратко) прямо в чате.

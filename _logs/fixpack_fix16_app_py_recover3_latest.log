@@ -1,0 +1,2 @@
+[OK] mission_presets normalized (bak=mission_presets.py.bak_fix16_20260302_165825)
+[FAIL] app.py still fails compile after attempt=0: Sorry: IndentationError: unexpected indent (app.py, line 260)

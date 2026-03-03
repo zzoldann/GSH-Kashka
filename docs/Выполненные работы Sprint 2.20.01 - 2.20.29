@@ -1,0 +1,358 @@
+
+# Kashka v2.20
+
+
+# Инкремент: v2.20 / Sprint_30. Сделано по плану: 
+## 
+
+
+# Инкремент: v2.20 / Sprint_29. Сделано по плану: 
+## P1 UI
+### Добавлен пункт меню File → “Экспорт MAX RANGE MATRIX (DOCX)…”
+### Горячая клавиша: Ctrl+Shift+M
+### Экспорт дергает tools/export_max_range_matrix_docx.py, чтобы цифры не “плыли” относительно headless-таблиц и релизных снапшотов.
+## P1 EXPORT/BUNDLE
+### В bundle ZIP (export-zip / пакетный экспорт) добавляется файл max_range_matrix.docx (best-effort, контракт bundle_check не ломает).
+## Docs/Meta
+### versions.md, CHANGELOG.md, docs/MAX_RANGE_MATRIX_REPORT.md, help-hotkeys — обновлены (новое сверху).
+### kashka/constants.py: BUILD → Sprint2.20.29.
+
+# Инкремент: v2.20 / Sprint_28. Сделано по плану: 
+## P1 REPORT: добавлен headless инструмент tools/export_max_range_matrix_docx.py:
+### meta-таблица (версия/build/параметры gate)
+### таблица радиопорогов Rx sensitivity / BW / MCS / SNR / NF / Pr_req
+### матрицы Xmax (км) для g2g / a2g / a2a (H = 20/50/80/100/150/300)
+### расчётные цифры берутся из tools/max_range_table.py (одна математика, один источник правды)
+## P1 DOCS: добавлен docs/MAX_RANGE_MATRIX_REPORT.md, docs/SPRINT_PLAN.md актуализирован (Sprint_28 сверху)
+### Meta: kashka/constants.py → BUILD=Sprint2.20.28, обновлены versions.md/CHANGELOG.md/README.md/BUILD.md, регенерирован SHA256SUMS.txt
+### Быстрый sanity: preflight_repo на спринте чистый (без мусора).
+
+# Инкремент: v2.20 / Sprint_27. Сделано по плану: 
+## P0 DATA — XK-F35x: MCS reference-профиль
+    kashka/data/product_mcs_profiles.json:
+        добавлена MCS-таблица для xk_f35x:
+            SNRref по созвездиям/кодам взят из таблицы 802.11 MCS (как референс порогов)
+            рассчитан NF_fit, чтобы bpsk_1_2 при BW=5MHz совпал с опубликованной Rx sensitivity −103 dBm @ 5 MHz
+            для каждого MCS сохранён pr_req_dbm_est.
+    kashka/data/product_passports.json (xk_f35x):
+        добавлены производные поля (rx_sens_ref_thermal_dbm, rx_sens_ref_nf_plus_snr_db, rx_sens_ref_nf_db_fit)
+        добавлены mcs_default_id=bpsk_1_2 и mcs_profiles_file.
+## P0 TOOLS — max_range_table: выбор MCS для XK
+    tools/max_range_table.py:
+        добавлен флаг --xk-mcs (manual режим): Pr_req берётся из MCS-профиля, а источник фиксируется как pr_req_src=mcs_ref:<mcs_id>.
+## DOCS
+    docs/PASSPORT_RADIO_PARAMS.md: добавлена таблица XK-F35x MCS/SNRref/Pr_req_est + пометка, что это reference/estimate до заводского паспорта/измерений.
+
+# Инкремент: v2.20 / Sprint_26. Сделано по плану: 
+## P0 DATA — XK-F35x (паспорт нормализован и трассируем)
+Файл: kashka/data/product_passports.json → xk_f35x
+    Зафиксировано условие чувствительности: -103 dBm @ 5 MHz BW (как в публичной карточке).
+    Добавлены BW options: 2.5 / 5 / 10 / 20 / 40 MHz.
+    incomplete=false, но rx_sens_is_estimate=true (источник публичный, до заводского паспорта/измерений).
+    Добавлены sources (URL) для аудита.
+## P0 CONTRACT — Compare/Passport-check (чтобы не стрелять себе в ногу)
+Файл: kashka/core/passport_contract.py
+    Если rx_sens_is_estimate=true, правило “Pr_req лучше паспорта” теперь WARN, а не FAIL.
+    (То есть «не верим на 100%», но и gate не ломаем из-за маркетинговых цифр.)
+## P0 TOOLS — масштабирование Pr_req по BW для паспортов с ref BW
+Файл: tools/max_range_table.py
+    В manual-режиме для изделий с rx_sens_ref_bw_mhz включено noise-limited scaling:
+        Pr(BW)=Pr_ref + 10log10(BW/BW_ref)
+        pr_req_src=passport_rx_sens_scaled
+    Пример для XK: BW=20 MHz → -103 + 10log10(20/5) = -96.98 dBm (так и будет в CSV/JSON).
+## DOCS/Release
+    docs/PASSPORT_RADIO_PARAMS.md секция XK обновлена.
+    docs/_release/ добавлены:
+        Sprint2.20.26_max_range_table.json/.csv
+        Sprint2.20.26_product_passports.json
+        Sprint2.20.26_product_mcs_profiles.json
+        Sprint2.20.26_release_notes.md
+
+# Инкремент: v2.20 / Sprint_25. Сделано по плану: 
+## P0 DATA — TAISYNC (исправлены реальные цифры)
+    kashka/data/product_mcs_profiles.json
+        NF принят 6 dB (вместо 3 dB)
+        пересчитаны Pr_req_dbm_est при BW=10 MHz:
+            BPSK 1/2: -92 dBm
+            QPSK 1/2: -89 dBm
+            16QAM 1/2: -82 dBm
+    kashka/data/product_passports.json
+        taisync.rx_sens_dbm и min_pr_req_dbm → -92 dBm (BPSK 1/2, BW=10 MHz, NF=6 dB)
+## P0 TOOLS — max_range_table (раньше CSV был “витриной”, теперь это таблица)
+    tools/max_range_table.py
+        в каждую строку реально пишутся: prreq_mode, bw_mhz, nf_db, snrreq_db, pr_req_src
+        default --nf-db=6
+## P1 PRESETS — MAX RANGE (TAISYNC a2a актуализирован под новый Pr_req)
+    kashka/core/mission_presets.py
+        TAISYNC a2a h>=50m: X≈16.6 км (FSPL, Fade15, Fresnel>=60%) — раньше было 23.4 км при NF=3
+## DOCS/Release
+    docs/PASSPORT_RADIO_PARAMS.md и docs/MAX_RANGE_PRESETS.md актуализированы под NF=6
+    сохранены артефакты таблицы:
+        docs/_release/Sprint2.20.25_max_range_table.json/.csv
+        docs/_release/Sprint2.20.25_product_mcs_profiles.json
+        docs/_release/Sprint2.20.25_release_notes.md
+
+# Инкремент: v2.20 / Sprint_24. Сделано по плану: 
+## (фикс данных + трассируемость)
+## P0 DATA — TAISYNC (исправлены “данные”, не косметика)
+## kashka/data/product_mcs_profiles.json:
+### - NF приведён к 6 dB (как в Analitika/Raschet)
+### - пересчитан Pr_req_est для BW=10 MHz:
+#### BPSK 1/2: -92 dBm
+#### QPSK 1/2: -89 dBm
+#### 16QAM 1/2: -82 dBm
+## kashka/data/product_passports.json:
+## taisync: rx_sens_dbm=-92, rx_sens_is_estimate=true
+## диапазон расширен 1330..1495 MHz + channels_mhz (из Raschet)
+## kashka/core/passport_contract.py:
+### если rx_sens_is_estimate=true → правило “Pr_req лучше паспорта” даёт WARN, а не FAIL (what-if разрешён).
+## P0 TOOLS — max_range_table (раньше колонки были пустые, теперь это таблица, а не макет)
+### tools/max_range_table.py:
+#### CSV/JSON теперь реально заполняют prreq_mode/bw_mhz/nf_db/snrreq_db/pr_req_src
+#### default --nf-db=6
+## P1 PRESETS/DOCS — синхронизация
+### kashka/core/mission_presets.py:
+#### обновлён MAX RANGE для TAISYNC (a2a пересчитан при Pr_req=-92)
+#### дефолт для TAISYNC переключён на taisync_a2g_lc10w_1437_baseline_m15
+### Docs:
+#### docs/PASSPORT_RADIO_PARAMS.md и docs/MAX_RANGE_PRESETS.md актуализированы (NF=6, новые Pr_req_est)
+## Таблицы релиза:
+### docs/_release/Sprint2.20.24_max_range_table.json/.csv
+
+# Инкремент: v2.20 / Sprint_23. Сделано по плану: 
+## Сделано по Плану (фикс “AUTO/Manual не расходятся” + паспортный BW)
+## P0: Presets → UI (реально применяет BW/режим)
+### kashka/ui/main_window.py
+### _apply_preset_values() теперь применяет из пресета:
+#### bw_mhz
+#### prreq_mode (manual/auto)
+#### после применения делает _sync_prreq_auto() → в AUTO Prreq пересчитывается и становится read-only.
+#### в строке “Паспорт” добавлено отображение BW=… MHz.
+## P0: MAX/продуктовые пресеты детерминированы по BW/Prreq
+### kashka/core/mission_presets.py
+### продуктовые baseline-пресеты (taisync/ten4/xk) дополнены bw_mhz + prreq_mode.
+### MAX-пак также содержит bw_mhz + prreq_mode (по умолчанию manual, чтобы сравнение было “паспорт/MCS”, а не “what-if”).
+## P0: паспортный BW закреплён
+### kashka/data/product_passports.json
+### добавлен channel_bw_mhz для taisync (10) и xk_f35x (5). (ten4 уже имел 6)
+## P0: headless-таблица понимает manual/auto + пишет трассируемость
+### tools/max_range_table.py
+### --prreq-mode manual|auto
+### --bw-mhz (0 = взять из паспорта channel_bw_mhz)
+### --nf-db, --snrreq-db для AUTO
+### в JSON/CSV добавлены поля: prreq_mode, bw_mhz, nf_db, snrreq_db, pr_req_src
+## Release:
+### docs/_release/Sprint2.20.23_max_range_table.json/.csv
+### docs/_release/Sprint2.20.23_release_notes.md
+### мета обновлена сверху: versions.md, CHANGELOG.md, README.md, BUILD.md, SHA256SUMS.txt
+### kashka/constants.py: BUILD → Sprint2.20.23
+
+# Инкремент: v2.20 / Sprint_22. Сделано по плану: 
+## Проблема: в UI были поля NF/SNRreq (и теперь BW), но они “для красоты” — на расчёт Prreq/маржи не влияли.
+## Фикс Sprint_22: добавлен режим Prreq = AUTO, который жёстко “подключает провода”:
+### UI:
+### -- BW (MHz) добавлен в блок Threshold.
+### -- Prreq mode (Manual/Auto) добавлен в блок Радиолиния рядом с Prreq.
+### В режиме AUTO:
+### -- Prreq пересчитывается как -174 dBm/Hz + 10log10(BW_Hz) + NF + SNRreq
+### -- поле Prreq становится read-only (чтобы не было “двух истин”).
+### Core:
+### -- kashka/core/rf.py: noise_floor_dbm() и pr_req_dbm_from_bw_nf_snr().
+### UI-state:
+### -- kashka/ui/input_state.py: добавлены bw_mhz, prreq_mode; в AUTO режиме pr_req_dbm вычисляется детерминированно и реально идёт в calc_link().
+### Плюс: preflight_repo в текущем дереве чистый (без мусора), .pytest_cache не присутствует.
+
+# Инкремент: v2.20 / Sprint_21. Сделано по плану: 
+## Что сломалось и почему (как есть)
+### Stage C упал на preflight_repo exit=4, потому что в дереве спринта есть мусор: .pytest_cache.
+### Текущий clean_tree_scrub в qa_stage_c.ps1 чистил только __pycache__/*.pyc, но не чистил .pytest_cache → preflight_repo закономерно “стреляет в колено”.
+## Исправление (Sprint_21)
+### P0 / QA-GATE
+### qa_stage_c.ps1: clean-tree scrub расширен — теперь удаляет:
+### .pytest_cache, .mypy_cache, .ruff_cache, logs, build, dist, .eggs, *.egg-info
+### мусорные файлы *.pyc/*.pyo/*.tmp/*.bak/*.log, Thumbs.db, .DS_Store
+### qa_stage_c.sh: аналогичный scrub для Linux.
+## P0 / CLEAN
+### Каталог .pytest_cache удалён из sprint tree (исходники снова “чистые” из коробки).
+### Docs/Meta обновлены (новое сверху): versions.md, CHANGELOG.md, README.md, BUILD.md, docs/_release/Sprint2.20.21_release_notes.md.
+
+# Инкремент: v2.20 / Sprint_20. Сделано по плану: 
+## Исправлены данные (остальное не трогал)
+### Источник: ваш документ по Тень-4. 
+### Изделие Тень-4 21.01.26
+## 1. Паспорт ten4_gen4 (исправление единиц и параметров)
+## Файлы:
+### kashka/data/product_passports.json
+### kashka/templates/passport_ten4_gen4_example.json
+## Фикс:
+### Диапазон: 280…490 МГц (рекоменд. ~300)
+### max_pt_dbm: 36 dBm (4 W)
+### rx_sens_dbm: -115 dBm (принято по ТТХ; BW=6 MHz)
+## Убраны “битые” единицы:
+### усиление антенн → dBi
+### усиление LNA → dB
+### чувствительность приёмника → dBm (и знак “минус”)
+## 2. Пресеты и матрица “MAX дальность” для Ten-4 пересчитаны
+### Файлы:
+### -- kashka/core/mission_presets.py
+### -- tools/max_range_table.py
+### -- docs/_release/Sprint2.20.20_max_range_table.json/.csv
+### Новые значения для ten4_gen4 (gate: FSPL + Fade=15 dB + Fresnel>=60%, k=4/3):
+### -- g2g (h10↔h10): 1.1 км
+### -- a2g (h=20/50/80/100/150/300): 2.2 / 5.3 / 8.4 / 10.4 / 15.2 / 28.3 км
+### -- a2a (h=20/50/80/100/150/300): 4.3 / 21.0 / 38.1 / 48.1 / 69.4 / 115.9 км
+### Примечание без лирики: на 300 МГц Френель “толстый”, поэтому при низких высотах g2g режется именно clearance-gate, а не энергетикой.
+## 3. Документация/метаданные актуализированы (новое сверху)
+### README.md, BUILD.md, CHANGELOG.md, versions.md
+### docs/SPRINT_PLAN.md, docs/ITERATION_PLAN.md, docs/PASSPORT_RADIO_PARAMS.md
+### docs/_release/Sprint2.20.20_release_notes.md
+
+# Инкремент: v2.20 / Sprint_19. Сделано по плану: 
+## Паспортные BW/MCS/SNRreq → Pr_req для TAISYNC)
+## Единый источник истины по MCS (TAISYNC):
+### kashka/data/product_mcs_profiles.json — BW=10MHz, MCS (BPSK/QPSK/16QAM LDPC 1/2), SNRreq и оценка Pr_req. 
+### LC10W(G)-A User_Manual_Taisync_…
+### Analitika_Taisync_LC10W_v1
+### Raschet_dalnosti_Taisync_LC10W_…
+### kashka/core/product_radio_profiles.py — helper pr_req_dbm_est() (без Qt, без I/O на import).
+## Паспорта:
+### kashka/data/product_passports.json — TAISYNC диапазон приведён к 1330–1450 МГц + mcs_default_id=bpsk_1_2 + ссылка на MCS-профиль. 
+### LC10W(G)-A User_Manual_Taisync_…
+## Пресеты/инструменты синхронизированы:
+### kashka/core/mission_presets.py — MAX-пресеты TAISYNC теперь явно помечены mcs_id=bpsk_1_2, Pr_req берётся из профиля (fallback -95 dBm).
+### tools/max_range_table.py — добавлен --taisync-mcs и подстановка Pr_req из профиля.
+## Docs/Meta (новое сверху):
+### docs/PASSPORT_RADIO_PARAMS.md — добавлена таблица MCS (BW/MCS/SNRreq/Throughput/Pr_req_est).
+### docs/MAX_RANGE_PRESETS.md, docs/SPRINT_PLAN.md, README.md, BUILD.md, CHANGELOG.md, versions.md, PROMPT_NEW_CHAT.txt.
+## Лог: docs/_release/LOG_SuperHronuS_Kashka_v2_20_Sprint_19_src.txt.
+
+# Инкремент: v2.20 / Sprint_18. Сделано по плану: 
+## PRESETS (P1): добавлен сравнительный пак пресетов “MAX дальность” для изделий:
+### ten4_gen4, taisync, xk_f35x
+### матрица сценариев: g2g + a2g (h=20/50/80/100/150/300, земля h10) + a2a (h=20/50/80/100/150/300)
+### цифры X≈… км в названиях соответствуют gate: margin_eff>=0 + Fresnel>=60% при M15 (FSPL) (маркетинг отдыхает, у Френеля отпусков нет)
+TOOLS/DOCS (P2):
+### tools/max_range_table.py — headless генерация таблицы (stdout JSON + --out-json/--out-csv)
+### docs/MAX_RANGE_PRESETS.md — допущения/правила/как пользоваться
+### docs/_release/Sprint2.20.18_max_range_table.json/.csv — сохранённая таблица для трекера
+
+# Инкремент: v2.20 / Sprint_17. Сделано по плану: 
+## PASSPORT/PRESET: добавлен продукт Xingkaitech XK-F35x:
+### kashka/data/product_passports.json: новый xk_f35x (пока incomplete=true, чтобы Compare давал WARN, а не “ложный OK”).
+### kashka/core/mission_presets.py: пресеты xk_f35x для g2g / a2g / a2a + детерминированный default.
+## UI: kashka/ui/main_window.py — строка «Паспорт» в блоке Presets теперь читается из product_passports.json (source of truth), а “пресеты + дефолт” показываются второй строкой (без шаманства, без автозапуска).
+## Шаблоны паспортов (в архиве, /kashka/templates/):
+### passport_taisync_example.json
+### passport_xk_f35x_example.json
+## Docs обновлены по регламенту “новое сверху”: README/BUILD/versions/CHANGELOG + docs/SPRINT_PLAN.md, docs/ITERATION_PLAN.md, docs/_release/*.
+## Примечание по источнику цифр XK-F35x: черновик паспорта собран по публичной карточке XK-F355 (Rx sensitivity −103 dBm @ 5 MHz BW; диапазоны UHF/L/S/C; варианты мощности 2W×2/5W×2). Это именно поэтому incomplete=true до получения вашего паспорта/измерений.
+
+# Инкремент: v2.20 / Sprint_16. Сделано по плану: 
+## MAT/MATH (P0): добавлен golden math gate:
+### tests/golden/golden_math_cases.json
+### tools/golden_math_check.py
+## в Stage C добавлен шаг Golden math check (после mat_influence_check).
+## DOCS/MATH (P1):
+### docs/FORMULAS_VERIFIED.md приведён к реальности: FSPL=32.44 (как в коде; без «двух истин»).
+### добавлен docs/MAT_MATH_AUDIT.md (что именно проверяется и где).
+## Build stamp: kashka/constants.py → Sprint2.20.16.
+## Обновлены: README.md, BUILD.md, versions.md, CHANGELOG.md, docs/SPRINT_PLAN.md, docs/ITERATION_PLAN.md, docs/_release/*, PROMPT_NEW_CHAT.txt.
+
+# Инкремент: v2.20 / Sprint_15. Сделано по плану: 
+## MAT/DOCS (P0): добавлен docs/MAT_INFLUENCE_MATRIX.md — матрица влияния параметров UI→core→outputs (что обязано менять KPI, что trace-only).
+## MAT/GATE (P0): добавлен tools/mat_influence_check.py и включён в Stage C (после Regression).
+## Контроль, что propagation model / Pr_req (чувствительность) / Rx LNA реально меняют KPI.
+## Контроль, что scenario/product_id — trace-only и не меняют математику.
+## META: build-штампы/доки обновлены под Sprint2.20.15 (новое сверху).
+
+# Инкремент: v2.20 / Sprint_14. Сделано по плану: 
+## HELP/SEARCH (P2): быстрый поиск в HelpCenter теперь работает и на вкладке Tooltips, не только Glossary:
+### Ctrl+F — фокус в поиск (если вкладка не searchable → прыжок в Glossary),
+### F3 / Shift+F3 — next/prev по активной вкладке (Glossary или Tooltips),
+### кнопки Next / Prev / Clear, wrap вверх/вниз.
+
+# Инкремент: v2.20 / Sprint_14_Plan. Сделано по плану: 
+## План актуализирован, новые пункты добавлены (MAT + PASSPORT/PRESET).
+## Скачать DOCX: PLAN_Kashka_v2_20_after_Sprint2_20_13__update_20260224.docx
+## Куда положить в проект
+### C:\PROJECTS\Kashka\docs\plans\ (если папки нет — создай)
+### Внутри документа:
+### EPIC MAT: матрица влияния параметров + аудит формул/единиц + golden tests.
+### EPIC PASSPORT/PRESET: шаблон паспорта + реестр пресетов + изделия «Тень-4», Taisync, Xingkaitech XK-F35x.
+### Roadmap на Sprint_14…Sprint_19 и отдельный блок “что ломает Gate”. 
+
+# Инкремент: v2.20 / Sprint_13. Сделано по плану: 
+## HELP/GLOSSARY (P2): быстрый поиск по глоссарию в HelpCenter:
+### Ctrl+F — фокус в поиск (и переход на вкладку Glossary),
+### F3 — следующее совпадение, Shift+F3 — предыдущее,
+### кнопки Next/Prev/Clear, поиск “wrap” (перематывает вверх/вниз).
+### HELP/UNITS (P2): мини-легенда единиц dB/dBm/dBi внизу HelpCenter (RU/EN, без дрейфа локализации).
+
+# Инкремент: v2.20 / Sprint_12. Сделано по плану: 
+## HELP/GLOSSARY (P1): glossary = single source of truth; в UI “?” на ключевых параметрах (Ptx/NF/SNRreq/Fade/k-factor/VSWR) ведёт в ## Help и фокусирует термин.
+## HELP/TOOLTIPS (P1): Help→Tooltips теперь включает и эти поля (NF/SNRreq/VSWR/k-factor + Loss VSWR), RU/EN.
+## DOCS: добавлен docs/GLOSSARY.md (RU/EN). Обновлены README/BUILD/versions/CHANGELOG + release notes/log.
+
+# Инкремент: v2.20 / Sprint_11. Сделано по плану: 
+## GRAPH/HOVER (P1): hover tooltip/crosshair на графике стабилизирован на краях и при сильном zoom:
+### edge-aware anchor (меньше клиппинга у границ),
+### SignalProxy cleanup при build() (исключены «дубли» hover/crosshair после реинициализации UI).
+
+# Инкремент: v2.20 / Sprint_10. Сделано по плану: 
+## STATUS/PALETTE (P1): единый источник правды для палитры OK/WARN/FAIL (UI Compare/Results, snapshot cell_bg для DOCX, headless compare). Дрейф цветов устранён.
+## DOCX (P2): опциональная легенда статусов в DOCX-экспортах (по умолчанию выключено). Включение: KASHKA_DOCX_STATUS_LEGEND=1.
+## Самопроверка тут: python tools/syntax_check.py = PASS.
+
+# Инкремент: v2.20 / Sprint_09. Сделано по плану: 
+## EXPORT/DOCX (P0): в UI Export DOCX (report.docx) встроенная WYSIWYG-таблица теперь красит Status OK/WARN/FAIL по snapshot cell_bg (как на экране / как report_table.docx).
+## UI/EXPORT (P1): export_docx() больше не считает bg “в стол” — реально прокидывает в export_rows_to_docx(ui_table_cell_bg=...).
+## Clean-tree: вычищены __pycache__/ *.pyc. python tools/syntax_check.py = PASS.
+
+# Инкремент: v2.20 / Sprint_08. Сделано по плану: 
+## EXPORT/WYSIWYG (P0): report_table.docx теперь выгружается через export_table_matrix_to_docx_wysiwyg(..., cell_bg=...) с заливками статусов OK/WARNING/FAIL (палитра как в Compare).
+## UI/STATUS (P1): Status-ячейки в Results Dock подсвечены тем же фоном → оператор видит ровно то, что уходит в DOCX.
+
+# Инкремент: v2.20 / Sprint_07. Сделано по плану: 
+## EXPORT/WYSIWYG (P0): report_table.docx приведён к тем же правилам, что и UI Export DOCX:
+### RU/EN заголовки/подписи синхронизированы (детект языка теперь по snapshot матрицы/метаданным, а не по title, который часто EN).
+### Паспортная структура: Device specs / Results (RU: ТТХ изделия / Результаты).
+### EXPORT/BUNDLE (P0): UI bundle ZIP теперь реально содержит операторские WYSIWYG-артефакты: results.json + results_table.csv + report_table.docx вместе с каноническим report.docx.
+### EXPORT/WYSIWYG (P1): export_table_matrix_to_docx_wysiwyg() синхронизирован с базовым экспортом (RU/EN + Build meta Sprint2.*) — задел под WYSIWYG с заливками без сюрпризов для docx_check.
+### CLEAN (P0): SRC-дерево очищено от __pycache__/*.pyc (clean-tree hardening; preflight_repo не спотыкается о мусор после распаковки).
+
+# Инкремент: v2.20 / Sprint_06. Сделано по плану: 
+## EXPORT/DOCX (P0): экспорт DOCX теперь включает WYSIWYG-таблицу результатов (как в Dock, включая Status) и реально отражает текущий вид Rows↔Columns.
+### TRACE (P1): в meta-таблицу DOCX добавлены View (Rows/Columns) и Dock (right/bottom).
+### QA (P1): каноническая таблица Metric/Value/Unit сохранена (чтобы docx_check проходил); compare_docx_check не тронут.
+
+# Инкремент: v2.20 / Sprint_05. Сделано по плану: 
+## LOSSES (P0): UI теперь прокидывает в core.LinkInputs полный набор losses_* (mode/Σ/кабель/длина/разъёмы/VSWR/extra) → экспорт/CLI/регрессии видят тот же breakdown, что и UI.
+## PROFILE (P0): Save/Load профиля теперь сохраняет и восстанавливает losses.vswr (mismatch loss больше не “теряется” при загрузке).
+## PRESETS (P1): расширены пресеты кабелей (engineering estimate @1 GHz): добавлены RG-174, RG-316, LMR-195, LMR-600, 7/8" Heliax (старые пресеты сохранены).
+
+# Инкремент: v2.20 / Sprint_04. Сделано по плану: 
+## UI/PROP (P0): добавлена WARN-валидация применимости моделей Okumura–Hata / COST-231 Hata по диапазонам f / D / hTx / hRx.
+## Поведение: подсвечивается Propagation model (WARN), расчёт не блокируется, текст предупреждения попадает в tooltip/статус-бар (RU/EN).
+
+# Инкремент: v2.20 / Sprint_03. Сделано по плану: 
+## UI/PROP (P0): WARN-валидация диапазонов применимости Okumura–Hata / COST-231 Hata без модалок: подсветка поля Propagation model + текст в статус-баре (расчёт не блокируется).
+## UI/TABLE (P0): tooltips для FSPL / Pr / Margin / ΣLosses закреплены RU/EN (устойчиво к дрейфу локализации), без дублей.
+
+# Инкремент: v2.20 / Sprint_02. Сделано по плану: 
+## UI/UNITS (P0): TxAmp/Ptx_PA теперь честно живёт по контракту:
+## Gain mode: суффикс dB + корректный tooltip.
+## PA mode: суффикс dBm + корректный tooltip (без “применения” Tx gain).
+## UI/DIAP (P0): Pt (dBm) диапазон нормализован до -100…80 (без фантазий уровня “600000 dBm”).
+## RU/EN (P0): закрыт дрейф локализации: val_clearance_negative теперь есть и на EN; добавлен tip_ptx_pa.
+## UI/STATE (P1): дефолты read_ui_state() выровнены под реальный контракт UI (меньше сюрпризов в diag/headless).
+## DOCS: обновлены docs/UI_LEFT_PANEL.md, docs/ITERATION_PLAN.md, docs/SPRINT_PLAN.md, плюс штампы README/BUILD/versions/CHANGELOG.
+## Hygiene: из архива вычищены старые baseline-docx (по правилу “в архив — только актуальное”).
+
+# Инкремент: v2.20 / Sprint_01. Сделано по плану: 
+## Актуализирован план спринтов (коротко, без расползания) + приоритеты P0–P3 + отдельный список “что ломает gate”. 
+## Общие требования к GSH Kashka 2…
+## Сформирован “план фиксов” в формате: причина → точка правки → критерий приёмки → какая команда должна PASS’нуть.
+## Общие требования к GSH Kashka 2…
+## Отчёт в Word добавлен в архив: docs/Kashka_Triage_Plan_v2_20_Sprint_01_20260223.docx (инженерный документ под внутренний трекер).
+## Общие требования к GSH Kashka 2…
+## Релизная гигиена: убран балласт Kashka_StageC_GatePack_STABLE.zip (stable gate живёт папкой GatePack_STABLE/, как и должен).

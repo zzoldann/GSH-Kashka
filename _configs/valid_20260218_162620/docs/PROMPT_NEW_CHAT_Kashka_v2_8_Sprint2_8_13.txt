@@ -1,0 +1,49 @@
+# GSH Kashka — START NEW CHAT (v2.8 baseline)
+# Version: 2.8 | Build: Sprint2.8.23
+# Stable sprint folder: C:\PROJECTS\Kashka\Kashka_2_8_Sprint_23
+# Next sprint folder:   C:\PROJECTS\Kashka\Kashka_2_8_Sprint_23  (increment the last digit)
+# Platform: Windows 11 (PowerShell), Linux supported (bash)
+# venv: shared at project root: C:\PROJECTS\Kashka\.venv (scripts use it)
+
+## Non-negotiable workflow
+- 1 cause -> 1 fix -> QA gate -> artifacts. No circles.
+- Stage C is the judge: run .\qa_stage_c_3x.cmd after each change.
+- Rollback scripts: ASCII-only (PowerShell). RU text can live in Markdown/docs or Python.
+- Release: always provide src-only ZIP + SHA256 txt + rollback scripts.
+
+## Mandatory blocks to include in every assistant answer
+
+### How to see UI (short)
+Windows 11 / PowerShell:
+cd C:\PROJECTS\Kashka
+Expand-Archive -Path .\SuperHronuS_Kashka_Sprint2.8.23_src.zip -DestinationPath .\ -Force
+cd .\Kashka_2_8_Sprint_23
+.\setup_venv.ps1
+.\run_gui.ps1
+
+Linux (bash):
+cd ~/PROJECTS/Kashka
+unzip -o SuperHronuS_Kashka_Sprint2.8.23_src.zip
+cd ./Kashka_2_8_Sprint_23
+./setup_venv.sh
+./run.sh
+
+### Insert into project (stable exit-gate)
+Windows 11 / PowerShell:
+cd C:\PROJECTS\Kashka
+Expand-Archive -Path .\SuperHronuS_Kashka_Sprint2.8.23_src.zip -DestinationPath .\ -Force
+cd .\Kashka_2_8_Sprint_23
+.\qa_stage_c_3x.cmd
+
+Linux (bash):
+cd ~/PROJECTS/Kashka
+unzip -o SuperHronuS_Kashka_Sprint2.8.23_src.zip
+cd ./Kashka_2_8_Sprint_23
+./qa_stage_c_3x.sh
+
+### Run stable exit-gate inside current sprint
+Windows 11 / PowerShell:
+.\qa_stage_c_3x.cmd
+
+Linux (bash):
+./qa_stage_c_3x.sh

@@ -1,0 +1,61 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20260217132034
+Имя пользователя: SOLTINOSTHP\Smila
+Запуск от имени пользователя: SOLTINOSTHP\Smila
+Имя конфигурации: 
+Компьютер: SOLTINOSTHP (Microsoft Windows NT 10.0.26200.0)
+Ведущее приложение: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\PROJECTS\Kashka\Kashka_2_13_Sprint_40\GatePack_STABLE\qa_stage_c.ps1
+ИД процесса: 15512
+PSVersion: 5.1.26100.7462
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7462
+BuildVersion: 10.0.26100.7462
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+[INFO] Stage C log: C:\PROJECTS\Kashka\_logs\stage_c_20260217_132033.log
+[INFO] Python selected: C:\PROJECTS\Kashka\.venv\Scripts\python.exe
+[OK] Preflight: MainWindow._update_los present.
+[OK] Preflight: exports are DTO-only (no rows = self._rows fallback).
+=== Stage C: Clean-tree scrub (pycache) ===
+[OK] clean_tree_scrub: OK
+=== Stage C: Repo preflight ===
+[OK] preflight_repo: OK
+[OK] Repo preflight: OK
+=== Stage C: ASCII-only scripts ===
+[OK] ascii_only: OK
+[OK] ASCII-only scripts: OK
+=== Stage C: PowerShell parse check ===
+[OK] PowerShell parse: OK (.\pack_src_zip_sha.ps1)
+[OK] PowerShell parse: OK (.\build_release_packages.ps1)
+[OK] PowerShell parse: OK (.\make_log_SuperHronuS_Kashka_v2_13_Sprint_XX_src.ps1)
+=== Stage C: Syntax check ===
+[OK] syntax_check: OK
+[OK] Syntax check: OK
+=== Stage C: Regression ===
+[FAIL] regression: exit=3
+[INFO] regression: stdout log: C:\PROJECTS\Kashka\_logs\regression.out.log
+[INFO] regression: stderr log: C:\PROJECTS\Kashka\_logs\regression.err.log
+[FAIL] COST231_URBAN_1800MHz_5km: Pr (calc) -115.318065000 != -63.024991000 (diff=5.23e+01, tol=1.0e-06)
+[FAIL] COST231_URBAN_1800MHz_5km: FSPL 163.818065000 != 111.524991000 (diff=5.23e+01, tol=1.0e-06)
+[FAIL] COST231_URBAN_1800MHz_5km: Margin -35.318065000 != 16.975009000 (diff=5.23e+01, tol=1.0e-06)
+[OK]   EGLI_915MHz_5km: Margin -23.125397 dB
+[OK]   FSPL_1400MHz_10km: Margin 13.136588 dB
+[OK]   FSPL_2400MHz_1km: Margin 28.371477 dB
+[OK]   FSPL_915MHz_5km: Margin 22.848774 dB
+[OK]   HATA_URBAN_900MHz_5km: Margin -32.524404 dB
+[OK]   ITM_MIN_2400MHz_10km_XL15dB: Margin -6.545076 dB
+[OK]   LRW_TAISYNC_LC10W_1437MHz_15km_h10_h80_M15_prreq-86: Margin 7.388945 dB
+[OK]   LRW_TAISYNC_LC10W_1437MHz_36km_h10_h80_M15: Margin 9.784798 dB
+[OK]   P1812_MIN_2400MHz_10km_KE20m: Margin -8.821806 dB
+[OK]   Z_Losses_Detailed_AdaptiveFresnel_M15: Margin 20.044351 dB
+[OK]   Z_Losses_Detailed_Demo: Margin 9.833513 dB
+Regression summary: ok=11/12
+[FAIL] Regression failed (exit=3).
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20260217132035
+**********************

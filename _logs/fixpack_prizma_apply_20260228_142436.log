@@ -1,0 +1,12 @@
+[START] 2026-02-28T11:24:37.402299+00:00Z
+[INFO] root=C:\PROJECTS\Kashka
+[INFO] sprint_dir=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48
+[BKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\__init__.py -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix16\code\__init__.py.20260228_112437.bak
+[PASS] exec-hook already absent
+[OK] wrote ui force module: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\fixpack_prizma_ui_force_v5.py
+[BKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\app.py -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix16\code\app.py.20260228_112437.bak
+[OK] patched app.py to call ui_force_v5 (Sprint2.20.48_fix16)
+[BKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\data\product_mcs_profiles.json -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix16\data\product_mcs_profiles.json.20260228_112437.bak
+[OK] mcs: inserted profile into map container /
+[OK] mcs patched (container=/)
+[DONE] patch applied

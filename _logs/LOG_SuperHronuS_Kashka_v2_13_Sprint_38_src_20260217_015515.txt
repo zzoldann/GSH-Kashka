@@ -1,0 +1,116 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20260217015515
+Имя пользователя: SOLTINOSTHP\Smila
+Запуск от имени пользователя: SOLTINOSTHP\Smila
+Имя конфигурации: 
+Компьютер: SOLTINOSTHP (Microsoft Windows NT 10.0.26200.0)
+Ведущее приложение: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\make_log_SuperHronuS_Kashka_v2_13_Sprint_XX_src.ps1 -Sprint 38 -RunUI
+ИД процесса: 5892
+PSVersion: 5.1.26100.7462
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7462
+BuildVersion: 10.0.26100.7462
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+[INFO] root   : C:\PROJECTS\Kashka
+[INFO] sprint : 38
+[INFO] log    : C:\PROJECTS\Kashka\_logs\LOG_SuperHronuS_Kashka_v2_13_Sprint_38_src_20260217_015515.txt
+[INFO] zip    : C:\PROJECTS\Kashka\SuperHronuS_Kashka_v2_13_Sprint_38_src.zip
+[INFO] sha    : C:\PROJECTS\Kashka\SHA256_SuperHronuS_Kashka_v2_13_Sprint_38_src.txt
+[OK]   SHA256
+[INFO] unzip  : Expand-Archive ...
+[OK]   sprintDir: C:\PROJECTS\Kashka\Kashka_2_13_Sprint_38
+[INFO] gatepack: bootstrap_gatepack_stable.ps1
+[OK] GatePack_STABLE restored from zip.
+[INFO] stageC : qa_stage_c_3x.ps1
+[2026-02-17 01:55:18] === Stage C exit-gate: 3x runs (start) ===
+[2026-02-17 01:55:18] Working dir: C:\PROJECTS\Kashka\Kashka_2_13_Sprint_38\GatePack_STABLE
+[2026-02-17 01:55:18] Stage C script: C:\PROJECTS\Kashka\Kashka_2_13_Sprint_38\GatePack_STABLE\qa_stage_c.ps1
+[2026-02-17 01:55:18] Log file: C:\PROJECTS\Kashka\_logs\stage_c_3x_20260217_015518.log
+[2026-02-17 01:55:18] Step 1/3
+[2026-02-17 01:55:18] === Stage C run 1/3 ===
+[INFO] Repo root: C:\PROJECTS\Kashka\Kashka_2_13_Sprint_38
+[INFO] Shared root: C:\PROJECTS\Kashka
+[INFO] Stage C log: C:\PROJECTS\Kashka\_logs\stage_c_20260217_015519.log
+[INFO] Python selected: C:\PROJECTS\Kashka\.venv\Scripts\python.exe
+[OK] Preflight: MainWindow._update_los present.
+[OK] Preflight: exports are DTO-only (no rows = self._rows fallback).
+=== Stage C: Clean-tree scrub (pycache) ===
+[OK] clean_tree_scrub: OK
+=== Stage C: Repo preflight ===
+[FAIL] preflight_repo: exit=2
+[INFO] preflight_repo: stdout log: C:\PROJECTS\Kashka\_logs\preflight_repo.out.log
+[INFO] preflight_repo: stderr log: C:\PROJECTS\Kashka\_logs\preflight_repo.err.log
+[FAIL] Missing required project files:
+  - radio_link_calc.py
+  - kashka/constants.py
+  - kashka/app.py
+  - requirements.txt
+  - requirements_core.txt
+  - requirements_gui.txt
+  - SuperHronuS_Kashka.desktop
+  - icon.png
+  - sample_profiles_P1812/
+
+[FAIL] Repo preflight failed (exit=2).
+[2026-02-17 01:55:19] [FAIL] Stage C run 1/3 failed with exit code 1
+[2026-02-17 01:55:19] === FAIL DIAG: Stage C transcript tail ===
+[2026-02-17 01:55:19] [INFO] Tail(240): C:\PROJECTS\Kashka\_logs\stage_c_20260217_015519.log
+**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20260217015519
+Имя пользователя: SOLTINOSTHP\Smila
+Запуск от имени пользователя: SOLTINOSTHP\Smila
+Имя конфигурации:
+Компьютер: SOLTINOSTHP (Microsoft Windows NT 10.0.26200.0)
+Ведущее приложение: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\PROJECTS\Kashka\Kashka_2_13_Sprint_38\GatePack_STABLE\qa_stage_c.ps1
+ИД процесса: 23300
+PSVersion: 5.1.26100.7462
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7462
+BuildVersion: 10.0.26100.7462
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+[INFO] Stage C log: C:\PROJECTS\Kashka\_logs\stage_c_20260217_015519.log
+[INFO] Python selected: C:\PROJECTS\Kashka\.venv\Scripts\python.exe
+[OK] Preflight: MainWindow._update_los present.
+[OK] Preflight: exports are DTO-only (no rows = self._rows fallback).
+=== Stage C: Clean-tree scrub (pycache) ===
+[OK] clean_tree_scrub: OK
+=== Stage C: Repo preflight ===
+[FAIL] preflight_repo: exit=2
+[INFO] preflight_repo: stdout log: C:\PROJECTS\Kashka\_logs\preflight_repo.out.log
+[INFO] preflight_repo: stderr log: C:\PROJECTS\Kashka\_logs\preflight_repo.err.log
+[FAIL] Missing required project files:
+  - radio_link_calc.py
+  - kashka/constants.py
+  - kashka/app.py
+  - requirements.txt
+  - requirements_core.txt
+  - requirements_gui.txt
+  - SuperHronuS_Kashka.desktop
+  - icon.png
+  - sample_profiles_P1812/
+[FAIL] Repo preflight failed (exit=2).
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20260217015519
+**********************
+[2026-02-17 01:55:19] === FAIL DIAG: stderr tail: preflight_repo.err.log ===
+[2026-02-17 01:55:19] [INFO] Tail(120): C:\PROJECTS\Kashka\_logs\preflight_repo.err.log
+[2026-02-17 01:55:19] [FAIL] Stage C failed. See log: C:\PROJECTS\Kashka\_logs\stage_c_3x_20260217_015518.log
+[OK]   Stage C gate
+[INFO] ui     : python -m kashka.app
+
+[OK]   DONE
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20260217015533
+**********************

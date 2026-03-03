@@ -1,0 +1,5 @@
+﻿CWD= C:\PROJECTS\Kashka
+S48= []
+sitecustomize= C:\PROJECTS\Kashka\.venv\Lib\site-packages\sitecustomize.py
+PTH= ['C:\\\\PROJECTS\\\\Kashka\\\\.venv\\\\Lib\\\\site-packages\\00_kashka_fixpack_bootstrap.pth', 'C:\\\\PROJECTS\\\\Kashka\\\\.venv\\\\Lib\\\\site-packages\\kashka_active_sprint.pth']
+EGG= []

@@ -1,0 +1,15 @@
+LOG: SuperHronuS Kashka v2.20 / Sprint2.20.19
+Date: 2026-02-24 (Europe/Berlin)
+
+Changes:
+- Added TAISYNC MCS profile table: kashka/data/product_mcs_profiles.json
+- Added Core helper: kashka/core/product_radio_profiles.py
+- Synced TAISYNC passport range and MCS defaults: kashka/data/product_passports.json
+- MAX presets: TAISYNC now uses mcs_id=bpsk_1_2 and Pr_req from profile (fallback -95 dBm)
+- tools/max_range_table.py: --taisync-mcs option + Pr_req from profile
+- Docs updated: docs/PASSPORT_RADIO_PARAMS.md, docs/MAX_RANGE_PRESETS.md, docs/SPRINT_PLAN.md
+- Meta updated: README.md, BUILD.md, CHANGELOG.md, versions.md, constants.py, PROMPT_NEW_CHAT.txt
+
+Preflight:
+- python tools/preflight_repo.py => OK
+

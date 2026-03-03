@@ -1,0 +1,45 @@
+{
+  "taisync": {
+    "title": "Taisync LC10W(G)-A (1.4G, OFDM/LDPC)",
+    "bw_mhz": 10.0,
+    "nf_db_assumed": 6.0,
+    "notes": "S(dBm)= -174 + 10log10(BW_Hz) + NF + SNRreq. BW=10MHz, NF=6dB (принято по материалам расчёта/аналитике).",
+    "sources": {
+      "taisync_manual": "LC10W(G)-A User Manual V3.0: BW=10MHz, OFDM, constellations BPSK/QPSK/16QAM, LDPC.",
+      "analitika": "Analitika_Taisync_LC10W_v1: типовые пороги SNRreq для OFDM (BPSK1/2=6dB, QPSK1/2=9dB, 16QAM1/2=16dB).",
+      "raschet": "Raschet_dalnosti_Taisync_LC10W_real_v4.0: сопоставление throughput 2.07/3.97/7.86 Mbps и BW=10MHz; таблица чувствительности -86 dBm (VRx)."
+    },
+    "mcs": [
+      {
+        "id": "bpsk_1_2",
+        "modulation": "OFDM",
+        "constellation": "BPSK",
+        "fec": "LDPC",
+        "code_rate": "1/2",
+        "snr_req_db": 6.0,
+        "throughput_mbps": 2.07,
+        "pr_req_dbm_est": -92.0
+      },
+      {
+        "id": "qpsk_1_2",
+        "modulation": "OFDM",
+        "constellation": "QPSK",
+        "fec": "LDPC",
+        "code_rate": "1/2",
+        "snr_req_db": 9.0,
+        "throughput_mbps": 3.97,
+        "pr_req_dbm_est": -89.0
+      },
+      {
+        "id": "16qam_1_2",
+        "modulation": "OFDM",
+        "constellation": "16QAM",
+        "fec": "LDPC",
+        "code_rate": "1/2",
+        "snr_req_db": 16.0,
+        "throughput_mbps": 7.86,
+        "pr_req_dbm_est": -82.0
+      }
+    ]
+  }
+}

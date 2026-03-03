@@ -1,0 +1,26 @@
+LOG — SuperHronuS Kashka v2.20 / Sprint2.20.10
+
+Дата/время: 2026-02-23 19:25:00 Europe/Berlin
+
+Фокус:
+- Единая палитра статусов OK/WARN/FAIL (1 источник правды) + опциональная легенда в DOCX без влияния на QA по умолчанию.
+
+Изменённые файлы (ключевое):
+- kashka/core/status_palette.py (единый palette + нормализация токенов)
+- kashka/ui/compare_dock.py (перевод на единый palette)
+- kashka/ui/results_dock.py (перевод на единый palette)
+- kashka/ui/main_window.py (snapshot cell_bg через единый palette)
+- tools/export_compare_headless.py (единый palette)
+- GatePack_STABLE/tools/export_compare_headless.py (единый palette)
+- kashka/io/exporters.py (опциональная легенда в DOCX: KASHKA_DOCX_STATUS_LEGEND=1)
+- kashka/constants.py (Build → Sprint2.20.10)
+- README.md / BUILD.md / versions.md / CHANGELOG.md
+- docs/_release/Sprint2.20.10_release_notes.md
+
+Самопроверка (локально):
+- python tools/syntax_check.py
+- .\GatePack_STABLE\qa_stage_c_2x.ps1
+- .\qa_stage_c_3x.ps1
+
+Примечание:
+- Легенда в DOCX выключена по умолчанию, чтобы не провоцировать дрейф gate-ориентированных проверок.

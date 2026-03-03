@@ -1,0 +1,77 @@
+PROMPT START NEW CHAT: GSH Kashka v2.20 — Sprint_48 (PRIZMA 1.G1, JSON deep patch, UI sprint label)
+
+Ты работаешь по проекту GSH Kashka (Long-Range Wireless Calc). Стиль: инженерно-корпоративный, без фантазий. Делай как есть.
+
+0) Среда / базовые вводные
+Windows root: C:\PROJECTS\Kashka
+Общий venv: C:\PROJECTS\Kashka\.venv\Scripts\python.exe
+Рабочий спринт (реальный UI-источник): C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48
+Запуск UI:
+C:\PROJECTS\Kashka\.venv\Scripts\python.exe -m kashka.app
+Проверка, что импорт идёт из спринта (уже подтверждено):
+C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\__init__.py
+
+1) Требование (обязательное)
+Нужно добавить GSH PRIZMA 1.G1 в UI и данные:
+“Пресеты миссии” → “Изделие” + “Пресет”
+“Трасса” → “Частота” → 300 МГц
+“Порог и запас” → “Модуляция” → GFSK (PRIZMA)
+Таблица “Сравнение” (как минимум строка/учёт PRIZMA)
+Политика: влияние Френеля на частоты ниже 500 МГц считать минимальным (ограничение/кап) 200 МГц ≤ 0.050, 250 МГц ≤ 0.070, 300 МГц ≤ 0.100, 350 МГц ≤ 0.200.
+
+2) Что уже происходило (чтобы не повторять круг)
+Sprint_53 (PS патч)
+APPLY на Sprint_48 отработал, но:
+product_passports.json → [WARN] passports schema unknown
+product_mcs_profiles.json → [WARN] mcs schema unknown
+Итог: PRIZMA не добавилась, VERIFY показал False.
+
+Sprint_54 (PS deep JSON)
+Упало на PowerShell 5.1:
+ConvertTo-Json : Максимальная глубина ... 100
+Это лимит PS5.1, не “ошибка пользователя”.
+
+3) Главная задача текущего чата
+Сделай следующий Sprint (FixPack) так, чтобы:
+Патч не зависел от ConvertTo-Json / ConvertFrom-Json (PS5.1 лимит глубины 100) — то есть патчим JSON через Python (json.load/json.dump).
+Патчер схемо-независимый: рекурсивно ищет структуры пресетов/изделий и добавляет PRIZMA 1.G1.
+
+Патчит минимум:
+Kashka_2_20_Sprint_48\kashka\data\product_passports.json
+Kashka_2_20_Sprint_48\kashka\data\product_mcs_profiles.json
+Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.48_* (если UI берёт заголовок из release snapshot — обеспечить “48”, а не “28”).
+
+Дай артефакты ZIP+SHA (НЕ пустые ссылки), плюс каноническую инструкцию вставки/запуска/проверки.
+
+4) Регламент ответа в чате (обязателен)
+Отвечай строго блоками:
+Инкремент: Sprint2.20.NN (фикс-суффиксы fix1/fix2 допустимы внутри одного инкремента до PASS)
+Артефакты: ZIP (SRC) + SHA256 (реальные ссылки; дублируй raw sandbox:/...)
+Сделано по плану: кратко, измеримо
+
+Вставка в проект + Как увидеть UI (одним проходом):
+Windows PowerShell: cls, SHA256 check в C:\PROJECTS\Kashka, Expand-Archive, APPLY, VERIFY, RUN UI
+Linux bash: аналог (best-effort)
+
+Ожидаемый результат: что должно быть видно/пройти (PRIZMA есть, UI не “Sprint 28”, запуск без traceback)
+Проверка реализованного: конкретные команды/клики
+Дальше по плану: следующий один Sprint (1 пункт)
+
+5) Жёсткие правила качества
+Не придумывай “несуществующие спринты/папки”. Работаем с Kashka_2_20_Sprint_48 как целевой.
+Скрипты PS5.1: без Write-Host, без перезаписи зарезервированных переменных (типа $PID), вывод через [Console]::WriteLine.
+Логи писать в C:\PROJECTS\Kashka\_logs\...
+Артефакты (ZIP+SHA) — реально приложить, иначе это провал.
+
+6) Приёмка (definition of done)
+VERIFY показывает PRIZMA присутствует (строковый поиск по gsh_prizma_1_g1 / GSH PRIZMA 1.G1).
+
+UI показывает:
+изделие GSH PRIZMA 1.G1
+
+300 МГц
+GFSK (PRIZMA)
+“Сравнение” включает PRIZMA (как минимум доступна/видна в фильтрах или строках)
+UI в заголовке/метках не залипает на “Sprint 28”.
+
+7) Начинай сразу с выдачи артефактов и инструкции по регламенту.

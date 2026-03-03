@@ -1,0 +1,33 @@
+{
+  "name": "ITM_MIN_2400MHz_10km_XL15dB",
+  "sprint": "Sprint2.13.14",
+  "timestamp": "2026-02-15 23:59:00 Europe/Berlin",
+  "metrics": {
+    "Frequency": 2400.0,
+    "Distance (x)": 10.0,
+    "Slant distance": 10.00098,
+    "Tx height": 10.0,
+    "Rx height": 150.0,
+    "Pt": 30.0,
+    "Gt": 16.0,
+    "Gr": 2.5,
+    "Losses (Σ)": 0.0,
+    "Fade margin": 15.0,
+    "Pr (calc)": -86.545076,
+    "Pr required": -95.0,
+    "FSPL": 135.045076,
+    "FSPL max": 128.5,
+    "Margin": -6.545076,
+    "Fresnel R1 mid": 17.678536,
+    "Fresnel k": 0.6,
+    "Clearance needed": 10.607121,
+    "Clearance line": 80.0,
+    "Clearance ratio min": 2.151765,
+    "Clearance ratio required": 0.6,
+    "Worst point X": 0.6,
+    "Worst r1": 8.396839,
+    "Worst clearance need": 5.038104,
+    "Worst clearance avail": 18.068027,
+    "Worst clearance margin": 13.029923
+  }
+}

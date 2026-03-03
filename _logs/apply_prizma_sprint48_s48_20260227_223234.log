@@ -1,0 +1,8 @@
+﻿[START] Target=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48 ReleaseSprint=48
+[WARN] passports schema unknown: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\data\product_passports.json
+[WARN] mcs schema unknown: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\data\product_mcs_profiles.json
+[INFO] max docs/_release passports sprint=28
+[WARN] passports schema unknown: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.48_product_passports.json
+[WARN] mcs schema unknown: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\docs\_release\Sprint2.20.48_product_mcs_profiles.json
+[DONE] patches_applied=1
+[LOG] C:\PROJECTS\Kashka\_logs\apply_prizma_sprint48_s48_20260227_223234.log

@@ -1,0 +1,9 @@
+﻿[START] Root=C:\PROJECTS\Kashka TargetSprint=39 BaseSprint=28
+[INFO] Expand-Archive baseline ZIP -> C:\PROJECTS\Kashka\_tmp_baseline_20260227_014017
+[OK] Baseline extracted: C:\PROJECTS\Kashka\_tmp_baseline_20260227_014017\Kashka_2_20_Sprint_28
+[INFO] Copy baseline -> target (robocopy /E)
+[INFO] Apply overlay -> target (robocopy /E)
+[OK] Runner present: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_39\tools\gatepack\qa_stage_c_runner.ps1
+[INFO] Run UI: python -m kashka.app
+[DONE] OK. Target=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_39
+[LOG] C:\PROJECTS\Kashka\_logs\apply_sprint39_20260227_014017.log

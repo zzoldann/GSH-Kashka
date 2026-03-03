@@ -1,0 +1,25 @@
+LOG — SuperHronuS Kashka v2.20 / Sprint2.20.07
+
+Дата/время: 2026-02-23 16:00:00 Europe/Berlin
+
+Фокус:
+- Унификация WYSIWYG экспортов: RU/EN заголовки и стиль таблиц.
+- Привести bundle/report_table.docx к тем же правилам, что и UI Export DOCX.
+- QA: не допустить регресса docx_check/compare_docx_check.
+
+Изменённые файлы (ключевое):
+- kashka/io/exporters.py (WYSIWYG DOCX: RU/EN детект по snapshot матрицы, паспортный стиль, Build meta Sprint2.*)
+- kashka/ui/main_window.py (UI bundle ZIP: включены results.json + results_table.csv + report_table.docx)
+- kashka/constants.py (Build → Sprint2.20.07)
+- README.md / BUILD.md / versions.md / CHANGELOG.md
+- docs/SPRINT_PLAN.md / docs/ITERATION_PLAN.md
+- docs/_release/Sprint2.20.07_release_notes.md
+
+Самопроверка (локально):
+- python tools/syntax_check.py
+- .\GatePack_STABLE\qa_stage_c_2x.ps1
+- .\qa_stage_c_3x.ps1
+
+Примечание:
+- В `report_table.docx` язык теперь определяется по snapshot таблицы (headers/ячейки) и метаданным, а не по title (APP_TITLE часто EN).
+- Clean-tree hardening: в SRC-дереве не должно быть __pycache__/ *.pyc.

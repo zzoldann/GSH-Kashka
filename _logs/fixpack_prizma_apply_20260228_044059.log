@@ -1,0 +1,8 @@
+[START] 2026-02-28T01:41:00Z
+[INFO] sprint_dir=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48
+[BKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\__init__.py -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix10\code\__init__.py.20260228_044100.bak
+[BKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\app.py -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.48_fix10\code\app.py.20260228_044100.bak
+[PASS] __init__.py: fix9 marker not present
+[OK] wrote module: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\kashka\fixpack_prizma_ui_force.py
+[OK] app.py: inserted ui force call before app.exec()
+[DONE] patch applied

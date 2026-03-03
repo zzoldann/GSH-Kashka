@@ -1,0 +1,1 @@
+[2026-02-25 00:45:00 Europe/Berlin] Sprint2.20.25: TAISYNC NF=6 + max_range_table trace fields filled + MAX presets updated.

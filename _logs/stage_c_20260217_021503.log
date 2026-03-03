@@ -1,0 +1,38 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20260217021503
+Имя пользователя: SOLTINOSTHP\Smila
+Запуск от имени пользователя: SOLTINOSTHP\Smila
+Имя конфигурации: 
+Компьютер: SOLTINOSTHP (Microsoft Windows NT 10.0.26200.0)
+Ведущее приложение: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\PROJECTS\Kashka\Kashka_2_13_Sprint_39\GatePack_STABLE\qa_stage_c.ps1
+ИД процесса: 4144
+PSVersion: 5.1.26100.7462
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7462
+BuildVersion: 10.0.26100.7462
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+[INFO] Stage C log: C:\PROJECTS\Kashka\_logs\stage_c_20260217_021503.log
+[INFO] Python selected: C:\PROJECTS\Kashka\.venv\Scripts\python.exe
+[OK] Preflight: MainWindow._update_los present.
+[OK] Preflight: exports are DTO-only (no rows = self._rows fallback).
+=== Stage C: Clean-tree scrub (pycache) ===
+[OK] clean_tree_scrub: OK
+=== Stage C: Repo preflight ===
+[OK] preflight_repo: OK
+[OK] Repo preflight: OK
+=== Stage C: ASCII-only scripts ===
+[FAIL] ascii_only: exit=2
+[INFO] ascii_only: stdout log: C:\PROJECTS\Kashka\_logs\ascii_only.out.log
+[INFO] ascii_only: stderr log: C:\PROJECTS\Kashka\_logs\ascii_only.err.log
+[FAIL] Non-ASCII detected in PS/Batch scripts (must be ASCII-only):
+  - RUN_Sprint2.13.39.cmd
+[FAIL] ASCII-only check failed (exit=2).
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20260217021503
+**********************

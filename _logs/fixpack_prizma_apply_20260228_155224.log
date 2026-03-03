@@ -1,0 +1,16 @@
+[START] 2026-02-28T12:52:25.182171+00:00Z
+[INFO] root=C:\PROJECTS\Kashka
+[INFO] src_sprint=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48
+[INFO] dst_sprint=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49
+[CMD] robocopy C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48 C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49 /E /R:1 /W:1 /NFL /NDL /NJH /NJS /NP
+[ROBOCOPY] 
+[PASS] exec-hook already absent
+[OK] wrote module: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\fixpack_ui_layout_leftpane_v1.py
+[BKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\app.py -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.49_fix1\code\app.py.20260228_155225.bak
+[OK] patched app.py: left pane tune hook installed
+[BKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\core\mission_presets.py -> C:\PROJECTS\Kashka\_logs\_backups\Sprint2.20.49_fix1\code\mission_presets.py.20260228_155225.bak
+[OK] mission_presets.py patched: PRIZMA presets injected
+[PASS] mcs already contains GFSK (PRIZMA)
+[OK] wrote release note: C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\docs\_release\Sprint2.20.49_fix1_PRIZMA_PRESETS_LEFTPANE.md
+[OK] .pth updated: C:\PROJECTS\Kashka\.venv\Lib\site-packages\kashka_active_sprint.pth -> C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49
+[DONE] patch applied

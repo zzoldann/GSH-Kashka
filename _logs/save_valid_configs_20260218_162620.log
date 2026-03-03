@@ -1,0 +1,26 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20260218162620
+Имя пользователя: SOLTINOSTHP\Smila
+Запуск от имени пользователя: SOLTINOSTHP\Smila
+Имя конфигурации: 
+Компьютер: SOLTINOSTHP (Microsoft Windows NT 10.0.26200.0)
+Ведущее приложение: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+ИД процесса: 16024
+PSVersion: 5.1.26100.7462
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7462
+BuildVersion: 10.0.26100.7462
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+[INFO] SprintRoot: C:\PROJECTS\Kashka\Kashka_2_18_Sprint_02
+[INFO] OutDir: C:\PROJECTS\Kashka\_configs\valid_20260218_162620
+[OK] Saved valid configs: C:\PROJECTS\Kashka\_configs\valid_20260218_162620
+[OK] Manifest: C:\PROJECTS\Kashka\_configs\valid_20260218_162620\MANIFEST_SHA256.txt
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20260218162621
+**********************

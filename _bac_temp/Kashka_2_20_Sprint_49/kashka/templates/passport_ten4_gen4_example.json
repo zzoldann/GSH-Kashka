@@ -1,0 +1,17 @@
+{
+  "product_id": "ten4_gen4",
+  "title": "Тень-4 (UHF 280–490 МГц)",
+  "bands": [
+    {"freq_min_mhz": 280.0, "freq_max_mhz": 490.0}
+  ],
+  "max_pt_dbm": 36.0,
+  "rx_sens_dbm": -115.0,
+  "channel_bw_mhz": 6.0,
+  "modulation": "GFSK/LoRa",
+  "tx_ant_gain_dbi": 12.0,
+  "rx_ant_gain_dbi": 2.0,
+  "lna_gain_db": 24.0,
+  "tx_vswr": 1.2,
+  "scenarios": ["g2g", "a2g", "a2a"],
+  "notes": "Заполнить/подтвердить методику чувствительности (BW/BER/SNRreq), а также реальные ограничения по поддиапазонам и мощности для конкретного картриджа."
+}

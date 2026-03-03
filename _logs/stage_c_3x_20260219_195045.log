@@ -1,0 +1,66 @@
+[2026-02-19 19:50:45] === Stage C exit-gate: 3x runs (start) ===
+[2026-02-19 19:50:45] Working dir: C:\PROJECTS\Kashka\Kashka_2_18_Sprint_07
+[2026-02-19 19:50:45] Stage C script: C:\PROJECTS\Kashka\Kashka_2_18_Sprint_07\qa_stage_c.ps1
+[2026-02-19 19:50:45] Log file: C:\PROJECTS\Kashka\_logs\stage_c_3x_20260219_195045.log
+[2026-02-19 19:50:45] Step 1/3
+[2026-02-19 19:50:45] === Stage C run 1/3 ===
+[INFO] Repo root: C:\PROJECTS\Kashka\Kashka_2_18_Sprint_07
+[INFO] Shared root: C:\PROJECTS\Kashka
+[INFO] Stage C log: C:\PROJECTS\Kashka\_logs\stage_c_20260219_195045.log
+[INFO] Python selected: C:\PROJECTS\Kashka\.venv\Scripts\python.exe
+[OK] Preflight: MainWindow._update_los present.
+[OK] Preflight: exports are DTO-only (no rows = self._rows fallback).
+=== Stage C: Clean-tree scrub (pycache) ===
+[OK] clean_tree_scrub: OK
+=== Stage C: Repo preflight ===
+[OK] preflight_repo: OK
+[OK] Repo preflight: OK
+=== Stage C: ASCII-only scripts ===
+[OK] ascii_only: OK
+[OK] ASCII-only scripts: OK
+=== Stage C: PowerShell parse check ===
+[OK] PowerShell parse: OK (.\pack_src_zip_sha.ps1)
+[OK] PowerShell parse: OK (.\build_release_packages.ps1)
+[OK] PowerShell parse: OK (.\make_log_SuperHronuS_Kashka_v2_13_Sprint_XX_src.ps1)
+=== Stage C: Syntax check ===
+[OK] syntax_check: OK
+[OK] Syntax check: OK
+=== Stage C: Regression ===
+[OK] regression: OK
+[OK] Regression passed.
+
+=== Stage C: export-dir + DOCX check ===
+[OK] export_dir: OK
+[OK] docx_check: OK
+[OK] DOCX export + docx_check: OK
+
+=== Stage C: export-zip + bundle_check ===
+[OK] export_zip: OK
+[FAIL] bundle_check: exit=4
+[INFO] bundle_check: stdout log: C:\PROJECTS\Kashka\_logs\bundle_check.out.log
+[INFO] bundle_check: stderr log: C:\PROJECTS\Kashka\_logs\bundle_check.err.log
+[FAIL] meta.txt missing Sprint2.x build marker
+
+[FAIL] bundle_check failed (exit=4).
+[2026-02-19 19:50:51] [FAIL] Stage C run 1/3 failed with exit code 1
+[2026-02-19 19:50:51] === FAIL DIAG: Stage C transcript tail ===
+[2026-02-19 19:50:51] [INFO] Tail(240): C:\PROJECTS\Kashka\_logs\stage_c_20260219_195045.log
+\n===== === FAIL DIAG: Stage C transcript tail === =====\n
+[INFO] Tail(240): C:\PROJECTS\Kashka\_logs\stage_c_20260219_195045.log
+**********************\nНачало записи сценария Windows PowerShell\nВремя начала: 20260219195045\nИмя пользователя: SOLTINOSTHP\Smila\nЗапуск от имени пользователя: SOLTINOSTHP\Smila\nИмя конфигурации: \nКомпьютер: SOLTINOSTHP (Microsoft Windows NT 10.0.26200.0)\nВедущее приложение: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\PROJECTS\Kashka\Kashka_2_18_Sprint_07\qa_stage_c.ps1\nИД процесса: 7532\nPSVersion: 5.1.26100.7462\nPSEdition: Desktop\nPSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.7462\nBuildVersion: 10.0.26100.7462\nCLRVersion: 4.0.30319.42000\nWSManStackVersion: 3.0\nPSRemotingProtocolVersion: 2.3\nSerializationVersion: 1.1.0.1\n**********************\n[INFO] Stage C log: C:\PROJECTS\Kashka\_logs\stage_c_20260219_195045.log\n[INFO] Python selected: C:\PROJECTS\Kashka\.venv\Scripts\python.exe\n[OK] Preflight: MainWindow._update_los present.\n[OK] Preflight: exports are DTO-only (no rows = self._rows fallback).\n=== Stage C: Clean-tree scrub (pycache) ===\n[OK] clean_tree_scrub: OK\n=== Stage C: Repo preflight ===\n[OK] preflight_repo: OK\n[OK] Repo preflight: OK\n=== Stage C: ASCII-only scripts ===\n[OK] ascii_only: OK\n[OK] ASCII-only scripts: OK\n=== Stage C: PowerShell parse check ===\n[OK] PowerShell parse: OK (.\pack_src_zip_sha.ps1)\n[OK] PowerShell parse: OK (.\build_release_packages.ps1)\n[OK] PowerShell parse: OK (.\make_log_SuperHronuS_Kashka_v2_13_Sprint_XX_src.ps1)\n=== Stage C: Syntax check ===\n[OK] syntax_check: OK\n[OK] Syntax check: OK\n=== Stage C: Regression ===\n[OK] regression: OK\n[OK] Regression passed.\n\n=== Stage C: export-dir + DOCX check ===\n[OK] export_dir: OK\n[OK] docx_check: OK\n[OK] DOCX export + docx_check: OK\n\n=== Stage C: export-zip + bundle_check ===\n[OK] export_zip: OK\n[FAIL] bundle_check: exit=4\n[INFO] bundle_check: stdout log: C:\PROJECTS\Kashka\_logs\bundle_check.out.log\n[INFO] bundle_check: stderr log: C:\PROJECTS\Kashka\_logs\bundle_check.err.log\n[FAIL] meta.txt missing Sprint2.x build marker\n[FAIL] bundle_check failed (exit=4).\n**********************\nКонец записи протокола Windows PowerShell\nВремя окончания: 20260219195051\n**********************
+[2026-02-19 19:50:51] === FAIL DIAG: stderr tail: bundle_check.err.log ===
+[2026-02-19 19:50:51] [INFO] Tail(120): C:\PROJECTS\Kashka\_logs\bundle_check.err.log
+\n===== === FAIL DIAG: stderr tail: bundle_check.err.log === =====\n
+[INFO] Tail(120): C:\PROJECTS\Kashka\_logs\bundle_check.err.log
+
+[2026-02-19 19:50:51] === FAIL DIAG: stderr tail: export_zip.err.log ===
+[2026-02-19 19:50:51] [INFO] Tail(120): C:\PROJECTS\Kashka\_logs\export_zip.err.log
+\n===== === FAIL DIAG: stderr tail: export_zip.err.log === =====\n
+[INFO] Tail(120): C:\PROJECTS\Kashka\_logs\export_zip.err.log
+
+[2026-02-19 19:50:51] === FAIL DIAG: stderr tail: docx_check.err.log ===
+[2026-02-19 19:50:51] [INFO] Tail(120): C:\PROJECTS\Kashka\_logs\docx_check.err.log
+\n===== === FAIL DIAG: stderr tail: docx_check.err.log === =====\n
+[INFO] Tail(120): C:\PROJECTS\Kashka\_logs\docx_check.err.log
+
+[2026-02-19 19:50:51] [FAIL] Stage C failed. See log: C:\PROJECTS\Kashka\_logs\stage_c_3x_20260219_195045.log

@@ -1,0 +1,35 @@
+﻿[START] clean caches
+[ROOT] C:\PROJECTS\Kashka
+[MODE] AllSprints=True
+[CLEAN] base=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48
+[CLEAN] base=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49
+[CLEAN] base=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_28
+[CLEAN] base=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_38
+[CLEAN] base=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_39
+[CLEAN] base=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_40
+[CLEAN] base=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_41
+[CLEAN] base=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_42
+[CLEAN] base=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_44
+[DEL] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_44\kashka\__pycache__
+[DEL] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_44\kashka\core\__pycache__
+[DEL] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_44\kashka\graph\__pycache__
+[DEL] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_44\kashka\io\__pycache__
+[DEL] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_44\kashka\qa\__pycache__
+[DEL] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_44\kashka\ui\__pycache__
+[CLEAN] base=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_47
+[DEL] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_47\kashka\__pycache__
+[DEL] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_47\kashka\core\__pycache__
+[DEL] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_47\kashka\graph\__pycache__
+[DEL] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_47\kashka\io\__pycache__
+[DEL] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_47\kashka\qa\__pycache__
+[DEL] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_47\kashka\ui\__pycache__
+[CLEAN] base=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48
+[CLEAN] base=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49
+[CLEAN] base=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_50
+[CLEAN] base=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_51
+[CLEAN] base=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_52
+[CLEAN] base=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_53
+[CLEAN] base=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_55
+[CLEAN] base=C:\PROJECTS\Kashka\.venv
+[DONE]
+[LOG] C:\PROJECTS\Kashka\_logs\clean_caches_20260301_140915.log

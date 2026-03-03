@@ -1,0 +1,17 @@
+{
+  "name": "LRW_TAISYNC_LC10W_1437MHz_36km_h10_h80_M15",
+  "sprint": "Sprint2.8.65",
+  "timestamp": "2026-02-03T16:20:00+01:00",
+  "metrics": {
+    "Frequency": 1437.0,
+    "Distance (x)": 36.0,
+    "Slant distance": 36.000068,
+    "Losses (Σ)": 3.0,
+    "Pr (calc)": -71.215202,
+    "FSPL": 126.715202,
+    "FSPL max": 136.5,
+    "Margin": 9.784798,
+    "Fresnel R1 mid": 43.346487,
+    "Fade margin": 15.0
+  }
+}

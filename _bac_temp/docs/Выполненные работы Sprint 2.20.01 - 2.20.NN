@@ -1,0 +1,113 @@
+
+# Kashka v2.20
+
+
+# Инкремент: v2.20 / Sprint_16. Сделано по плану: 
+## MAT/MATH (P0): добавлен golden math gate:
+### tests/golden/golden_math_cases.json
+### tools/golden_math_check.py
+## в Stage C добавлен шаг Golden math check (после mat_influence_check).
+## DOCS/MATH (P1):
+### docs/FORMULAS_VERIFIED.md приведён к реальности: FSPL=32.44 (как в коде; без «двух истин»).
+### добавлен docs/MAT_MATH_AUDIT.md (что именно проверяется и где).
+## Build stamp: kashka/constants.py → Sprint2.20.16.
+## Обновлены: README.md, BUILD.md, versions.md, CHANGELOG.md, docs/SPRINT_PLAN.md, docs/ITERATION_PLAN.md, docs/_release/*, PROMPT_NEW_CHAT.txt.
+
+# Инкремент: v2.20 / Sprint_15. Сделано по плану: 
+## MAT/DOCS (P0): добавлен docs/MAT_INFLUENCE_MATRIX.md — матрица влияния параметров UI→core→outputs (что обязано менять KPI, что trace-only).
+## MAT/GATE (P0): добавлен tools/mat_influence_check.py и включён в Stage C (после Regression).
+## Контроль, что propagation model / Pr_req (чувствительность) / Rx LNA реально меняют KPI.
+## Контроль, что scenario/product_id — trace-only и не меняют математику.
+## META: build-штампы/доки обновлены под Sprint2.20.15 (новое сверху).
+
+# Инкремент: v2.20 / Sprint_14. Сделано по плану: 
+## HELP/SEARCH (P2): быстрый поиск в HelpCenter теперь работает и на вкладке Tooltips, не только Glossary:
+### Ctrl+F — фокус в поиск (если вкладка не searchable → прыжок в Glossary),
+### F3 / Shift+F3 — next/prev по активной вкладке (Glossary или Tooltips),
+### кнопки Next / Prev / Clear, wrap вверх/вниз.
+
+# Инкремент: v2.20 / Sprint_14_Plan. Сделано по плану: 
+## План актуализирован, новые пункты добавлены (MAT + PASSPORT/PRESET).
+## Скачать DOCX: PLAN_Kashka_v2_20_after_Sprint2_20_13__update_20260224.docx
+## Куда положить в проект
+### C:\PROJECTS\Kashka\docs\plans\ (если папки нет — создай)
+### Внутри документа:
+### EPIC MAT: матрица влияния параметров + аудит формул/единиц + golden tests.
+### EPIC PASSPORT/PRESET: шаблон паспорта + реестр пресетов + изделия «Тень-4», Taisync, Xingkaitech XK-F35x.
+### Roadmap на Sprint_14…Sprint_19 и отдельный блок “что ломает Gate”. 
+
+# Инкремент: v2.20 / Sprint_13. Сделано по плану: 
+## HELP/GLOSSARY (P2): быстрый поиск по глоссарию в HelpCenter:
+### Ctrl+F — фокус в поиск (и переход на вкладку Glossary),
+### F3 — следующее совпадение, Shift+F3 — предыдущее,
+### кнопки Next/Prev/Clear, поиск “wrap” (перематывает вверх/вниз).
+### HELP/UNITS (P2): мини-легенда единиц dB/dBm/dBi внизу HelpCenter (RU/EN, без дрейфа локализации).
+
+# Инкремент: v2.20 / Sprint_12. Сделано по плану: 
+## HELP/GLOSSARY (P1): glossary = single source of truth; в UI “?” на ключевых параметрах (Ptx/NF/SNRreq/Fade/k-factor/VSWR) ведёт в ## Help и фокусирует термин.
+## HELP/TOOLTIPS (P1): Help→Tooltips теперь включает и эти поля (NF/SNRreq/VSWR/k-factor + Loss VSWR), RU/EN.
+## DOCS: добавлен docs/GLOSSARY.md (RU/EN). Обновлены README/BUILD/versions/CHANGELOG + release notes/log.
+
+# Инкремент: v2.20 / Sprint_11. Сделано по плану: 
+## GRAPH/HOVER (P1): hover tooltip/crosshair на графике стабилизирован на краях и при сильном zoom:
+### edge-aware anchor (меньше клиппинга у границ),
+### SignalProxy cleanup при build() (исключены «дубли» hover/crosshair после реинициализации UI).
+
+# Инкремент: v2.20 / Sprint_10. Сделано по плану: 
+## STATUS/PALETTE (P1): единый источник правды для палитры OK/WARN/FAIL (UI Compare/Results, snapshot cell_bg для DOCX, headless compare). Дрейф цветов устранён.
+## DOCX (P2): опциональная легенда статусов в DOCX-экспортах (по умолчанию выключено). Включение: KASHKA_DOCX_STATUS_LEGEND=1.
+## Самопроверка тут: python tools/syntax_check.py = PASS.
+
+# Инкремент: v2.20 / Sprint_09. Сделано по плану: 
+## EXPORT/DOCX (P0): в UI Export DOCX (report.docx) встроенная WYSIWYG-таблица теперь красит Status OK/WARN/FAIL по snapshot cell_bg (как на экране / как report_table.docx).
+## UI/EXPORT (P1): export_docx() больше не считает bg “в стол” — реально прокидывает в export_rows_to_docx(ui_table_cell_bg=...).
+## Clean-tree: вычищены __pycache__/ *.pyc. python tools/syntax_check.py = PASS.
+
+# Инкремент: v2.20 / Sprint_08. Сделано по плану: 
+## EXPORT/WYSIWYG (P0): report_table.docx теперь выгружается через export_table_matrix_to_docx_wysiwyg(..., cell_bg=...) с заливками статусов OK/WARNING/FAIL (палитра как в Compare).
+## UI/STATUS (P1): Status-ячейки в Results Dock подсвечены тем же фоном → оператор видит ровно то, что уходит в DOCX.
+
+# Инкремент: v2.20 / Sprint_07. Сделано по плану: 
+## EXPORT/WYSIWYG (P0): report_table.docx приведён к тем же правилам, что и UI Export DOCX:
+### RU/EN заголовки/подписи синхронизированы (детект языка теперь по snapshot матрицы/метаданным, а не по title, который часто EN).
+### Паспортная структура: Device specs / Results (RU: ТТХ изделия / Результаты).
+### EXPORT/BUNDLE (P0): UI bundle ZIP теперь реально содержит операторские WYSIWYG-артефакты: results.json + results_table.csv + report_table.docx вместе с каноническим report.docx.
+### EXPORT/WYSIWYG (P1): export_table_matrix_to_docx_wysiwyg() синхронизирован с базовым экспортом (RU/EN + Build meta Sprint2.*) — задел под WYSIWYG с заливками без сюрпризов для docx_check.
+### CLEAN (P0): SRC-дерево очищено от __pycache__/*.pyc (clean-tree hardening; preflight_repo не спотыкается о мусор после распаковки).
+
+# Инкремент: v2.20 / Sprint_06. Сделано по плану: 
+## EXPORT/DOCX (P0): экспорт DOCX теперь включает WYSIWYG-таблицу результатов (как в Dock, включая Status) и реально отражает текущий вид Rows↔Columns.
+### TRACE (P1): в meta-таблицу DOCX добавлены View (Rows/Columns) и Dock (right/bottom).
+### QA (P1): каноническая таблица Metric/Value/Unit сохранена (чтобы docx_check проходил); compare_docx_check не тронут.
+
+# Инкремент: v2.20 / Sprint_05. Сделано по плану: 
+## LOSSES (P0): UI теперь прокидывает в core.LinkInputs полный набор losses_* (mode/Σ/кабель/длина/разъёмы/VSWR/extra) → экспорт/CLI/регрессии видят тот же breakdown, что и UI.
+## PROFILE (P0): Save/Load профиля теперь сохраняет и восстанавливает losses.vswr (mismatch loss больше не “теряется” при загрузке).
+## PRESETS (P1): расширены пресеты кабелей (engineering estimate @1 GHz): добавлены RG-174, RG-316, LMR-195, LMR-600, 7/8" Heliax (старые пресеты сохранены).
+
+# Инкремент: v2.20 / Sprint_04. Сделано по плану: 
+## UI/PROP (P0): добавлена WARN-валидация применимости моделей Okumura–Hata / COST-231 Hata по диапазонам f / D / hTx / hRx.
+## Поведение: подсвечивается Propagation model (WARN), расчёт не блокируется, текст предупреждения попадает в tooltip/статус-бар (RU/EN).
+
+# Инкремент: v2.20 / Sprint_03. Сделано по плану: 
+## UI/PROP (P0): WARN-валидация диапазонов применимости Okumura–Hata / COST-231 Hata без модалок: подсветка поля Propagation model + текст в статус-баре (расчёт не блокируется).
+## UI/TABLE (P0): tooltips для FSPL / Pr / Margin / ΣLosses закреплены RU/EN (устойчиво к дрейфу локализации), без дублей.
+
+# Инкремент: v2.20 / Sprint_02. Сделано по плану: 
+## UI/UNITS (P0): TxAmp/Ptx_PA теперь честно живёт по контракту:
+## Gain mode: суффикс dB + корректный tooltip.
+## PA mode: суффикс dBm + корректный tooltip (без “применения” Tx gain).
+## UI/DIAP (P0): Pt (dBm) диапазон нормализован до -100…80 (без фантазий уровня “600000 dBm”).
+## RU/EN (P0): закрыт дрейф локализации: val_clearance_negative теперь есть и на EN; добавлен tip_ptx_pa.
+## UI/STATE (P1): дефолты read_ui_state() выровнены под реальный контракт UI (меньше сюрпризов в diag/headless).
+## DOCS: обновлены docs/UI_LEFT_PANEL.md, docs/ITERATION_PLAN.md, docs/SPRINT_PLAN.md, плюс штампы README/BUILD/versions/CHANGELOG.
+## Hygiene: из архива вычищены старые baseline-docx (по правилу “в архив — только актуальное”).
+
+# Инкремент: v2.20 / Sprint_01. Сделано по плану: 
+## Актуализирован план спринтов (коротко, без расползания) + приоритеты P0–P3 + отдельный список “что ломает gate”. 
+## Общие требования к GSH Kashka 2…
+## Сформирован “план фиксов” в формате: причина → точка правки → критерий приёмки → какая команда должна PASS’нуть.
+## Общие требования к GSH Kashka 2…
+## Отчёт в Word добавлен в архив: docs/Kashka_Triage_Plan_v2_20_Sprint_01_20260223.docx (инженерный документ под внутренний трекер).
+## Общие требования к GSH Kashka 2…
+## Релизная гигиена: убран балласт Kashka_StageC_GatePack_STABLE.zip (stable gate живёт папкой GatePack_STABLE/, как и должен).

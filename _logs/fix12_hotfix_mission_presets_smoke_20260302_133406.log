@@ -1,0 +1,4 @@
+[SMOKE] sprint_dir=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49
+[OK] import compare_dock: CompareDockController
+[INFO] docks=2 comboboxes=14
+[OK] PRIZMA found in JSON sources: ['C:\\PROJECTS\\Kashka\\Kashka_2_20_Sprint_49\\docs\\_release\\Sprint2.20.26_product_passports.json', 'C:\\PROJECTS\\Kashka\\Kashka_2_20_Sprint_49\\docs\\_release\\Sprint2.20.27_product_passports.json', 'C:\\PROJECTS\\Kashka\\Kashka_2_20_Sprint_49\\docs\\_release\\Sprint2.20.28_product_passports.json', 'C:\\PROJECTS\\Kashka\\Kashka_2_20_Sprint_49\\docs\\_release\\Sprint2.20.48_product_passports.json', 'C:\\PROJECTS\\Kashka\\Kashka_2_20_Sprint_49\\kashka\\data\\product_mcs_profiles.json']

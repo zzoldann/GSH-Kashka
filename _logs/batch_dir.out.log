@@ -1,0 +1,13 @@
+[OK] COST231_URBAN_1800MHz_5km.json: Margin -35.318 dB
+[OK] EGLI_915MHz_5km.json: Margin -23.125 dB
+[OK] FSPL_1400MHz_10km.json: Margin 13.137 dB
+[OK] FSPL_2400MHz_1km.json: Margin 28.371 dB
+[OK] FSPL_915MHz_5km.json: Margin 22.849 dB
+[OK] HATA_URBAN_900MHz_5km.json: Margin -32.524 dB
+[OK] ITM_MIN_2400MHz_10km_XL15dB.json: Margin 8.455 dB
+[OK] LRW_TAISYNC_LC10W_1437MHz_15km_h10_h80_M15_prreq-86.json: Margin 7.389 dB
+[OK] LRW_TAISYNC_LC10W_1437MHz_36km_h10_h80_M15.json: Margin 9.785 dB
+[OK] P1812_MIN_2400MHz_10km_KE20m.json: Margin -8.822 dB
+[OK] Z_Losses_Detailed_AdaptiveFresnel_M15.json: Margin 20.044 dB
+[OK] Z_Losses_Detailed_Demo.json: Margin 9.834 dB
+Batch summary: ok=12/12 fail=0

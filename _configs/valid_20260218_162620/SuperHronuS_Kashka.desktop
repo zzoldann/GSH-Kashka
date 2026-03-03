@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=SuperHronuS Kashka
+Comment=Radio link calculator (v2.13 / Sprint2.13.09)
+Exec=python3 radio_link_calc.py
+Icon=icon
+Terminal=false
+Categories=Education;Science;Engineering;

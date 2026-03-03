@@ -1,0 +1,10 @@
+[START] fix12_hotfix_mission_presets
+[INFO] root=C:\PROJECTS\Kashka
+[INFO] sprint_dir=C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49
+[OK] project sitecustomize not present (already disabled)
+[BKUP] C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\core\mission_presets.py -> C:\PROJECTS\Kashka\_logs\fix12_hotfix_mission_presets_backups\mission_presets.py.20260302_133352.bak
+[OK] patched C:\PROJECTS\Kashka\Kashka_2_20_Sprint_49\kashka\core\mission_presets.py
+[OK] removed U+FEFF chars: 0
+[OK] removed future-import lines: 1
+[OK] inserted future-import at line: 3
+[DONE] OK

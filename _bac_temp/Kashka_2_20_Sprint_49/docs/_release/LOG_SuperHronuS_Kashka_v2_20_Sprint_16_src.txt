@@ -1,0 +1,21 @@
+LOG — SuperHronuS Kashka v2.20 / Sprint2.20.16
+
+Дата/время: 2026-02-24 15:00:00 CET (UTC+01:00)
+
+Изменено:
+- kashka/constants.py (Build → Sprint2.20.16)
+- tools/golden_math_check.py (новый Stage C guard)
+- tests/golden/golden_math_cases.json (golden тест-вектора)
+- qa_stage_c.ps1 / qa_stage_c.sh (добавлен шаг Golden math check)
+- docs/FORMULAS_VERIFIED.md (FSPL константа приведена к 32.44)
+- docs/MAT_MATH_AUDIT.md (описание проверок математики)
+- docs/SPRINT_PLAN.md / docs/ITERATION_PLAN.md (Sprint2.20.16)
+- PROMPT_NEW_CHAT.txt (Sprint_16)
+- README.md / BUILD.md / versions.md / CHANGELOG.md
+- docs/_release/Sprint2.20.16_release_notes.md
+- docs/_release/LOG_SuperHronuS_Kashka_v2_20_Sprint_16_src.txt
+
+Критерий приёмки:
+- Stage C: PASS (stable 2x + 3x).
+- tools/mat_influence_check.py: OK.
+- tools/golden_math_check.py: OK.

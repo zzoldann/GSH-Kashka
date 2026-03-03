@@ -1,0 +1,75 @@
+{
+  "taisync": {
+    "bw_mhz": 10.0,
+    "mcs": [
+      {
+        "code_rate": "1/2",
+        "constellation": "BPSK",
+        "fec": "LDPC",
+        "id": "bpsk_1_2",
+        "modulation": "OFDM",
+        "pr_req_dbm_est": -92.0,
+        "snr_req_db": 6.0,
+        "throughput_mbps": 2.07
+      },
+      {
+        "code_rate": "1/2",
+        "constellation": "QPSK",
+        "fec": "LDPC",
+        "id": "qpsk_1_2",
+        "modulation": "OFDM",
+        "pr_req_dbm_est": -89.0,
+        "snr_req_db": 9.0,
+        "throughput_mbps": 3.97
+      },
+      {
+        "code_rate": "1/2",
+        "constellation": "16QAM",
+        "fec": "LDPC",
+        "id": "16qam_1_2",
+        "modulation": "OFDM",
+        "pr_req_dbm_est": -82.0,
+        "snr_req_db": 16.0,
+        "throughput_mbps": 7.86
+      }
+    ],
+    "nf_db_assumed": 6.0,
+    "notes": "S(dBm)= -174 + 10log10(BW_Hz) + NF + SNRreq. BW=10MHz, NF=6dB (принято по материалам расчёта/аналитике).",
+    "sources": {
+      "analitika": "Analitika_Taisync_LC10W_v1: типовые пороги SNRreq для OFDM (BPSK1/2=6dB, QPSK1/2=9dB, 16QAM1/2=16dB).",
+      "raschet": "Raschet_dalnosti_Taisync_LC10W_real_v4.0: сопоставление throughput 2.07/3.97/7.86 Mbps и BW=10MHz; таблица чувствительности -86 dBm (VRx).",
+      "taisync_manual": "LC10W(G)-A User Manual V3.0: BW=10MHz, OFDM, constellations BPSK/QPSK/16QAM, LDPC."
+    },
+    "title": "Taisync LC10W(G)-A (1.4G, OFDM/LDPC)"
+  },
+  "xk_f35x": {
+    "bw_mhz_options": [
+      2.5,
+      5.0,
+      10.0,
+      20.0,
+      40.0
+    ],
+    "bw_mhz_ref": 5.0,
+    "mcs": [
+      {
+        "bw_mhz": 5.0,
+        "code_rate": "",
+        "constellation": "(adaptive)",
+        "fec": "",
+        "id": "best_sensitivity_ref",
+        "modulation": "TD-COFDM",
+        "pr_req_dbm_est": -103.0,
+        "snr_req_db": null,
+        "throughput_mbps": null
+      }
+    ],
+    "notes": "Публичная карточка указывает Rx sensitivity -103 dBm @ 5 MHz BW. Для других BW используем noise-limited scaling: Pr(BW)=Pr_ref+10log10(BW/BW_ref) (оценка, до паспорта/измерений).",
+    "rx_sens_dbm_ref": -103.0,
+    "sources": {
+      "xk_f355_public_card": "Wireless Mesh Network XK-F355: Rx sensitivity -103 dBm @5MHz; BW 2.5/5/10/20/40 MHz; modulation BPSK/QPSK/16QAM/64QAM/256QAM.",
+      "xk_f359_params_reference": "XK-F359 page: also lists -103 dBm @5MHz and BW options."
+    },
+    "title": "Xingkaitech XK-F35x / XK-F355 (TD-COFDM MIMO Mesh)"
+  }
+}

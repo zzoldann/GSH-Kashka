@@ -1,0 +1,23 @@
+{
+  "app": "SuperHronuS Kashka",
+  "sprint": "Sprint2.13.13",
+  "schema": 2,
+  "timestamp": "2026-02-15T23:30:00+01:00",
+  "name": "P1812_MIN_2400MHz_10km_KE20m",
+  "inputs": {
+    "freq_mhz": 2400.0,
+    "distance_km": 10.0,
+    "tx_h_m": 10.0,
+    "rx_h_m": 10.0,
+    "propagation_model": "P1812_MIN",
+    "p1812_obstacles": [
+      {
+        "x_km": 5.0,
+        "h_m": 20.0
+      }
+    ],
+    "fade_scenario": "M15"
+  },
+  "losses": {},
+  "plot": {}
+}

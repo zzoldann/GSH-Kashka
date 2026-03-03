@@ -1,0 +1,21 @@
+LOG — SuperHronuS Kashka v2.20 / Sprint2.20.09
+
+Дата/время: 2026-02-23 18:45:00 Europe/Berlin
+
+Фокус:
+- UI Export DOCX: заливки статусов (OK/WARNING/FAIL) в WYSIWYG-таблице внутри report.docx.
+
+Изменённые файлы (ключевое):
+- kashka/io/exporters.py (export_rows_to_docx: ui_table_cell_bg + shading)
+- kashka/ui/main_window.py (export_docx: передача ui_table_cell_bg=bg)
+- kashka/constants.py (Build → Sprint2.20.09)
+- README.md / BUILD.md / versions.md / CHANGELOG.md
+- docs/_release/Sprint2.20.09_release_notes.md
+
+Самопроверка (локально):
+- python tools/syntax_check.py
+- .\GatePack_STABLE\qa_stage_c_2x.ps1
+- .\qa_stage_c_3x.ps1
+
+Примечание:
+- Заливка применяется best-effort через python-docx OXML (w:shd) и не трогает каноническую таблицу Metric/Value/Unit.

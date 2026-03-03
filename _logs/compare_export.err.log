@@ -1,0 +1,2 @@
+C:\PROJECTS\Kashka\Kashka_2_20_Sprint_48\tools\export_compare_headless.py:195: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "Date": __import__("datetime").datetime.utcnow().strftime("%Y-%m-%d"),

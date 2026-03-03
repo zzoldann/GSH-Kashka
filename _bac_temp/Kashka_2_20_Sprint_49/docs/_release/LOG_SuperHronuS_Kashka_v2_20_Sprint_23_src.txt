@@ -1,0 +1,4 @@
+[2026-02-24 23:35:00 Europe/Berlin] Sprint2.20.23: BW/Prreq contract sync.
+- Presets: bw_mhz + prreq_mode wired and applied in UI.
+- tools/max_range_table.py: --prreq-mode manual|auto; passport BW; pr_req_src.
+- UI: passport line shows BW.
